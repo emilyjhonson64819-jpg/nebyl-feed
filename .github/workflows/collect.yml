@@ -1,0 +1,82 @@
+# Сборщик ленты Nebyl. Код сборщика лежит в приватном nebyl и скачивается по токену на чтение,
+# здесь публикуется только результат: feed.json и state.json.
+#
+# Секреты этого репозитория:
+#   NEBYL_READ_TOKEN   fine-grained токен только на nebyl, Contents: Read-only
+#   YOUTUBE_API_KEY    ключ YouTube Data API v3 (без него поиск идёт через страницу поиска YouTube)
+#   ANTHROPIC_API_KEY  необязательно: Claude решает спорные случаи «ИИ или нет»
+name: collect
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      max_searches:
+        description: "Сколько поисков (каждый 100 единиц квоты)"
+        default: "20"
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      HAS_TOKEN: ${{ secrets.NEBYL_READ_TOKEN != '' }}
+    steps:
+      - name: Нет токена NEBYL_READ_TOKEN
+        if: env.HAS_TOKEN != 'true'
+        run: echo "::warning::Добавьте секрет NEBYL_READ_TOKEN, иначе сборщик не запустится"
+
+      - name: Лента и прошлое состояние
+        if: env.HAS_TOKEN == 'true'
+        uses: actions/checkout@v7
+        with:
+          path: feed-out
+
+      - name: Код сборщика из nebyl
+        if: env.HAS_TOKEN == 'true'
+        uses: actions/checkout@v7
+        with:
+          repository: emilyjhonson64819-jpg/nebyl
+          token: ${{ secrets.NEBYL_READ_TOKEN }}
+          path: src
+          persist-credentials: false
+
+      - uses: actions/setup-java@v6
+        if: env.HAS_TOKEN == 'true'
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v6
+        if: env.HAS_TOKEN == 'true'
+        with:
+          build-root-directory: src
+
+      - name: Собрать ленту
+        if: env.HAS_TOKEN == 'true'
+        working-directory: src
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: >
+          ./gradlew -q :collector:run --console=plain
+          --args="--out $GITHUB_WORKSPACE/feed-out --max-searches ${{ inputs.max_searches || '20' }} --report $GITHUB_STEP_SUMMARY"
+
+      - name: Опубликовать
+        if: env.HAS_TOKEN == 'true'
+        working-directory: feed-out
+        run: |
+          git config user.name "nebyl-collector"
+          git config user.email "nebyl-collector@users.noreply.github.com"
+          git add feed.json state.json
+          if git diff --cached --quiet; then echo "Лента не изменилась"; exit 0; fi
+          git commit -q -m "feed: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
