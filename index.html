@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Приложения для Android</title>
+<meta name="description" content="Все наши приложения для Android: скачать APK, версии и размер.">
+<style>
+:root{--bg:#0B0C0E;--card:#15171B;--line:#262A31;--ink:#F3EFE8;--muted:#A0A6B0;--focus:#F3EFE8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:24px 20px 56px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{font-weight:700;letter-spacing:.04em}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;font:inherit;cursor:pointer;min-height:44px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:40px 0 8px}
+.lead{color:var(--muted);margin:0 0 32px}
+.apps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.app{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:20px;padding:20px;display:grid;grid-template-columns:72px 1fr;gap:16px 20px;align-items:start}
+.app img{width:72px;height:72px;border-radius:18px;display:block}
+.app h2{margin:0;font-size:24px;line-height:1.2}
+.app p{margin:6px 0 0;color:var(--muted)}
+.meta{font-size:14px;font-variant-numeric:tabular-nums}
+.act{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 24px;border-radius:14px;background:var(--c);color:var(--on);font-weight:700;text-decoration:none}
+.link{color:var(--ink);min-height:44px;display:inline-flex;align-items:center}
+.btn:focus-visible,.link:focus-visible,.lang:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+details{grid-column:1/-1;font-size:14px;color:var(--muted)}
+summary{cursor:pointer;min-height:32px}
+code{word-break:break-all}
+.how{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 24px}
+.how h2{margin:0 0 8px;font-size:20px}
+ol{margin:0;padding-left:22px}li{margin:4px 0}
+footer{margin-top:40px;color:var(--muted);font-size:14px}
+@media (max-width:480px){.app{grid-template-columns:56px 1fr}.app img{width:56px;height:56px;border-radius:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="brand">APK · trustspeedy</span><button class="lang" id="lang" type="button">English</button></header>
+<h1 data-i="h1">Наши приложения для Android</h1>
+<p class="lead" data-i="lead">Скачайте APK прямо отсюда. У каждого приложения указаны версия, размер и контрольная сумма.</p>
+<ul class="apps" id="apps"></ul>
+<section class="how">
+<h2 data-i="howT">Как установить</h2>
+<ol>
+<li data-i="s1">Нажмите «Скачать» на телефоне с Android.</li>
+<li data-i="s2">Откройте скачанный файл .apk из уведомления или папки «Загрузки».</li>
+<li data-i="s3">Если телефон спросит, разрешите браузеру устанавливать приложения. Это нужно один раз.</li>
+<li data-i="s4">Нажмите «Установить». Новая версия ставится поверх старой, данные сохраняются.</li>
+</ol>
+</section>
+<footer data-i="foot">Приложений нет в Google Play, поэтому Android предупредит об установке из неизвестного источника.</footer>
+</div>
+<script>
+// Каталог. Новое приложение или версия: добавьте/поправьте запись здесь. size в байтах; null — не показывать.
+const APPS = [
+  { id: "nebyl", name: { ru: "Небыль", en: "Nebyl" }, color: "#C2A878", on: "#0A3D4F", icon: "icons/nebyl.png",
+    text: { ru: "Лента коротких роликов, созданных ИИ. Только популярные, от миллиона просмотров. Русский и английский.",
+            en: "A feed of short AI-made clips. Only popular ones, a million views and up. Russian and English." },
+    version: "0.0.10", size: null, sha256: null, minAndroid: "8.0",
+    url: "https://github.com/emilyjhonson64819-jpg/nebyl-feed/releases/download/v0.0.10/nebyl-0.0.10.apk" },
+  { id: "vizora", name: { ru: "VIZORA", en: "VIZORA" }, color: "#FF5A3C", on: "#0B0C0E", icon: "icons/vizora.png",
+    text: { ru: "Кино, которое снял интеллект: фильмы, клипы и эксперименты, созданные нейросетями.",
+            en: "Films made by AI: movies, clips and experiments created by neural networks." },
+    version: "1.0.80", size: 78263, sha256: "89a4ccc15acd0a744d71f83cd5d04dfc08b9b7f2f216263db889d5d224328594", minAndroid: "8.0",
+    url: "https://vizora.trustspeedy.org/vizora.apk", site: "https://vizora.trustspeedy.org/" },
+];
+const T = {
+  ru: { h1: "Наши приложения для Android", lead: "Скачайте APK прямо отсюда. У каждого приложения указаны версия, размер и контрольная сумма.",
+        howT: "Как установить", s1: "Нажмите «Скачать» на телефоне с Android.", s2: "Откройте скачанный файл .apk из уведомления или папки «Загрузки».",
+        s3: "Если телефон спросит, разрешите браузеру устанавливать приложения. Это нужно один раз.",
+        s4: "Нажмите «Установить». Новая версия ставится поверх старой, данные сохраняются.",
+        foot: "Приложений нет в Google Play, поэтому Android предупредит об установке из неизвестного источника.",
+        dl: "Скачать", ver: "версия", need: "Android {v} или новее", site: "Сайт", sum: "Контрольная сумма SHA-256", mb: "МБ", kb: "КБ", sw: "English", title: "Приложения для Android" },
+  en: { h1: "Our Android apps", lead: "Download the APK right here. Each app shows its version, size and checksum.",
+        howT: "How to install", s1: "Tap “Download” on your Android phone.", s2: "Open the downloaded .apk from the notification or the Downloads folder.",
+        s3: "If asked, allow your browser to install apps. You only do this once.",
+        s4: "Tap “Install”. A new version installs over the old one and keeps your data.",
+        foot: "These apps are not on Google Play, so Android will warn about an unknown source.",
+        dl: "Download", ver: "version", need: "Android {v} or newer", site: "Website", sum: "SHA-256 checksum", mb: "MB", kb: "KB", sw: "Русский", title: "Android apps" },
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function size(b, t, l) { if (!b) return ""; const mb = b / 1048576; return mb >= 1 ? (l === "ru" ? mb.toFixed(1).replace(".", ",") : mb.toFixed(1)) + " " + t.mb : Math.max(1, Math.round(b / 1024)) + " " + t.kb; }
+function render(l) {
+  const t = T[l];
+  document.documentElement.lang = l; document.title = t.title;
+  document.querySelectorAll("[data-i]").forEach(e => e.textContent = t[e.dataset.i]);
+  document.getElementById("lang").textContent = t.sw;
+  document.getElementById("apps").innerHTML = APPS.map(a => {
+    const meta = ["APK", `${t.ver} ${a.version}`, size(a.size, t, l), t.need.replace("{v}", a.minAndroid)].filter(Boolean).join(" · ");
+    return `<li class="app" style="--c:${a.color};--on:${a.on}">
+      <img src="${a.icon}" alt="" width="72" height="72">
+      <div><h2>${esc(a.name[l])}</h2><p>${esc(a.text[l])}</p><p class="meta">${esc(meta)}</p></div>
+      <div class="act"><a class="btn" href="${a.url}" download>↓ ${t.dl} ${esc(a.name[l])}</a>${a.site ? `<a class="link" href="${a.site}">${t.site}</a>` : ""}</div>
+      ${a.sha256 ? `<details><summary>${t.sum}</summary><code>${a.sha256}</code></details>` : ""}
+    </li>`;
+  }).join("");
+  try { localStorage.lang = l } catch (e) {}
+}
+let lang; try { lang = localStorage.lang } catch (e) {}
+if (!lang) lang = (navigator.language || "").toLowerCase().startsWith("ru") ? "ru" : "en";
+render(lang);
+document.getElementById("lang").onclick = () => render(document.documentElement.lang === "ru" ? "en" : "ru");
+</script>
+</body>
+</html>
