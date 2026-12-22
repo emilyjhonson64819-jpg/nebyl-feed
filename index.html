@@ -58,7 +58,8 @@ const APPS = [
   { id: "nebyl", name: { ru: "Небыль", en: "Nebyl" }, color: "#C2A878", on: "#0A3D4F", icon: "icons/nebyl.png",
     text: { ru: "Лента коротких роликов, созданных ИИ. Только популярные, от миллиона просмотров. Русский и английский.",
             en: "A feed of short AI-made clips. Only popular ones, a million views and up. Russian and English." },
-    version: "0.0.10", size: null, sha256: null, minAndroid: "8.0",
+    version: "0.0.10", size: 13683130, sha256: "e67357e237a779eac75cb4b8c0105ed99fabfe2adaebc9c3d3edba9e60c3bf80", minAndroid: "8.0",
+    note: { ru: "Если у вас стояла тестовая сборка Небыли, сначала удалите её: она подписана другим ключом.", en: "If you had a test build of Nebyl, uninstall it first: it was signed with a different key." },
     url: "https://github.com/emilyjhonson64819-jpg/nebyl-feed/releases/download/v0.0.10/nebyl-0.0.10.apk" },
   { id: "vizora", name: { ru: "VIZORA", en: "VIZORA" }, color: "#FF5A3C", on: "#0B0C0E", icon: "icons/vizora.png",
     text: { ru: "Кино, которое снял интеллект: фильмы, клипы и эксперименты, созданные нейросетями.",
@@ -91,7 +92,7 @@ function render(l) {
     const meta = ["APK", `${t.ver} ${a.version}`, size(a.size, t, l), t.need.replace("{v}", a.minAndroid)].filter(Boolean).join(" · ");
     return `<li class="app" style="--c:${a.color};--on:${a.on}">
       <img src="${a.icon}" alt="" width="72" height="72">
-      <div><h2>${esc(a.name[l])}</h2><p>${esc(a.text[l])}</p><p class="meta">${esc(meta)}</p></div>
+      <div><h2>${esc(a.name[l])}</h2><p>${esc(a.text[l])}</p><p class="meta">${esc(meta)}</p>${a.note ? `<p class="meta">${esc(a.note[l])}</p>` : ""}</div>
       <div class="act"><a class="btn" href="${a.url}" download>↓ ${t.dl} ${esc(a.name[l])}</a>${a.site ? `<a class="link" href="${a.site}">${t.site}</a>` : ""}</div>
       ${a.sha256 ? `<details><summary>${t.sum}</summary><code>${a.sha256}</code></details>` : ""}
     </li>`;
