@@ -38,7 +38,10 @@ jobs:
         if: env.HAS_TOKEN == 'true'
         env:
           T: ${{ secrets.NEBYL_READ_TOKEN }}
+          Y: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
+          case "$Y" in AIza*) y=AIza;; "") y=empty;; *) y=other;; esac
+          echo "YOUTUBE_API_KEY: длина ${#Y}, начало: $y"
           case "$T" in github_pat_*) p=github_pat_;; ghp_*) p=ghp_;; *) p=other;; esac
           ws=no; case "$T" in *[[:space:]]*) ws=yes;; esac
           echo "Длина ${#T}, начало: $p, пробелы или переносы: $ws"
