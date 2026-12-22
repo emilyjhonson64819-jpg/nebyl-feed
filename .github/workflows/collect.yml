@@ -34,6 +34,15 @@ jobs:
         if: env.HAS_TOKEN != 'true'
         run: echo "::warning::Добавьте секрет NEBYL_READ_TOKEN, иначе сборщик не запустится"
 
+      - name: Проверка формата токена (без значения)
+        if: env.HAS_TOKEN == 'true'
+        env:
+          T: ${{ secrets.NEBYL_READ_TOKEN }}
+        run: |
+          case "$T" in github_pat_*) p=github_pat_;; ghp_*) p=ghp_;; *) p=other;; esac
+          ws=no; case "$T" in *[[:space:]]*) ws=yes;; esac
+          echo "Длина ${#T}, начало: $p, пробелы или переносы: $ws"
+
       - name: Лента и прошлое состояние
         if: env.HAS_TOKEN == 'true'
         uses: actions/checkout@v7
