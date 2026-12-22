@@ -69,8 +69,6 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v6
         if: env.HAS_TOKEN == 'true'
-        with:
-          build-root-directory: src
 
       - name: Собрать ленту
         if: env.HAS_TOKEN == 'true'

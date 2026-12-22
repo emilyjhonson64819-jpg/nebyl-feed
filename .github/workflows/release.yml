@@ -61,8 +61,6 @@ jobs:
           java-version: "17"
 
       - uses: gradle/actions/setup-gradle@v6
-        with:
-          build-root-directory: src
 
       - name: Собрать подписанный APK
         working-directory: src
