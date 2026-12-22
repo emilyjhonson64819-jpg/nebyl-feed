@@ -1,0 +1,87 @@
+# Выпуск Nebyl: собирает APK из приватного nebyl, подписывает постоянным ключом
+# и выкладывает в GitHub Release этого репозитория. Запуск только вручную.
+#
+# Секреты этого репозитория:
+#   NEBYL_READ_TOKEN         токен на чтение nebyl (тот же, что у сборщика ленты)
+#   NEBYL_KEYSTORE_BASE64    файл ключа nebyl-release.jks в base64
+#   NEBYL_KEYSTORE_PASSWORD  пароль хранилища (он же пароль ключа)
+#   NEBYL_KEY_ALIAS          имя ключа, обычно nebyl
+name: release
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Проверка секретов (без значений)
+        env:
+          T: ${{ secrets.NEBYL_READ_TOKEN }}
+          K: ${{ secrets.NEBYL_KEYSTORE_BASE64 }}
+          P: ${{ secrets.NEBYL_KEYSTORE_PASSWORD }}
+          A: ${{ secrets.NEBYL_KEY_ALIAS }}
+        run: |
+          bad=0
+          case "$T" in github_pat_*|ghp_*) ;; "") echo "::error::Нет секрета NEBYL_READ_TOKEN"; bad=1;; *) echo "::error::NEBYL_READ_TOKEN не похож на токен GitHub"; bad=1;; esac
+          [ -n "$P" ] || { echo "::error::Нет секрета NEBYL_KEYSTORE_PASSWORD"; bad=1; }
+          [ -n "$A" ] || { echo "::error::Нет секрета NEBYL_KEY_ALIAS"; bad=1; }
+          if [ -z "$K" ]; then echo "::error::Нет секрета NEBYL_KEYSTORE_BASE64"; bad=1
+          elif ! printf '%s' "$K" | tr -d ' \r\n' | base64 -d > "$RUNNER_TEMP/release.jks" 2>/dev/null; then
+            echo "::error::NEBYL_KEYSTORE_BASE64 не читается как base64"; bad=1
+          elif [ -n "$P" ] && [ -n "$A" ]; then
+            if ! keytool -list -keystore "$RUNNER_TEMP/release.jks" -storepass "$P" >/dev/null 2>&1; then
+              echo "::error::Ключ не открывается: неверный NEBYL_KEYSTORE_PASSWORD или испорчен NEBYL_KEYSTORE_BASE64"; bad=1
+            elif ! keytool -list -keystore "$RUNNER_TEMP/release.jks" -storepass "$P" -alias "$A" >/dev/null 2>&1; then
+              echo "::error::В ключе нет имени из NEBYL_KEY_ALIAS"; bad=1
+            fi
+          fi
+          [ $bad = 0 ] && echo "Секреты в порядке"
+          exit $bad
+
+      - name: Код nebyl
+        uses: actions/checkout@v7
+        with:
+          repository: emilyjhonson64819-jpg/nebyl
+          token: ${{ secrets.NEBYL_READ_TOKEN }}
+          path: src
+          persist-credentials: false
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          build-root-directory: src
+
+      - name: Собрать подписанный APK
+        working-directory: src
+        env:
+          NEBYL_KEYSTORE_FILE: ${{ runner.temp }}/release.jks
+          NEBYL_KEYSTORE_PASSWORD: ${{ secrets.NEBYL_KEYSTORE_PASSWORD }}
+          NEBYL_KEY_ALIAS: ${{ secrets.NEBYL_KEY_ALIAS }}
+        run: |
+          ./gradlew -q :app:assembleRelease --console=plain
+          V=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts)
+          cp app/build/outputs/apk/release/app-release.apk "$RUNNER_TEMP/nebyl-$V.apk"
+          echo "VERSION=$V" >> "$GITHUB_ENV"
+          "$ANDROID_HOME"/build-tools/*/apksigner verify --print-certs "$RUNNER_TEMP/nebyl-$V.apk" | grep -E "DN|SHA-256" | head -2
+          rm -f "$RUNNER_TEMP/release.jks"
+
+      - name: Выложить в GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete "v$VERSION" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "v$VERSION" "$RUNNER_TEMP/nebyl-$VERSION.apk" --repo "$GITHUB_REPOSITORY" \
+            --title "Nebyl $VERSION" --notes "Лента ИИ-шортсов для Android 8 и новее." --latest
