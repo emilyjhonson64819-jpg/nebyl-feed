@@ -6,6 +6,7 @@
 # What it does:
 #   /        catalog of all apps (Russian), /en the same in English
 #   /atlas   the Облачный атлас download page that used to be at /
+#   /helptalk-check-*.apk  the HelpTalk trial app, shown when such a file is in the site folder
 #   /privacy, /privacy-en, /oblachny-atlas-*.apk, /hiromantia-*.apk and /api/* stay exactly as they were.
 # It backs up the site first (~/backups), checks nginx and the live pages after the switch and puts the old
 # page and nginx settings back if anything fails. Other sites in the same nginx container are not touched.
@@ -32,6 +33,9 @@ grep -q "server_name $DOMAIN;" "$conf" || fail "в $conf нет server_name $DOM
 grep -q '^    location / { return 404; }' "$conf" || fail "в $conf не найдена строка 'location / { return 404; }'. Ничего не изменено."
 atlas_apk=$(cd "$pub" && ls oblachny-atlas-*.apk 2>/dev/null | sort -V | tail -1)
 [[ -n $atlas_apk ]] || fail "в $pub нет oblachny-atlas-*.apk. Ничего не изменено."
+# The HelpTalk trial app has no site of its own: whoever releases it puts the file into the site folder.
+check_apk=$(cd "$pub" && ls helptalk-check-*.apk 2>/dev/null | sort -V | tail -1 || true)
+[[ -z $check_apk || $check_apk =~ ^helptalk-check-[0-9]+\.[0-9]+\.[0-9]+\.apk$ ]] || fail "неожиданное имя файла $check_apk в $pub. Ничего не изменено."
 for f in "$pub" "$SITE_DIR/config"; do
   touch "$f/.platform-write-test" 2>/dev/null && rm -f "$f/.platform-write-test" || fail "нет прав на запись в $f (владелец: $(stat -c %U "$f")). Ничего не изменено."
 done
@@ -78,9 +82,9 @@ else
   grep -q 'oblachny-atlas-' "$pub/index.html" || fail "на / не страница Облачного атласа и не каталог. Ничего не изменено."
   cp "$pub/index.html" "$tmp/atlas.html"
 fi
-python3 - "$tmp" "$pub/$atlas_apk" <<'PY'
+python3 - "$tmp" "$pub/$atlas_apk" "${check_apk:+$pub/$check_apk}" <<'PY'
 import base64, hashlib, json, os, re, sys, html, zipfile
-tmp, atlas_apk = sys.argv[1:]
+tmp, atlas_apk, check_apk = sys.argv[1:]
 
 def mb(n, lang):
     if n < 1_000_000:
@@ -149,6 +153,15 @@ if ht:
         "need": {"ru": "Android 6.0 или новее", "en": "Android 6.0 or newer"},
         "url": "https://helptalk.trustspeedy.org/download/helptalk.apk", "page": "https://helptalk.trustspeedy.org/",
         "page_label": {"ru": "Сайт", "en": "Website"},
+    })
+if check_apk:
+    check_bytes = open(check_apk, "rb").read()
+    APPS.append({
+        "name": {"ru": "HelpTalk: проверка", "en": "HelpTalk check"}, "color": "#64D2AE", "on": "#0B0C0E", "icon": "helptalk.png",
+        "text": {"ru": "Пробное приложение: проверяет, что ваш телефон позволяет будущему HelpTalk делать со звонками и сообщениями. Без доступа в интернет.",
+                 "en": "A trial app: checks what your phone lets the future HelpTalk do with calls and messages. No internet access."},
+        "version": re.search(r"helptalk-check-([0-9.]+)\.apk$", check_apk).group(1), "size": len(check_bytes),
+        "sha256": hashlib.sha256(check_bytes).hexdigest(), "url": "/" + os.path.basename(check_apk),
     })
 
 T = {
@@ -219,9 +232,9 @@ if not ht:
 PY
 
 # Two exact pages for nginx, next to "/": the Atlas page and the English catalog. Same headers as "/".
-python3 - "$conf" "$tmp/https.conf" <<'PY'
+python3 - "$conf" "$tmp/https.conf" "$check_apk" <<'PY'
 import re, sys
-src, out = sys.argv[1:]
+src, out, check_apk = sys.argv[1:]
 conf = open(src, encoding="utf-8").read()
 if "location = /atlas" not in conf:
     root = re.search(r"\n    location = / \{\n(.*?)\n    \}\n", conf, re.S)
@@ -232,6 +245,17 @@ if "location = /atlas" not in conf:
         f"    location = {path} {{\n" + body.replace("try_files /index.html", f"try_files /{page}") + "\n    }\n"
         for path, page in (("/atlas", "atlas.html"), ("/en", "en.html")))
     conf = conf.replace("    location / { return 404; }", blocks + "    location / { return 404; }", 1)
+# An Atlas release puts its own https.conf back and then runs this script, which adds the block again.
+if check_apk and "helptalk-check" not in conf:
+    lines = [r"    location ~ ^/(helptalk-check-[0-9]+\.[0-9]+\.[0-9]+\.apk)$ {",
+             "        types { application/vnd.android.package-archive apk; }",
+             "        add_header Content-Disposition 'attachment; filename=\"$1\"';",
+             '        add_header Cache-Control "no-cache" always;',
+             "        add_header X-Content-Type-Options nosniff always;",
+             "        add_header Referrer-Policy no-referrer always;",
+             '        add_header Strict-Transport-Security "max-age=31536000" always;',
+             "    }", ""]
+    conf = conf.replace("    location / { return 404; }", "\n".join(lines) + "    location / { return 404; }", 1)
 open(out, "w", encoding="utf-8").write(conf)
 PY
 
@@ -250,6 +274,7 @@ rollback() {
 }
 trap 'status=$?; [[ $status == 0 ]] || rollback; rm -rf "$tmp"' EXIT
 switched=1
+[[ -z $check_apk ]] || chmod a+r "$pub/$check_apk"
 chmod a+r "$tmp"/{atlas,index,en}.html "$tmp/https.conf"
 for page in atlas en index; do cp "$tmp/$page.html" "$pub/$page.next" && mv "$pub/$page.next" "$pub/$page.html"; done
 cp "$tmp/https.conf" "$conf.next" && mv "$conf.next" "$conf"
@@ -265,6 +290,9 @@ done
 curl -fsS --max-time 20 "$BASE/atlas" -o "$tmp/live.html" || fail "https://$DOMAIN/atlas не открывается"
 cmp -s "$tmp/live.html" "$pub/atlas.html" || fail "https://$DOMAIN/atlas отдаёт не страницу атласа"
 [[ $(curl -s -o /dev/null -w '%{http_code}' -r 0-0 --max-time 20 "$BASE/$atlas_apk") =~ ^20[06]$ ]] || fail "не скачивается $atlas_apk"
+if [[ -n $check_apk ]]; then
+  curl -fsS --max-time 30 "$BASE/$check_apk" -o "$tmp/live.apk" && cmp -s "$tmp/live.apk" "$pub/$check_apk" || fail "не скачивается $check_apk"
+fi
 [[ $(code /privacy) == "$privacy_before" ]] || fail "изменился ответ /privacy (было $privacy_before)"
 health_after=$(code /api/health)
 [[ $health_before == 404 || $health_after != 404 ]] || fail "перестал отвечать /api/health (было $health_before, стало $health_after)"
