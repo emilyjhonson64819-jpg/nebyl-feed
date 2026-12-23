@@ -89,4 +89,9 @@ jobs:
           git add feed.json state.json
           if git diff --cached --quiet; then echo "Лента не изменилась"; exit 0; fi
           git commit -q -m "feed: $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          # Пока шла сборка, в main мог попасть чужой коммит (сайт, каталог приложений).
+          for try in 1 2 3; do
+            git push && exit 0
+            git pull --rebase --quiet || exit 1
+          done
+          exit 1
