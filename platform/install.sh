@@ -56,7 +56,8 @@ c78479f4e77f32d217a969e324563671b7add83bae9c9466050cf98cedddb811 nebyl.png
 1a926d2eccafd21062d618be1a8976631846754909ea624ed68b45b0285d018d vizora.png
 SUMS
 curl -fsS --max-time 20 https://vizora.trustspeedy.org/vizora-apk.json -o "$tmp/vizora.json" 2>/dev/null || echo "{}" >"$tmp/vizora.json"
-curl -fsS --max-time 20 https://helptalk.trustspeedy.org/download/helptalk-apk.json -o "$tmp/helptalk.json" 2>/dev/null || echo "{}" >"$tmp/helptalk.json"
+curl -fsS --max-time 20 https://helptalk.trustspeedy.org/download/helptalk-apk.json -o "$tmp/helptalk.json" 2>/dev/null ||
+  curl -fsS --max-time 60 https://helptalk.trustspeedy.org/download/helptalk.apk -o "$tmp/helptalk.apk" 2>/dev/null || true
 
 say "Резервная копия"
 backup_dir=$HOME/backups
@@ -78,7 +79,7 @@ else
   cp "$pub/index.html" "$tmp/atlas.html"
 fi
 python3 - "$tmp" "$pub/$atlas_apk" <<'PY'
-import base64, hashlib, json, os, re, sys, html
+import base64, hashlib, json, os, re, sys, html, zipfile
 tmp, atlas_apk = sys.argv[1:]
 
 def mb(n, lang):
@@ -105,8 +106,12 @@ def published(name):
     return None
 
 vz = published("vizora.json") or {"version": "1.0.80", "size": 78263, "sha256": "89a4ccc15acd0a744d71f83cd5d04dfc08b9b7f2f216263db889d5d224328594"}
-# HelpTalk's site has no APK until its first publication with this file: then the app is left out, not a dead link.
 ht = published("helptalk.json")
+if not ht:  # published before HelpTalk had this file (December 2026): measure the APK itself, its version is not known
+    apk = os.path.join(tmp, "helptalk.apk")
+    if zipfile.is_zipfile(apk):
+        data = open(apk, "rb").read()
+        ht = {"version": "", "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
 
 APPS = [
     {
@@ -182,7 +187,7 @@ for lang, out in (("ru", "index.html"), ("en", "en.html")):
     items = []
     for a in APPS:
         need = a["need"][lang] if a.get("need") else t["need"]
-        meta = f"APK · {t['ver']} {a['version']} · {mb(a['size'], lang)} · {need}"
+        meta = "APK · " + (f"{t['ver']} {a['version']} · " if a["version"] else "") + f"{mb(a['size'], lang)} · {need}"
         note = f"<p class=\"meta\">{e(a['note'][lang])}</p>" if a.get("note") else ""
         page = f"<a class=\"link\" href=\"{e(a['page'])}\">{e(a['page_label'][lang])}</a>" if a.get("page") else ""
         items.append(f"""<li class="app" style="--c:{a['color']};--on:{a['on']}">
@@ -208,9 +213,9 @@ for lang, out in (("ru", "index.html"), ("en", "en.html")):
 """
     open(os.path.join(tmp, out), "w", encoding="utf-8").write(doc)
 for a in APPS:
-    print(f"{a['name']['ru']}: {a['version']}, {mb(a['size'], 'ru')}")
+    print(f"{a['name']['ru']}: {a['version'] or 'версия не указана'}, {mb(a['size'], 'ru')}")
 if not ht:
-    print("HelpTalk: пока не показан, на helptalk.trustspeedy.org ещё нет download/helptalk-apk.json. Опубликуйте HelpTalk и запустите установщик снова.")
+    print("ВНИМАНИЕ: HelpTalk не показан, с helptalk.trustspeedy.org не скачался APK. Запустите установщик ещё раз, когда сайт ответит.")
 PY
 
 # Two exact pages for nginx, next to "/": the Atlas page and the English catalog. Same headers as "/".
