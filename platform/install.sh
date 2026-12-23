@@ -9,7 +9,7 @@
 #   /privacy, /privacy-en, /oblachny-atlas-*.apk, /hiromantia-*.apk and /api/* stay exactly as they were.
 # It backs up the site first (~/backups), checks nginx and the live pages after the switch and puts the old
 # page and nginx settings back if anything fails. Other sites in the same nginx container are not touched.
-# Run it again at any time (for example after an Atlas release) to refresh the versions on the catalog.
+# Run it again at any time (for example after an Atlas or HelpTalk release) to refresh the versions on the catalog.
 set -euo pipefail
 
 SITE_DIR=${SITE_DIR:-/home/multer/botcrypto/deploy/certs/apk-site}
@@ -51,10 +51,12 @@ while read -r sum name; do
   echo "$sum  $tmp/$name" | sha256sum -c --quiet - || fail "у $name другая контрольная сумма. Ничего не изменено."
 done <<'SUMS'
 eeb815963918a58113241c32944797254d444146f33097adeb9f3d8f0d023ab5 atlas.png
+65b08af6010d837b8f81497a74d64f50f12a2c3ec300ecec221e6ce8e1da68d6 helptalk.png
 c78479f4e77f32d217a969e324563671b7add83bae9c9466050cf98cedddb811 nebyl.png
 1a926d2eccafd21062d618be1a8976631846754909ea624ed68b45b0285d018d vizora.png
 SUMS
 curl -fsS --max-time 20 https://vizora.trustspeedy.org/vizora-apk.json -o "$tmp/vizora.json" 2>/dev/null || echo "{}" >"$tmp/vizora.json"
+curl -fsS --max-time 20 https://helptalk.trustspeedy.org/download/helptalk-apk.json -o "$tmp/helptalk.json" 2>/dev/null || echo "{}" >"$tmp/helptalk.json"
 
 say "Резервная копия"
 backup_dir=$HOME/backups
@@ -91,13 +93,20 @@ def icon(name):
     return "data:image/png;base64," + base64.b64encode(open(os.path.join(tmp, name), "rb").read()).decode()
 
 atlas_bytes = open(atlas_apk, "rb").read()
-vz = {"version": "1.0.80", "size": 78263, "sha256": "89a4ccc15acd0a744d71f83cd5d04dfc08b9b7f2f216263db889d5d224328594"}
-try:
-    live = json.load(open(os.path.join(tmp, "vizora.json")))
-    if re.fullmatch(r"\d+(\.\d+)*", str(live.get("version", ""))) and re.fullmatch(r"[0-9a-f]{64}", str(live.get("sha256", ""))) and int(live.get("size", 0)) > 0:
-        vz = {k: live[k] for k in ("version", "size", "sha256")}
-except Exception:
-    pass
+
+def published(name):
+    """Version, size and checksum an app's own site gives for its APK, or None."""
+    try:
+        live = json.load(open(os.path.join(tmp, name)))
+        if re.fullmatch(r"\d+(\.\d+)*", str(live.get("version", ""))) and re.fullmatch(r"[0-9a-f]{64}", str(live.get("sha256", ""))) and int(live.get("size", 0)) > 0:
+            return {k: live[k] for k in ("version", "size", "sha256")}
+    except Exception:
+        pass
+    return None
+
+vz = published("vizora.json") or {"version": "1.0.80", "size": 78263, "sha256": "89a4ccc15acd0a744d71f83cd5d04dfc08b9b7f2f216263db889d5d224328594"}
+# HelpTalk's site has no APK until its first publication with this file: then the app is left out, not a dead link.
+ht = published("helptalk.json")
 
 APPS = [
     {
@@ -126,6 +135,16 @@ APPS = [
         "page_label": {"ru": "Сайт", "en": "Website"},
     },
 ]
+if ht:
+    APPS.append({
+        "name": {"ru": "HelpTalk", "en": "HelpTalk"}, "color": "#64D2AE", "on": "#0B0C0E", "icon": "helptalk.png",
+        "text": {"ru": "Помощник для переписки: собирает сообщения в одном месте и готовит ответы, а вы проверяете и отправляете.",
+                 "en": "An assistant for your messages: it gathers them in one place and drafts replies; you check and send."},
+        "version": ht["version"], "size": int(ht["size"]), "sha256": ht["sha256"],
+        "need": {"ru": "Android 6.0 или новее", "en": "Android 6.0 or newer"},
+        "url": "https://helptalk.trustspeedy.org/download/helptalk.apk", "page": "https://helptalk.trustspeedy.org/",
+        "page_label": {"ru": "Сайт", "en": "Website"},
+    })
 
 T = {
     "ru": {"title": "Наши приложения для Android", "lead": "Скачайте APK прямо отсюда. У каждого приложения подписаны версия, размер и контрольная сумма.",
@@ -162,7 +181,8 @@ for lang, out in (("ru", "index.html"), ("en", "en.html")):
     t = T[lang]
     items = []
     for a in APPS:
-        meta = f"APK · {t['ver']} {a['version']} · {mb(a['size'], lang)} · {t['need']}"
+        need = a["need"][lang] if a.get("need") else t["need"]
+        meta = f"APK · {t['ver']} {a['version']} · {mb(a['size'], lang)} · {need}"
         note = f"<p class=\"meta\">{e(a['note'][lang])}</p>" if a.get("note") else ""
         page = f"<a class=\"link\" href=\"{e(a['page'])}\">{e(a['page_label'][lang])}</a>" if a.get("page") else ""
         items.append(f"""<li class="app" style="--c:{a['color']};--on:{a['on']}">
@@ -189,6 +209,8 @@ for lang, out in (("ru", "index.html"), ("en", "en.html")):
     open(os.path.join(tmp, out), "w", encoding="utf-8").write(doc)
 for a in APPS:
     print(f"{a['name']['ru']}: {a['version']}, {mb(a['size'], 'ru')}")
+if not ht:
+    print("HelpTalk: пока не показан, на helptalk.trustspeedy.org ещё нет download/helptalk-apk.json. Опубликуйте HelpTalk и запустите установщик снова.")
 PY
 
 # Two exact pages for nginx, next to "/": the Atlas page and the English catalog. Same headers as "/".
