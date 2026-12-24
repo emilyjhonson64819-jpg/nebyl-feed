@@ -63,7 +63,7 @@ while read -r sum name; do
 done <<'SUMS'
 eeb815963918a58113241c32944797254d444146f33097adeb9f3d8f0d023ab5 atlas.png
 65b08af6010d837b8f81497a74d64f50f12a2c3ec300ecec221e6ce8e1da68d6 helptalk.png
-c78479f4e77f32d217a969e324563671b7add83bae9c9466050cf98cedddb811 nebyl.png
+45ea6a2af3fafca3d443a500589adcb0ae9110f283ac4897fdea8bc1d8945247 nebyl.png
 1a926d2eccafd21062d618be1a8976631846754909ea624ed68b45b0285d018d vizora.png
 SUMS
 curl -fsS --max-time 20 https://vizora.trustspeedy.org/vizora-apk.json -o "$tmp/vizora.json" 2>/dev/null || echo "{}" >"$tmp/vizora.json"
@@ -134,11 +134,11 @@ APPS = [
         "page": "/atlas", "page_label": {"ru": "Подробнее", "en": "More (in Russian)"},
     },
     {
-        "name": {"ru": "Небыль", "en": "Nebyl"}, "color": "#C2A878", "on": "#0A3D4F", "icon": "nebyl.png",
+        "name": {"ru": "Небыль", "en": "Nebyl"}, "color": "#E0736A", "on": "#2A1526", "icon": "nebyl.png",
         "text": {"ru": "Лента коротких роликов, созданных ИИ. Только популярные, от миллиона просмотров. Русский и английский.",
                  "en": "A feed of short AI-made clips. Only popular ones, a million views and up. Russian and English."},
-        "version": "0.0.12", "size": 13730006, "sha256": "9fecf8b1c7e01c4fba5ad6fbc2d09d4b4b11acca3b5d674088c9e96e11055fa2",
-        "url": "https://github.com/emilyjhonson64819-jpg/nebyl-feed/releases/download/v0.0.12/nebyl-0.0.12.apk",
+        "version": "0.0.13", "size": 13790991, "sha256": "c946feb7ed35e938907331f1fb9999ab135c2994bb61884421519ad4ceb2850a",
+        "url": "https://github.com/emilyjhonson64819-jpg/nebyl-feed/releases/download/v0.0.13/nebyl-0.0.13.apk",
         "note": {"ru": "Если стояла тестовая сборка Небыли, сначала удалите её: она подписана другим ключом.",
                  "en": "If you had a test build of Nebyl, uninstall it first: it was signed with a different key."},
     },
