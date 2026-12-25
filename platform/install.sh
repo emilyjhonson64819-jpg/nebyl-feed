@@ -6,8 +6,8 @@
 # What it does:
 #   /        catalog of all apps (Russian), /en the same in English
 #   /atlas   the Облачный атлас download page that used to be at /
-#   /helptalk-trial-*.apk  the trial of the new HelpTalk app, shown when such a file is in the site folder
-# Of HelpTalk only this trial is listed (owner, December 2026): no card for the web wrapper or the check app.
+#   /helptalk-trial-*.apk  the new HelpTalk app, shown when such a file is in the site folder
+# It is the only HelpTalk card and is called just «HelpTalk» (owner, December 2026): no web wrapper, no check app.
 #   /privacy, /privacy-en, /oblachny-atlas-*.apk, /hiromantia-*.apk and /api/* stay exactly as they were.
 # It backs up the site first (~/backups), checks nginx and the live pages after the switch and puts the old
 # page and nginx settings back if anything fails. Other sites in the same nginx container are not touched.
@@ -144,9 +144,9 @@ APPS = [
 if trial_apk:
     trial_bytes = open(trial_apk, "rb").read()
     APPS.append({
-        "name": {"ru": "HelpTalk проба", "en": "HelpTalk preview"}, "color": "#D7FF3E", "on": "#0B0C0E", "icon": "helptalk.png",
-        "text": {"ru": "Первая проба нового приложения HelpTalk. Ставится рядом с нынешним и не заменяет его. Без входа можно посмотреть пример.",
-                 "en": "A first preview of the new HelpTalk app. It installs next to the current one. An example works without signing in."},
+        "name": {"ru": "HelpTalk", "en": "HelpTalk"}, "color": "#D7FF3E", "on": "#0B0C0E", "icon": "helptalk.png",
+        "text": {"ru": "Помощник для переписки: собирает сообщения в одном месте и готовит ответы. Без входа можно посмотреть пример.",
+                 "en": "An assistant for your messages: it gathers them in one place and drafts replies. An example works without signing in."},
         "version": re.search(r"helptalk-trial-([0-9.]+)\.apk$", trial_apk).group(1), "size": len(trial_bytes),
         "sha256": hashlib.sha256(trial_bytes).hexdigest(), "url": "/" + os.path.basename(trial_apk),
     })
