@@ -62,7 +62,7 @@ while read -r sum name; do
 done <<'SUMS'
 eeb815963918a58113241c32944797254d444146f33097adeb9f3d8f0d023ab5 atlas.png
 65b08af6010d837b8f81497a74d64f50f12a2c3ec300ecec221e6ce8e1da68d6 helptalk.png
-45ea6a2af3fafca3d443a500589adcb0ae9110f283ac4897fdea8bc1d8945247 nebyl.png
+55f0329d7d004c22b17f111c2f99b4dfbde07265b5efeaa67f006e2cd4215775 figment.png
 1a926d2eccafd21062d618be1a8976631846754909ea624ed68b45b0285d018d vizora.png
 SUMS
 curl -fsS --max-time 20 https://vizora.trustspeedy.org/vizora-apk.json -o "$tmp/vizora.json" 2>/dev/null || echo "{}" >"$tmp/vizora.json"
@@ -124,12 +124,12 @@ APPS = [
         "page": "/atlas", "page_label": {"ru": "Подробнее", "en": "More (in Russian)"},
     },
     {
-        "name": {"ru": "Небыль", "en": "Nebyl"}, "color": "#E0736A", "on": "#2A1526", "icon": "nebyl.png",
-        "text": {"ru": "Лента коротких роликов, созданных ИИ. Только популярные, от миллиона просмотров. Русский и английский.",
-                 "en": "A feed of short AI-made clips. Only popular ones, a million views and up. Russian and English."},
-        "version": "0.0.18", "size": 2803199, "sha256": "9a70eac41bfeae936bb247f455b0228f409e19e237760bdd14bfe61f9c39b370",
-        "url": "https://github.com/emilyjhonson64819-jpg/nebyl-feed/releases/download/v0.0.18/nebyl-0.0.18.apk",
-        "note": {"ru": "Если стояла тестовая сборка Небыли, сначала удалите её: она подписана другим ключом.",
+        "name": {"ru": "Figment", "en": "Figment"}, "color": "#F04A36", "on": "#111111", "icon": "figment.png",
+        "text": {"ru": "Лента коротких роликов, созданных ИИ. Только популярные, от миллиона просмотров. Русский и английский. Раньше приложение называлось «Небыль».",
+                 "en": "A feed of short AI-made clips. Only popular ones, a million views and up. Russian and English. It used to be called Nebyl."},
+        "version": "0.0.19", "size": 3505032, "sha256": "995b9599cde909447a419fa054e90c5d5bd116fc4162a52a6191b37073dfbcc3",
+        "url": "https://github.com/emilyjhonson64819-jpg/nebyl-feed/releases/download/v0.0.19/nebyl-0.0.19.apk",
+        "note": {"ru": "Если стояла тестовая сборка «Небыли», сначала удалите её: она подписана другим ключом.",
                  "en": "If you had a test build of Nebyl, uninstall it first: it was signed with a different key."},
     },
     {
