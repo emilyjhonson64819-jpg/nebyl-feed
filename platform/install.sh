@@ -6,8 +6,8 @@
 # What it does:
 #   /        catalog of all apps (Russian), /en the same in English
 #   /atlas   the Облачный атлас download page that used to be at /
-#   /helptalk-check-*.apk  the HelpTalk phone check app, shown when such a file is in the site folder
-#   /helptalk-trial-*.apk  the first trial of the new HelpTalk app, shown the same way
+#   /helptalk-trial-*.apk  the trial of the new HelpTalk app, shown when such a file is in the site folder
+# Of HelpTalk only this trial is listed (owner, December 2026): no card for the web wrapper or the check app.
 #   /privacy, /privacy-en, /oblachny-atlas-*.apk, /hiromantia-*.apk and /api/* stay exactly as they were.
 # It backs up the site first (~/backups), checks nginx and the live pages after the switch and puts the old
 # page and nginx settings back if anything fails. Other sites in the same nginx container are not touched.
@@ -34,14 +34,13 @@ grep -q "server_name $DOMAIN;" "$conf" || fail "в $conf нет server_name $DOM
 grep -q '^    location / { return 404; }' "$conf" || fail "в $conf не найдена строка 'location / { return 404; }'. Ничего не изменено."
 atlas_apk=$(cd "$pub" && ls oblachny-atlas-*.apk 2>/dev/null | sort -V | tail -1)
 [[ -n $atlas_apk ]] || fail "в $pub нет oblachny-atlas-*.apk. Ничего не изменено."
-# The HelpTalk trial apps have no site of their own: whoever releases one puts the file into the site folder.
+# The HelpTalk trial app has no site of its own: whoever releases it puts the file into the site folder.
 local_apk() { # newest $1-X.Y.Z.apk in the site folder, or nothing
   local f
   f=$(cd "$pub" && ls "$1"-*.apk 2>/dev/null | sort -V | tail -1 || true)
   [[ -z $f || $f =~ ^$1-[0-9]+\.[0-9]+\.[0-9]+\.apk$ ]] || fail "неожиданное имя файла $f в $pub. Ничего не изменено."
   printf '%s' "$f"
 }
-check_apk=$(local_apk helptalk-check)
 trial_apk=$(local_apk helptalk-trial)
 for f in "$pub" "$SITE_DIR/config"; do
   touch "$f/.platform-write-test" 2>/dev/null && rm -f "$f/.platform-write-test" || fail "нет прав на запись в $f (владелец: $(stat -c %U "$f")). Ничего не изменено."
@@ -67,8 +66,6 @@ eeb815963918a58113241c32944797254d444146f33097adeb9f3d8f0d023ab5 atlas.png
 1a926d2eccafd21062d618be1a8976631846754909ea624ed68b45b0285d018d vizora.png
 SUMS
 curl -fsS --max-time 20 https://vizora.trustspeedy.org/vizora-apk.json -o "$tmp/vizora.json" 2>/dev/null || echo "{}" >"$tmp/vizora.json"
-curl -fsS --max-time 20 https://helptalk.trustspeedy.org/download/helptalk-apk.json -o "$tmp/helptalk.json" 2>/dev/null ||
-  curl -fsS --max-time 60 https://helptalk.trustspeedy.org/download/helptalk.apk -o "$tmp/helptalk.apk" 2>/dev/null || true
 
 say "Резервная копия"
 backup_dir=$HOME/backups
@@ -89,9 +86,9 @@ else
   grep -q 'oblachny-atlas-' "$pub/index.html" || fail "на / не страница Облачного атласа и не каталог. Ничего не изменено."
   cp "$pub/index.html" "$tmp/atlas.html"
 fi
-python3 - "$tmp" "$pub/$atlas_apk" "${check_apk:+$pub/$check_apk}" "${trial_apk:+$pub/$trial_apk}" <<'PY'
-import base64, hashlib, json, os, re, sys, html, zipfile
-tmp, atlas_apk, check_apk, trial_apk = sys.argv[1:]
+python3 - "$tmp" "$pub/$atlas_apk" "${trial_apk:+$pub/$trial_apk}" <<'PY'
+import base64, hashlib, json, os, re, sys, html
+tmp, atlas_apk, trial_apk = sys.argv[1:]
 
 def mb(n, lang):
     if n < 1_000_000:
@@ -117,13 +114,6 @@ def published(name):
     return None
 
 vz = published("vizora.json") or {"version": "1.0.80", "size": 78263, "sha256": "89a4ccc15acd0a744d71f83cd5d04dfc08b9b7f2f216263db889d5d224328594"}
-ht = published("helptalk.json")
-if not ht:  # published before HelpTalk had this file (December 2026): measure the APK itself, its version is not known
-    apk = os.path.join(tmp, "helptalk.apk")
-    if zipfile.is_zipfile(apk):
-        data = open(apk, "rb").read()
-        ht = {"version": "", "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
-
 APPS = [
     {
         "name": {"ru": "Облачный атлас", "en": "Cloud Atlas"}, "color": "#8FA8FF", "on": "#0E0C18", "icon": "atlas.png",
@@ -151,25 +141,6 @@ APPS = [
         "page_label": {"ru": "Сайт", "en": "Website"},
     },
 ]
-if ht:
-    APPS.append({
-        "name": {"ru": "HelpTalk", "en": "HelpTalk"}, "color": "#64D2AE", "on": "#0B0C0E", "icon": "helptalk.png",
-        "text": {"ru": "Помощник для переписки: собирает сообщения в одном месте и готовит ответы, а вы проверяете и отправляете.",
-                 "en": "An assistant for your messages: it gathers them in one place and drafts replies; you check and send."},
-        "version": ht["version"], "size": int(ht["size"]), "sha256": ht["sha256"],
-        "need": {"ru": "Android 6.0 или новее", "en": "Android 6.0 or newer"},
-        "url": "https://helptalk.trustspeedy.org/download/helptalk.apk", "page": "https://helptalk.trustspeedy.org/",
-        "page_label": {"ru": "Сайт", "en": "Website"},
-    })
-if check_apk:
-    check_bytes = open(check_apk, "rb").read()
-    APPS.append({
-        "name": {"ru": "HelpTalk: проверка", "en": "HelpTalk check"}, "color": "#64D2AE", "on": "#0B0C0E", "icon": "helptalk.png",
-        "text": {"ru": "Пробное приложение: проверяет, что ваш телефон позволяет будущему HelpTalk делать со звонками и сообщениями. Без доступа в интернет.",
-                 "en": "A trial app: checks what your phone lets the future HelpTalk do with calls and messages. No internet access."},
-        "version": re.search(r"helptalk-check-([0-9.]+)\.apk$", check_apk).group(1), "size": len(check_bytes),
-        "sha256": hashlib.sha256(check_bytes).hexdigest(), "url": "/" + os.path.basename(check_apk),
-    })
 if trial_apk:
     trial_bytes = open(trial_apk, "rb").read()
     APPS.append({
@@ -243,14 +214,12 @@ for lang, out in (("ru", "index.html"), ("en", "en.html")):
     open(os.path.join(tmp, out), "w", encoding="utf-8").write(doc)
 for a in APPS:
     print(f"{a['name']['ru']}: {a['version'] or 'версия не указана'}, {mb(a['size'], 'ru')}")
-if not ht:
-    print("ВНИМАНИЕ: HelpTalk не показан, с helptalk.trustspeedy.org не скачался APK. Запустите установщик ещё раз, когда сайт ответит.")
 PY
 
 # Two exact pages for nginx, next to "/": the Atlas page and the English catalog. Same headers as "/".
-python3 - "$conf" "$tmp/https.conf" "$check_apk" "$trial_apk" <<'PY'
+python3 - "$conf" "$tmp/https.conf" "$trial_apk" <<'PY'
 import re, sys
-src, out, check_apk, trial_apk = sys.argv[1:]
+src, out, trial_apk = sys.argv[1:]
 conf = open(src, encoding="utf-8").read()
 if "location = /atlas" not in conf:
     root = re.search(r"\n    location = / \{\n(.*?)\n    \}\n", conf, re.S)
@@ -262,17 +231,16 @@ if "location = /atlas" not in conf:
         for path, page in (("/atlas", "atlas.html"), ("/en", "en.html")))
     conf = conf.replace("    location / { return 404; }", blocks + "    location / { return 404; }", 1)
 # An Atlas release puts its own https.conf back and then runs this script, which adds the blocks again.
-for name, apk in (("helptalk-check", check_apk), ("helptalk-trial", trial_apk)):
-    if apk and name not in conf:
-        lines = [r"    location ~ ^/(%s-[0-9]+\.[0-9]+\.[0-9]+\.apk)$ {" % name,
-                 "        types { application/vnd.android.package-archive apk; }",
-                 "        add_header Content-Disposition 'attachment; filename=\"$1\"';",
-                 '        add_header Cache-Control "no-cache" always;',
-                 "        add_header X-Content-Type-Options nosniff always;",
-                 "        add_header Referrer-Policy no-referrer always;",
-                 '        add_header Strict-Transport-Security "max-age=31536000" always;',
-                 "    }", ""]
-        conf = conf.replace("    location / { return 404; }", "\n".join(lines) + "    location / { return 404; }", 1)
+if trial_apk and "helptalk-trial" not in conf:
+    lines = [r"    location ~ ^/(helptalk-trial-[0-9]+\.[0-9]+\.[0-9]+\.apk)$ {",
+             "        types { application/vnd.android.package-archive apk; }",
+             "        add_header Content-Disposition 'attachment; filename=\"$1\"';",
+             '        add_header Cache-Control "no-cache" always;',
+             "        add_header X-Content-Type-Options nosniff always;",
+             "        add_header Referrer-Policy no-referrer always;",
+             '        add_header Strict-Transport-Security "max-age=31536000" always;',
+             "    }", ""]
+    conf = conf.replace("    location / { return 404; }", "\n".join(lines) + "    location / { return 404; }", 1)
 open(out, "w", encoding="utf-8").write(conf)
 PY
 
@@ -291,7 +259,7 @@ rollback() {
 }
 trap 'status=$?; [[ $status == 0 ]] || rollback; rm -rf "$tmp"' EXIT
 switched=1
-for f in "$check_apk" "$trial_apk"; do [[ -z $f ]] || chmod a+r "$pub/$f"; done
+[[ -z $trial_apk ]] || chmod a+r "$pub/$trial_apk"
 chmod a+r "$tmp"/{atlas,index,en}.html "$tmp/https.conf"
 for page in atlas en index; do cp "$tmp/$page.html" "$pub/$page.next" && mv "$pub/$page.next" "$pub/$page.html"; done
 cp "$tmp/https.conf" "$conf.next" && mv "$conf.next" "$conf"
@@ -307,9 +275,7 @@ done
 curl -fsS --max-time 20 "$BASE/atlas" -o "$tmp/live.html" || fail "https://$DOMAIN/atlas не открывается"
 cmp -s "$tmp/live.html" "$pub/atlas.html" || fail "https://$DOMAIN/atlas отдаёт не страницу атласа"
 [[ $(curl -s -o /dev/null -w '%{http_code}' -r 0-0 --max-time 20 "$BASE/$atlas_apk") =~ ^20[06]$ ]] || fail "не скачивается $atlas_apk"
-for f in "$check_apk" "$trial_apk"; do
-  [[ -z $f ]] || { curl -fsS --max-time 30 "$BASE/$f" -o "$tmp/live.apk" && cmp -s "$tmp/live.apk" "$pub/$f"; } || fail "не скачивается $f"
-done
+[[ -z $trial_apk ]] || { curl -fsS --max-time 30 "$BASE/$trial_apk" -o "$tmp/live.apk" && cmp -s "$tmp/live.apk" "$pub/$trial_apk"; } || fail "не скачивается $trial_apk"
 [[ $(code /privacy) == "$privacy_before" ]] || fail "изменился ответ /privacy (было $privacy_before)"
 health_after=$(code /api/health)
 [[ $health_before == 404 || $health_after != 404 ]] || fail "перестал отвечать /api/health (было $health_before, стало $health_after)"
