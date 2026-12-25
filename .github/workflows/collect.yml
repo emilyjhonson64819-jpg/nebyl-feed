@@ -1,5 +1,6 @@
 # Сборщик ленты Nebyl. Код сборщика лежит в приватном nebyl и скачивается по токену на чтение,
-# здесь публикуется только результат: feed.json и state.json.
+# здесь публикуется только результат: feed.json (английский и русский, для старых версий),
+# feed-world.json (все языки) и state.json. 8 запусков в сутки по 1 200 единиц: почти вся бесплатная квота YouTube.
 #
 # Секреты этого репозитория:
 #   NEBYL_READ_TOKEN   fine-grained токен только на nebyl, Contents: Read-only
@@ -9,12 +10,15 @@ name: collect
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       max_searches:
         description: "Сколько поисков (каждый 100 единиц квоты)"
-        default: "20"
+        default: "7"
+      max_comments:
+        description: "Скольким роликам разобрать комментарии (каждый 1 единица квоты)"
+        default: "150"
 
 concurrency:
   group: collect
@@ -78,7 +82,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: >
           ./gradlew -q :collector:run --console=plain
-          --args="--out $GITHUB_WORKSPACE/feed-out --max-searches ${{ inputs.max_searches || '20' }} --report $GITHUB_STEP_SUMMARY"
+          --args="--out $GITHUB_WORKSPACE/feed-out --max-searches ${{ inputs.max_searches || '7' }} --max-comments ${{ inputs.max_comments || '150' }} --report $GITHUB_STEP_SUMMARY"
 
       - name: Опубликовать
         if: env.HAS_TOKEN == 'true'
@@ -86,7 +90,7 @@ jobs:
         run: |
           git config user.name "nebyl-collector"
           git config user.email "nebyl-collector@users.noreply.github.com"
-          git add feed.json state.json
+          git add feed.json feed-world.json state.json
           if git diff --cached --quiet; then echo "Лента не изменилась"; exit 0; fi
           git commit -q -m "feed: $(date -u +%Y-%m-%dT%H:%MZ)"
           # Пока шла сборка, в main мог попасть чужой коммит (сайт, каталог приложений).
