@@ -82,4 +82,4 @@ jobs:
         run: |
           gh release delete "v$VERSION" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true
           gh release create "v$VERSION" "$RUNNER_TEMP/nebyl-$VERSION.apk" --repo "$GITHUB_REPOSITORY" \
-            --title "Nebyl $VERSION" --notes "Лента ИИ-шортсов для Android 8 и новее." --latest
+            --title "Figment $VERSION" --notes "Лента ИИ-шортсов для Android 8 и новее." --latest
