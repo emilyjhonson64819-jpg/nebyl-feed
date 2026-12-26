@@ -11,6 +11,11 @@
 "own": 3.05,
 "theme": "sport"
 },
+"-3zA6hRyp3o": {
+"score": 2.53,
+"own": 1.79,
+"theme": "comedy"
+},
 "-49LzZ1pins": {
 "score": 2.9,
 "own": 4.1,
@@ -21,14 +26,49 @@
 "own": -3.16,
 "theme": "behind-scenes"
 },
+"-7Cb9JQgVdA": {
+"score": 0.69,
+"own": 0.26,
+"theme": "comedy"
+},
+"-83Y0k4D_Po": {
+"score": 3.41,
+"own": 3.95,
+"theme": "comedy"
+},
 "-9OrRRIaDSA": {
 "score": -5.0,
 "own": -2.75,
 "theme": null
 },
+"-ActJlEczi8": {
+"score": -0.85,
+"own": -1.28,
+"theme": "animals"
+},
 "-B0xSX3Ls3M": {
 "score": -5.0,
 "own": 0.67,
+"theme": null
+},
+"-BSEHzNVrL0": {
+"score": 3.92,
+"own": 3.5,
+"theme": "behind-scenes"
+},
+"-DTjbnVZ47M": {
+"score": -2.9,
+"own": -2.45,
+"theme": null
+},
+"-HRnm43acw4": {
+"score": 3.11,
+"own": 3.24,
+"theme": "nostalgia"
+},
+"-IXyr6eQOVI": {
+"score": 1.39,
+"own": -0.62,
 "theme": null
 },
 "-MmErmjw2vw": {
@@ -51,6 +91,11 @@
 "own": -4.5,
 "theme": "comedy"
 },
+"-WGaCzunC7Y": {
+"score": 3.83,
+"own": 4.39,
+"theme": "comedy"
+},
 "-avZRCrOn7o": {
 "score": -5.0,
 "own": -3.04,
@@ -71,6 +116,11 @@
 "own": -0.19,
 "theme": "horror"
 },
+"-mbs9SieY2w": {
+"score": 5.13,
+"own": 5.43,
+"theme": null
+},
 "-q1ocF-sra4": {
 "score": -5.0,
 "own": -1.71,
@@ -79,6 +129,26 @@
 "-rfgKX1oz3c": {
 "score": 2.66,
 "own": 1.75,
+"theme": null
+},
+"-tzacPLa_W4": {
+"score": 0.04,
+"own": 0.5,
+"theme": "animals"
+},
+"-uaVhU-20xw": {
+"score": -0.29,
+"own": -0.15,
+"theme": "animals"
+},
+"-xiFrIPTCUc": {
+"score": 1.55,
+"own": 1.98,
+"theme": null
+},
+"-zKvLF38MRk": {
+"score": 1.38,
+"own": 1.58,
 "theme": null
 },
 "-z_tBVZgmkY": {
@@ -95,6 +165,11 @@
 "score": 3.58,
 "own": 2.35,
 "theme": "history"
+},
+"03IR8flXSqo": {
+"score": 2.38,
+"own": 3.63,
+"theme": "monsters"
 },
 "04pXjP-QZv0": {
 "score": 5.3,
@@ -156,10 +231,25 @@
 "own": 1.44,
 "theme": "horror"
 },
+"0JtEgxv5Pug": {
+"score": 3.07,
+"own": 3.39,
+"theme": "behind-scenes"
+},
 "0WYgI02nIsA": {
 "score": 4.15,
 "own": 4.15,
 "theme": "comedy"
+},
+"0YjUzQf2qmU": {
+"score": -3.95,
+"own": -4.55,
+"theme": null
+},
+"0ZkbeN4Flmo": {
+"score": 5.14,
+"own": 5.94,
+"theme": "behind-scenes"
 },
 "0fI_x7nT2us": {
 "score": 3.73,
@@ -181,10 +271,35 @@
 "own": 1.28,
 "theme": "comedy"
 },
+"0jHSlmyN3wQ": {
+"score": -0.62,
+"own": -0.81,
+"theme": "animals"
+},
+"0lJ83cfpipg": {
+"score": 3.45,
+"own": 3.63,
+"theme": "comedy"
+},
+"0lz6VPluq1I": {
+"score": 3.11,
+"own": 2.3,
+"theme": "comedy"
+},
+"0nX5GaJf4gE": {
+"score": 2.02,
+"own": 2.86,
+"theme": "sport"
+},
 "0qYhxUqQrCU": {
 "score": 3.17,
 "own": 3.43,
 "theme": "comedy"
+},
+"0u8tTZJKGRs": {
+"score": -0.48,
+"own": -0.54,
+"theme": "animals"
 },
 "0v71KiV2hho": {
 "score": 3.16,
@@ -195,6 +310,11 @@
 "score": 1.94,
 "own": 1.3,
 "theme": "sport"
+},
+"12h6mTNZ12Q": {
+"score": 2.58,
+"own": 2.7,
+"theme": "comedy"
 },
 "15j1Nzp2n_o": {
 "score": -5.0,
@@ -216,10 +336,20 @@
 "own": -2.69,
 "theme": "toons"
 },
+"1BlQEuR9N_o": {
+"score": 3.18,
+"own": 2.76,
+"theme": "comedy"
+},
 "1C0iOY6aaoQ": {
 "score": -0.38,
 "own": -0.17,
 "theme": "fantasy"
+},
+"1CitDWmnTU0": {
+"score": -0.59,
+"own": -0.75,
+"theme": "animals"
 },
 "1Eg-8UEbRjs": {
 "score": 1.2,
@@ -266,10 +396,20 @@
 "own": 4.24,
 "theme": "action-stars"
 },
+"1SYFmRtCGog": {
+"score": 4.11,
+"own": 4.61,
+"theme": "comedy"
+},
 "1U91x53NSAI": {
 "score": -5.0,
 "own": -1.3,
 "theme": "comedy"
+},
+"1VEDZbblwK8": {
+"score": -0.74,
+"own": -0.38,
+"theme": null
 },
 "1X28akmf1uQ": {
 "score": 3.85,
@@ -316,6 +456,11 @@
 "own": 1.24,
 "theme": "comedy"
 },
+"1luiryUtWhQ": {
+"score": 2.46,
+"own": 1.97,
+"theme": "babies"
+},
 "1mf8STa1tR8": {
 "score": -5.0,
 "own": 3.05,
@@ -324,6 +469,11 @@
 "1mhURJFYbOQ": {
 "score": -0.71,
 "own": -1.48,
+"theme": "comedy"
+},
+"1qFdlDHdHSI": {
+"score": 2.07,
+"own": 1.27,
 "theme": "comedy"
 },
 "1ufFsuF61nQ": {
@@ -341,6 +491,11 @@
 "own": 0.97,
 "theme": null
 },
+"1xVsLUY02XA": {
+"score": -4.06,
+"own": -4.25,
+"theme": "comedy"
+},
 "1xYoM2pt24Y": {
 "score": 3.07,
 "own": 3.23,
@@ -356,6 +511,11 @@
 "own": 3.13,
 "theme": "comedy"
 },
+"20nER0DLv40": {
+"score": 1.91,
+"own": 2.64,
+"theme": "sport"
+},
 "210ET8l9khs": {
 "score": -5.0,
 "own": 2.17,
@@ -365,6 +525,11 @@
 "score": 3.49,
 "own": 3.97,
 "theme": "movies"
+},
+"21NL7K8JjHw": {
+"score": 0.77,
+"own": 0.42,
+"theme": null
 },
 "21tXDietdYE": {
 "score": 4.62,
@@ -386,14 +551,49 @@
 "own": 3.27,
 "theme": "nostalgia"
 },
+"26WC39TdTgo": {
+"score": 1.9,
+"own": 2.69,
+"theme": null
+},
+"2ARgRyMHTak": {
+"score": 3.17,
+"own": 2.76,
+"theme": "action-stars"
+},
 "2BzKxLk2VXo": {
 "score": -5.0,
 "own": -2.04,
 "theme": "animals"
 },
+"2DK3YU9k_7M": {
+"score": 1.22,
+"own": 1.32,
+"theme": null
+},
+"2DYbo992evo": {
+"score": 1.97,
+"own": 1.48,
+"theme": "comedy"
+},
+"2DuLU5erJvE": {
+"score": 0.96,
+"own": 2.34,
+"theme": "animals"
+},
 "2E1hDGQYfhk": {
 "score": 1.97,
 "own": 1.97,
+"theme": "comedy"
+},
+"2E5YlehAO6s": {
+"score": 2.03,
+"own": 0.45,
+"theme": "comedy"
+},
+"2KUvaeFLX_Y": {
+"score": 4.02,
+"own": 4.78,
 "theme": "comedy"
 },
 "2Li4Qykw_1w": {
@@ -415,6 +615,11 @@
 "score": 3.41,
 "own": 3.54,
 "theme": "animals"
+},
+"2NtOyhkLu9c": {
+"score": 3.95,
+"own": 4.29,
+"theme": "action-stars"
 },
 "2OV5Z-aDWcE": {
 "score": 0.78,
@@ -445,6 +650,16 @@
 "score": -0.77,
 "own": -1.15,
 "theme": "comedy"
+},
+"2b6qF3XRSko": {
+"score": 2.3,
+"own": 1.34,
+"theme": "comedy"
+},
+"2cJwkoNTYfE": {
+"score": 3.14,
+"own": 3.38,
+"theme": "sci-fi"
 },
 "2fSrCxYbcXU": {
 "score": 0.66,
@@ -541,10 +756,25 @@
 "own": 2.46,
 "theme": "sport"
 },
+"3CaIoLQ4494": {
+"score": 4.24,
+"own": 3.65,
+"theme": "horror"
+},
+"3CmwHE9y_qk": {
+"score": 3.27,
+"own": 3.64,
+"theme": null
+},
 "3Db97GA-gMM": {
 "score": 1.38,
 "own": 2.2,
 "theme": "nostalgia"
+},
+"3DoPH4qb2ZA": {
+"score": 3.22,
+"own": 3.5,
+"theme": "comedy"
 },
 "3GcjCgMQUtg": {
 "score": 3.16,
@@ -580,6 +810,16 @@
 "score": 3.27,
 "own": 3.55,
 "theme": "nostalgia"
+},
+"3OxZFCl2t4E": {
+"score": -3.65,
+"own": -4.24,
+"theme": "comedy"
+},
+"3PYEGnaFj4A": {
+"score": 2.6,
+"own": 4.03,
+"theme": "sport"
 },
 "3QstG4bGif0": {
 "score": 2.28,
@@ -626,6 +866,11 @@
 "own": 2.66,
 "theme": "horror"
 },
+"3bjSmw1I4VU": {
+"score": 3.48,
+"own": 3.35,
+"theme": "comedy"
+},
 "3bpNqlwX544": {
 "score": 0.9,
 "own": 1.25,
@@ -635,6 +880,11 @@
 "score": -5.0,
 "own": -0.73,
 "theme": null
+},
+"3nThOj5ACSM": {
+"score": -0.13,
+"own": 0.16,
+"theme": "animals"
 },
 "3pTiePKhMjk": {
 "score": 0.29,
@@ -671,6 +921,11 @@
 "own": 3.68,
 "theme": "sci-fi"
 },
+"3ukBS4IQg5c": {
+"score": 5.87,
+"own": 6.91,
+"theme": null
+},
 "3vPS3D-NumY": {
 "score": 3.3,
 "own": 3.58,
@@ -701,6 +956,11 @@
 "own": 3.08,
 "theme": "babies"
 },
+"47LbyJYe8vU": {
+"score": -0.23,
+"own": -1.64,
+"theme": "sport"
+},
 "4AiGxMKAvp8": {
 "score": 2.55,
 "own": 2.57,
@@ -710,6 +970,11 @@
 "score": -1.47,
 "own": -1.04,
 "theme": "toons"
+},
+"4Ekf0aYzOm0": {
+"score": 2.49,
+"own": 2.08,
+"theme": "sci-fi"
 },
 "4GY8Y0iOSQM": {
 "score": 5.0,
@@ -746,6 +1011,16 @@
 "own": 2.57,
 "theme": "comedy"
 },
+"4QP93FpKuM4": {
+"score": 3.03,
+"own": 3.07,
+"theme": "animals"
+},
+"4QzXzTVpxX8": {
+"score": 0.26,
+"own": -2.74,
+"theme": "comedy"
+},
 "4TgZWwg8MIA": {
 "score": 3.03,
 "own": 3.03,
@@ -780,6 +1055,11 @@
 "score": 3.0,
 "own": 3.0,
 "theme": "comedy"
+},
+"4acKSbWDlIY": {
+"score": 2.44,
+"own": 1.98,
+"theme": "nostalgia"
 },
 "4agFosRTeBU": {
 "score": 3.37,
@@ -821,10 +1101,25 @@
 "own": -0.8,
 "theme": "animals"
 },
+"4ibpJeeu6ag": {
+"score": -1.11,
+"own": -2.05,
+"theme": "fantasy"
+},
+"4lQIZB6gbf0": {
+"score": 2.4,
+"own": 2.2,
+"theme": "babies"
+},
 "4lijOdu1MVk": {
 "score": -5.0,
 "own": -0.52,
 "theme": null
+},
+"4oOY4X0g-uM": {
+"score": -0.03,
+"own": 0.36,
+"theme": "animals"
 },
 "4qmJFRw3cJ0": {
 "score": 1.05,
@@ -835,6 +1130,11 @@
 "score": -5.0,
 "own": 2.36,
 "theme": null
+},
+"4xp916mpDow": {
+"score": 1.98,
+"own": 1.16,
+"theme": "nostalgia"
 },
 "4zoVFwP1d70": {
 "score": 1.43,
@@ -871,6 +1171,11 @@
 "own": 2.9,
 "theme": "grandparents"
 },
+"59WH1BRxKAQ": {
+"score": -3.55,
+"own": -4.05,
+"theme": null
+},
 "5Anf23vA3xI": {
 "score": 1.59,
 "own": 0.53,
@@ -886,10 +1191,20 @@
 "own": 3.9,
 "theme": "comedy"
 },
+"5ECdJlCO9Vc": {
+"score": 3.85,
+"own": 3.28,
+"theme": null
+},
 "5HCU6qeKMkk": {
 "score": 0.71,
 "own": 0.02,
 "theme": null
+},
+"5KYFcI5Wbm0": {
+"score": 3.32,
+"own": 3.9,
+"theme": "behind-scenes"
 },
 "5PssoMDuJeY": {
 "score": 5.0,
@@ -916,6 +1231,16 @@
 "own": 2.72,
 "theme": "comedy"
 },
+"5S92vUNga1M": {
+"score": 2.46,
+"own": 1.98,
+"theme": "babies"
+},
+"5W65NyVMDUQ": {
+"score": 2.53,
+"own": 2.11,
+"theme": "babies"
+},
 "5XComAnM1Qo": {
 "score": -5.0,
 "own": -1.9,
@@ -931,6 +1256,11 @@
 "own": -1.72,
 "theme": null
 },
+"5bS5vkb53LI": {
+"score": -0.65,
+"own": -2.48,
+"theme": null
+},
 "5e8O2JGXnaA": {
 "score": 4.78,
 "own": 4.39,
@@ -941,10 +1271,20 @@
 "own": 0.87,
 "theme": "sport"
 },
+"5i9SpDGQTL8": {
+"score": 0.5,
+"own": -0.12,
+"theme": null
+},
 "5kQUulJx7iE": {
 "score": 2.47,
 "own": 2.23,
 "theme": "toons"
+},
+"5li4VnoH3fs": {
+"score": 2.26,
+"own": 1.62,
+"theme": "comedy"
 },
 "5maR2BG8cFE": {
 "score": 2.35,
@@ -991,10 +1331,25 @@
 "own": -0.87,
 "theme": "toons"
 },
+"5yunrGZsJ8E": {
+"score": 0.24,
+"own": -0.56,
+"theme": "sci-fi"
+},
 "6-y4Un16LnI": {
 "score": 3.26,
 "own": 2.72,
 "theme": "action-stars"
+},
+"64fSoE5_GaQ": {
+"score": 1.4,
+"own": -0.19,
+"theme": "animals"
+},
+"66qvGfjdlIY": {
+"score": 4.88,
+"own": 4.92,
+"theme": "monsters"
 },
 "67BNfthbkx0": {
 "score": 1.75,
@@ -1011,6 +1366,16 @@
 "own": 4.07,
 "theme": "sport"
 },
+"69muNrOUtlM": {
+"score": -1.86,
+"own": -2.06,
+"theme": "toons"
+},
+"6A6CVm5AxUU": {
+"score": 2.62,
+"own": 2.34,
+"theme": "nostalgia"
+},
 "6Duc4Vs47CA": {
 "score": 4.67,
 "own": 4.78,
@@ -1025,6 +1390,11 @@
 "score": -5.0,
 "own": 2.67,
 "theme": "romcom"
+},
+"6HR9YoJDK1I": {
+"score": 4.33,
+"own": 5.4,
+"theme": "comedy"
 },
 "6IazawOn-CU": {
 "score": 0.04,
@@ -1096,10 +1466,20 @@
 "own": 2.08,
 "theme": "toons"
 },
+"6jQ_BHrNwgs": {
+"score": 3.64,
+"own": 3.8,
+"theme": "sport"
+},
 "6lwh816VSiY": {
 "score": 1.07,
 "own": 0.67,
 "theme": "horror"
+},
+"6mzd4MkVjX8": {
+"score": 1.94,
+"own": 2.75,
+"theme": null
 },
 "6oRMig3MPls": {
 "score": 1.3,
@@ -1116,6 +1496,11 @@
 "own": 1.81,
 "theme": "history"
 },
+"6uk5QiqMBwU": {
+"score": 3.56,
+"own": 4.17,
+"theme": "babies"
+},
 "6xh95XvYxEo": {
 "score": 5.0,
 "own": 3.82,
@@ -1125,6 +1510,11 @@
 "score": 3.59,
 "own": 4.05,
 "theme": "sport"
+},
+"7--bffyZ7DM": {
+"score": 0.42,
+"own": -0.27,
+"theme": "comedy"
 },
 "7-lvs7GinfY": {
 "score": 2.33,
@@ -1141,6 +1531,11 @@
 "own": 4.24,
 "theme": "comedy"
 },
+"7349kPSVB0I": {
+"score": 2.68,
+"own": 2.39,
+"theme": "nostalgia"
+},
 "75S2o9tjed4": {
 "score": 5.0,
 "own": 3.24,
@@ -1155,6 +1550,11 @@
 "score": 3.87,
 "own": 3.95,
 "theme": "nostalgia"
+},
+"77TLkXQtklk": {
+"score": 3.19,
+"own": 3.11,
+"theme": "comedy"
 },
 "796MrxtPv7c": {
 "score": 1.83,
@@ -1211,6 +1611,11 @@
 "own": 2.41,
 "theme": "comedy"
 },
+"7SjhASMqVQI": {
+"score": 3.96,
+"own": 3.96,
+"theme": "sport"
+},
 "7SxL-MjxSic": {
 "score": 2.66,
 "own": 2.37,
@@ -1219,6 +1624,16 @@
 "7USWbrc8TE8": {
 "score": 2.93,
 "own": 3.27,
+"theme": "sport"
+},
+"7WHZ5Q-cwwo": {
+"score": 3.15,
+"own": 3.55,
+"theme": "behind-scenes"
+},
+"7WIpkJvCQVg": {
+"score": 0.98,
+"own": 0.79,
 "theme": "sport"
 },
 "7WamHHgPdwo": {
@@ -1241,20 +1656,50 @@
 "own": 2.98,
 "theme": "history"
 },
+"7a0fvUfA_xs": {
+"score": 2.81,
+"own": 2.68,
+"theme": "babies"
+},
+"7azSYMOYyiQ": {
+"score": 3.7,
+"own": 3.45,
+"theme": null
+},
 "7cPoPwLkkjw": {
 "score": 1.23,
 "own": 0.98,
 "theme": "comedy"
+},
+"7i3Cll15928": {
+"score": -0.1,
+"own": 0.22,
+"theme": "animals"
+},
+"7k5NknNuoUU": {
+"score": 2.11,
+"own": 2.04,
+"theme": null
 },
 "7p0rCMG8XNU": {
 "score": 2.28,
 "own": 2.28,
 "theme": "movies"
 },
+"7tiKwTkhxoE": {
+"score": -0.6,
+"own": -0.77,
+"theme": "animals"
+},
 "7tsaHkUg-eM": {
 "score": 2.72,
 "own": 3.44,
 "theme": "nostalgia"
+},
+"7vHOCSkqOic": {
+"score": 1.94,
+"own": 1.13,
+"theme": "toons"
 },
 "7wQzX0sG7mY": {
 "score": 3.46,
@@ -1301,6 +1746,16 @@
 "own": 2.62,
 "theme": "nostalgia"
 },
+"8C7BCDyTqjg": {
+"score": 3.71,
+"own": 4.96,
+"theme": null
+},
+"8G7KPenJy8M": {
+"score": 3.05,
+"own": 2.83,
+"theme": "comedy"
+},
 "8LpQTsrLg7U": {
 "score": 2.04,
 "own": 2.38,
@@ -1341,6 +1796,11 @@
 "own": 3.29,
 "theme": "animals"
 },
+"8g8yBMMUr6I": {
+"score": 2.87,
+"own": 2.79,
+"theme": "babies"
+},
 "8h7u1yrPF14": {
 "score": 4.31,
 "own": 4.11,
@@ -1370,6 +1830,11 @@
 "score": -5.0,
 "own": -0.25,
 "theme": "romcom"
+},
+"8u4m7A7ksrs": {
+"score": -0.41,
+"own": -0.4,
+"theme": "animals"
 },
 "8u6c9dMoU7c": {
 "score": -0.74,
@@ -1401,9 +1866,24 @@
 "own": 1.52,
 "theme": "toons"
 },
+"93UQTTrMOgs": {
+"score": 4.71,
+"own": 5.0,
+"theme": "comedy"
+},
+"954maM1WpiM": {
+"score": 0.51,
+"own": -0.16,
+"theme": "comedy"
+},
 "96iUY_u1ScA": {
 "score": -5.0,
 "own": -1.82,
+"theme": null
+},
+"97_3CH7ayd8": {
+"score": 1.82,
+"own": 2.52,
 "theme": null
 },
 "9AAfyyQkbOM": {
@@ -1426,6 +1906,21 @@
 "own": -0.34,
 "theme": "toons"
 },
+"9JMEVxDebAE": {
+"score": 2.12,
+"own": 3.12,
+"theme": null
+},
+"9K-QnncnfiE": {
+"score": 3.39,
+"own": 3.84,
+"theme": "babies"
+},
+"9KP6J1P09vE": {
+"score": 1.1,
+"own": 1.09,
+"theme": null
+},
 "9Kh_wzXxP0M": {
 "score": -0.56,
 "own": -1.68,
@@ -1435,6 +1930,16 @@
 "score": -5.0,
 "own": -0.9,
 "theme": "comedy"
+},
+"9NStt31dkGQ": {
+"score": 4.91,
+"own": 5.86,
+"theme": null
+},
+"9OOD6O_yb3A": {
+"score": 0.59,
+"own": -1.28,
+"theme": "animals"
 },
 "9PW7BHjQkNc": {
 "score": 3.42,
@@ -1446,6 +1951,16 @@
 "own": 2.77,
 "theme": "comedy"
 },
+"9Q8kpVyNsBg": {
+"score": 2.26,
+"own": 2.05,
+"theme": "comedy"
+},
+"9Vet5SzBhF0": {
+"score": 0.16,
+"own": -0.79,
+"theme": null
+},
 "9_NYxR6pEbU": {
 "score": 3.03,
 "own": 3.66,
@@ -1455,6 +1970,11 @@
 "score": -5.0,
 "own": -2.88,
 "theme": null
+},
+"9aFlOC1-SlM": {
+"score": -1.6,
+"own": -1.55,
+"theme": "comedy"
 },
 "9acYsXdYvuM": {
 "score": 2.77,
@@ -1476,6 +1996,11 @@
 "own": 1.89,
 "theme": "behind-scenes"
 },
+"9fYm2LL3ZWA": {
+"score": 3.19,
+"own": 3.64,
+"theme": "behind-scenes"
+},
 "9g8zRVDnAU8": {
 "score": 0.57,
 "own": -0.64,
@@ -1494,6 +2019,11 @@
 "9kCXrEIaEVA": {
 "score": -5.0,
 "own": -2.76,
+"theme": null
+},
+"9m3-7u_QzdE": {
+"score": 0.34,
+"own": -0.43,
 "theme": null
 },
 "9o0VAW3L5iU": {
@@ -1536,6 +2066,11 @@
 "own": 3.94,
 "theme": "comedy"
 },
+"A5xCPXb5hPY": {
+"score": 3.62,
+"own": 2.9,
+"theme": "behind-scenes"
+},
 "ABtNTmWaqJk": {
 "score": 2.19,
 "own": 2.1,
@@ -1561,10 +2096,20 @@
 "own": 2.51,
 "theme": "comedy"
 },
+"AM7eFSCVCBA": {
+"score": 4.35,
+"own": 5.8,
+"theme": "nostalgia"
+},
 "AR3A-A97e6g": {
 "score": 3.62,
 "own": 3.67,
 "theme": "action-stars"
+},
+"ARu3IMwmpD8": {
+"score": 3.69,
+"own": 3.04,
+"theme": "behind-scenes"
 },
 "ASsWVO3qjJs": {
 "score": 0.39,
@@ -1580,6 +2125,16 @@
 "score": -0.31,
 "own": -1.91,
 "theme": "horror"
+},
+"AWuR2WkAxW0": {
+"score": 1.67,
+"own": 0.43,
+"theme": "nostalgia"
+},
+"AZOsCv2TiDY": {
+"score": 4.83,
+"own": 5.84,
+"theme": null
 },
 "AbNhs22eUgE": {
 "score": 2.09,
@@ -1651,10 +2206,20 @@
 "own": 1.45,
 "theme": null
 },
+"AuKjK0fTlps": {
+"score": -1.35,
+"own": -2.27,
+"theme": "animals"
+},
 "Ax-p5iINnms": {
 "score": -5.0,
 "own": -2.59,
 "theme": null
+},
+"AxK0fydO3ho": {
+"score": 0.01,
+"own": -1.1,
+"theme": "toons"
 },
 "AyQmvd5urVQ": {
 "score": 3.55,
@@ -1666,10 +2231,20 @@
 "own": 0.95,
 "theme": "horror"
 },
+"Azzz50QcGgQ": {
+"score": 1.97,
+"own": 1.2,
+"theme": "sci-fi"
+},
 "B0lrQb0yhDM": {
 "score": 6.02,
 "own": 6.86,
 "theme": "behind-scenes"
+},
+"B3mKICrSpEc": {
+"score": 2.17,
+"own": 1.4,
+"theme": "comedy"
 },
 "B4c1D18ERpY": {
 "score": 5.05,
@@ -1681,10 +2256,20 @@
 "own": 2.71,
 "theme": "romcom"
 },
+"B9vAaoz5l28": {
+"score": 2.79,
+"own": 3.12,
+"theme": "comedy"
+},
 "BAGPBoMGTKg": {
 "score": 2.58,
 "own": 2.33,
 "theme": "babies"
+},
+"BDX-VgZqDj8": {
+"score": 3.78,
+"own": 4.3,
+"theme": "comedy"
 },
 "BDgxSmAuDbY": {
 "score": 2.43,
@@ -1695,6 +2280,11 @@
 "score": 2.85,
 "own": 2.56,
 "theme": "sport"
+},
+"BELcnEQtNcE": {
+"score": 1.72,
+"own": 0.18,
+"theme": "comedy"
 },
 "BFr3zWlApqY": {
 "score": 3.1,
@@ -1710,6 +2300,11 @@
 "score": -0.41,
 "own": -0.88,
 "theme": "comedy"
+},
+"BSlmOwaPQVU": {
+"score": -0.23,
+"own": -0.04,
+"theme": "animals"
 },
 "BWHcfamU2EE": {
 "score": 1.8,
@@ -1731,10 +2326,20 @@
 "own": 3.79,
 "theme": "comedy"
 },
+"BaeT5kCsRyE": {
+"score": 2.57,
+"own": 2.25,
+"theme": "sci-fi"
+},
 "Bbo8eCnNJxc": {
 "score": 2.86,
 "own": 2.81,
 "theme": null
+},
+"BboEC9iDkX0": {
+"score": -1.2,
+"own": -1.98,
+"theme": "animals"
 },
 "BeTM9P5wDK8": {
 "score": 2.24,
@@ -1745,6 +2350,11 @@
 "score": -0.33,
 "own": -2.43,
 "theme": "comedy"
+},
+"Bk-h1uJ6REY": {
+"score": 0.03,
+"own": 0.49,
+"theme": null
 },
 "BkkQ9v2l-t4": {
 "score": 1.14,
@@ -1786,6 +2396,11 @@
 "own": 1.52,
 "theme": "sport"
 },
+"C-g8FQzvJm0": {
+"score": 3.41,
+"own": 3.21,
+"theme": "comedy"
+},
 "C2v88mOBgW0": {
 "score": 2.36,
 "own": 2.36,
@@ -1816,6 +2431,11 @@
 "own": 2.91,
 "theme": "comedy"
 },
+"C96UwYmnX-g": {
+"score": 2.98,
+"own": 2.88,
+"theme": "sport"
+},
 "CBX1n4zV1nM": {
 "score": 2.71,
 "own": 3.88,
@@ -1841,6 +2461,11 @@
 "own": 5.04,
 "theme": "action-stars"
 },
+"COAyImLGEWs": {
+"score": 4.01,
+"own": 5.04,
+"theme": "animals"
+},
 "CPUl-lhdaVw": {
 "score": -5.0,
 "own": -0.44,
@@ -1850,6 +2475,11 @@
 "score": 1.63,
 "own": 1.67,
 "theme": "anime"
+},
+"CQNOsw1sMh0": {
+"score": 3.22,
+"own": 2.99,
+"theme": "comedy"
 },
 "CSv5SuWissY": {
 "score": 5.0,
@@ -1886,6 +2516,11 @@
 "own": -0.57,
 "theme": "anime"
 },
+"CYgtHg8oLLE": {
+"score": 3.4,
+"own": 2.5,
+"theme": null
+},
 "CYn8HdXFOd4": {
 "score": 3.67,
 "own": 3.55,
@@ -1911,10 +2546,20 @@
 "own": 0.25,
 "theme": "comedy"
 },
+"CgBqb_aZbec": {
+"score": 2.24,
+"own": 1.34,
+"theme": "babies"
+},
 "Chht2dl_qH4": {
 "score": -5.0,
 "own": 3.38,
 "theme": null
+},
+"CjVSY0GcSyc": {
+"score": 3.0,
+"own": 2.39,
+"theme": "comedy"
 },
 "CjbJPLyVYqM": {
 "score": -0.55,
@@ -1931,6 +2576,11 @@
 "own": 2.48,
 "theme": "comedy"
 },
+"ClIFfe7mKlQ": {
+"score": 0.16,
+"own": 1.42,
+"theme": null
+},
 "Cp-IztPTeDU": {
 "score": 5.0,
 "own": 1.22,
@@ -1940,6 +2590,11 @@
 "score": 5.0,
 "own": 2.13,
 "theme": null
+},
+"CwhAaWhn_eI": {
+"score": 3.15,
+"own": 2.69,
+"theme": "comedy"
 },
 "D-MPcFwE3n4": {
 "score": 3.04,
@@ -1961,10 +2616,20 @@
 "own": 4.59,
 "theme": "animals"
 },
+"D5UP9mjRRBM": {
+"score": 2.98,
+"own": 2.89,
+"theme": null
+},
 "D8Y72sDi34U": {
 "score": -5.0,
 "own": -0.84,
 "theme": "comedy"
+},
+"DB9XR2fshT8": {
+"score": 3.45,
+"own": 4.15,
+"theme": "history"
 },
 "DGJq-Jtv4Ds": {
 "score": -5.0,
@@ -1995,6 +2660,11 @@
 "score": 2.05,
 "own": 2.92,
 "theme": "romcom"
+},
+"DTLTujG42ks": {
+"score": -3.68,
+"own": -3.29,
+"theme": "comedy"
 },
 "DTUN41xxcB8": {
 "score": -5.0,
@@ -2041,6 +2711,11 @@
 "own": 1.92,
 "theme": "history"
 },
+"DdplP9zpuus": {
+"score": 3.02,
+"own": 3.14,
+"theme": "sport"
+},
 "DfBivrZ8Z90": {
 "score": 1.36,
 "own": 0.54,
@@ -2066,10 +2741,20 @@
 "own": 3.52,
 "theme": "animals"
 },
+"DsjtAo0tUD4": {
+"score": 1.94,
+"own": 2.71,
+"theme": "sport"
+},
 "Du3rSt7ZuXE": {
 "score": 5.0,
 "own": 2.18,
 "theme": null
+},
+"DvdtO0HPM48": {
+"score": 5.51,
+"own": 6.67,
+"theme": "behind-scenes"
 },
 "E-ayLVSec_A": {
 "score": 5.0,
@@ -2115,6 +2800,11 @@
 "score": 3.74,
 "own": 4.46,
 "theme": "behind-scenes"
+},
+"EJ9vipL7adY": {
+"score": 0.4,
+"own": -0.31,
+"theme": null
 },
 "EJispQiaD58": {
 "score": -5.0,
@@ -2166,6 +2856,21 @@
 "own": 1.56,
 "theme": "history"
 },
+"EYu_EmlQRzM": {
+"score": 2.38,
+"own": 2.3,
+"theme": "comedy"
+},
+"EYxVXR4Zxl8": {
+"score": 3.77,
+"own": 4.93,
+"theme": "sport"
+},
+"EZJ5kbKsBZY": {
+"score": 4.74,
+"own": 5.88,
+"theme": "comedy"
+},
 "EZS2EXNv-i8": {
 "score": 2.8,
 "own": 2.01,
@@ -2186,15 +2891,30 @@
 "own": 4.6,
 "theme": "behind-scenes"
 },
+"EcZxAnvgVhI": {
+"score": 3.0,
+"own": 2.52,
+"theme": "sport"
+},
 "Edlg2o_WQoY": {
 "score": 2.62,
 "own": 2.33,
 "theme": "comedy"
 },
+"EnuEjQZcMP8": {
+"score": 3.74,
+"own": 4.58,
+"theme": "nostalgia"
+},
 "EnzMiayMzLc": {
 "score": 5.0,
 "own": -2.06,
 "theme": "sport"
+},
+"Ep4fSOI5IR4": {
+"score": 2.81,
+"own": 1.28,
+"theme": "behind-scenes"
 },
 "EqvypgJ0V98": {
 "score": -5.0,
@@ -2205,6 +2925,11 @@
 "score": 3.46,
 "own": 4.01,
 "theme": "comedy"
+},
+"EsNxNzAMMbI": {
+"score": -2.56,
+"own": -2.07,
+"theme": null
 },
 "EskGk8kxd3k": {
 "score": 4.67,
@@ -2251,6 +2976,16 @@
 "own": 0.49,
 "theme": "toons"
 },
+"F4XG7S1eASY": {
+"score": 1.55,
+"own": 0.62,
+"theme": null
+},
+"F5XARRCDIkA": {
+"score": -3.67,
+"own": -3.67,
+"theme": "babies"
+},
 "F8i4_vVIIyw": {
 "score": 3.12,
 "own": 4.21,
@@ -2276,6 +3011,16 @@
 "own": 5.18,
 "theme": "sci-fi"
 },
+"FC_COspvxRM": {
+"score": 1.17,
+"own": 1.17,
+"theme": "sport"
+},
+"FFRYQeQfbc0": {
+"score": -4.62,
+"own": -5.17,
+"theme": null
+},
 "FIzhEqnAmHA": {
 "score": -0.62,
 "own": -0.42,
@@ -2286,9 +3031,19 @@
 "own": 0.09,
 "theme": null
 },
+"FMesb2PGACM": {
+"score": 3.87,
+"own": 4.29,
+"theme": "comedy"
+},
 "FPLeFVxzZKQ": {
 "score": 1.02,
 "own": 1.46,
+"theme": "comedy"
+},
+"FPO2KBiEjjs": {
+"score": 3.75,
+"own": 4.23,
 "theme": "comedy"
 },
 "FSDtgKLwK7s": {
@@ -2331,6 +3086,11 @@
 "own": 0.91,
 "theme": "comedy"
 },
+"Fci4085xsZ0": {
+"score": 5.29,
+"own": 5.74,
+"theme": null
+},
 "FdqvJkATqm8": {
 "score": 3.74,
 "own": 3.99,
@@ -2341,15 +3101,35 @@
 "own": 2.57,
 "theme": "sport"
 },
+"Fe7NtSGcD94": {
+"score": 3.22,
+"own": 3.68,
+"theme": "comedy"
+},
+"FfxdakIQ1Ss": {
+"score": 0.17,
+"own": -0.84,
+"theme": "sport"
+},
 "FlQBXF2eFvk": {
 "score": 1.79,
 "own": 2.29,
 "theme": "horror"
 },
+"FpvDScsbDQM": {
+"score": -1.04,
+"own": -1.66,
+"theme": "animals"
+},
 "FvfzX-Hd-PI": {
 "score": 2.77,
 "own": 2.74,
 "theme": "comedy"
+},
+"FwjIsgWhQ50": {
+"score": 1.19,
+"own": 1.27,
+"theme": "history"
 },
 "G20pWcmNVzc": {
 "score": -5.0,
@@ -2361,10 +3141,40 @@
 "own": 0.11,
 "theme": "horror"
 },
+"GAvBZwONYqM": {
+"score": 0.29,
+"own": -0.53,
+"theme": null
+},
+"GBU_lN99XPQ": {
+"score": 4.2,
+"own": 3.97,
+"theme": "comedy"
+},
 "GBWT3j0sWE4": {
 "score": 1.79,
 "own": 2.06,
 "theme": "animals"
+},
+"GCzxiEbAMJ0": {
+"score": 2.86,
+"own": 3.12,
+"theme": "babies"
+},
+"GDJOANGiDsA": {
+"score": 3.92,
+"own": 4.24,
+"theme": "comedy"
+},
+"GIqpCxHMBOg": {
+"score": 2.52,
+"own": 2.56,
+"theme": "anime"
+},
+"GKptqW_pyus": {
+"score": 4.2,
+"own": 3.97,
+"theme": "comedy"
 },
 "GPjiPGu86tE": {
 "score": 3.6,
@@ -2395,6 +3205,11 @@
 "score": -5.0,
 "own": -1.79,
 "theme": "comedy"
+},
+"GeTZiqcxfZc": {
+"score": 1.53,
+"own": 0.31,
+"theme": "history"
 },
 "GhLY_EjhcLM": {
 "score": 3.46,
@@ -2476,6 +3291,11 @@
 "own": -1.9,
 "theme": "romcom"
 },
+"H9Ra08VJ09A": {
+"score": 1.72,
+"own": 2.32,
+"theme": null
+},
 "HDqXd8nQywA": {
 "score": 2.77,
 "own": 2.52,
@@ -2526,6 +3346,11 @@
 "own": 2.68,
 "theme": "babies"
 },
+"HbTa4Glpo6A": {
+"score": 3.12,
+"own": 3.17,
+"theme": "action-stars"
+},
 "HeGKXpleZA4": {
 "score": 1.98,
 "own": 2.42,
@@ -2551,6 +3376,11 @@
 "own": 2.13,
 "theme": "movies"
 },
+"Hlfu1VWDl74": {
+"score": -1.0,
+"own": -1.43,
+"theme": null
+},
 "HoVGhhlQ3zw": {
 "score": 1.92,
 "own": 1.48,
@@ -2566,14 +3396,29 @@
 "own": 2.33,
 "theme": "comedy"
 },
+"HrA3m9-zkzY": {
+"score": 2.83,
+"own": 2.86,
+"theme": "nostalgia"
+},
 "Ht0yzoAr_mw": {
 "score": -0.76,
 "own": -0.87,
 "theme": "toons"
 },
+"HwjUeBOSOzo": {
+"score": 4.17,
+"own": 5.4,
+"theme": "babies"
+},
 "HxryWTNkY5s": {
 "score": -5.0,
 "own": -2.95,
+"theme": "comedy"
+},
+"Hz-Tb5ELXkU": {
+"score": 3.57,
+"own": 2.71,
 "theme": "comedy"
 },
 "I-o4ENflsls": {
@@ -2591,6 +3436,11 @@
 "own": 4.08,
 "theme": "sci-fi"
 },
+"I5JCyzLvtdQ": {
+"score": 2.55,
+"own": 2.36,
+"theme": "behind-scenes"
+},
 "I6H_7T-VD1M": {
 "score": 5.0,
 "own": -0.66,
@@ -2600,6 +3450,11 @@
 "score": 3.36,
 "own": 3.16,
 "theme": "comedy"
+},
+"IFY7RHIVN6E": {
+"score": 2.69,
+"own": 2.63,
+"theme": "sport"
 },
 "IGiu9SAfGig": {
 "score": 4.38,
@@ -2616,10 +3471,20 @@
 "own": 2.6,
 "theme": "movies"
 },
+"IePc-gZKbQo": {
+"score": 2.76,
+"own": 2.44,
+"theme": "action-stars"
+},
 "Ifv6i022sbM": {
 "score": -0.1,
 "own": -1.63,
 "theme": "comedy"
+},
+"Ih6gZ2gJZPQ": {
+"score": -1.28,
+"own": -2.14,
+"theme": "animals"
 },
 "IjX-RIuYSUM": {
 "score": 3.84,
@@ -2641,15 +3506,30 @@
 "own": 2.29,
 "theme": "comedy"
 },
+"Io6uxUKkIOA": {
+"score": 3.19,
+"own": 3.48,
+"theme": "sport"
+},
 "Ip-sK84iRE8": {
 "score": -5.0,
 "own": -1.47,
 "theme": "movies"
 },
+"IqnQ6pcOxY4": {
+"score": 2.49,
+"own": 3.8,
+"theme": "sport"
+},
 "IszS_j1HvbQ": {
 "score": 3.51,
 "own": 4.08,
 "theme": "babies"
+},
+"ItxuRlpO_cg": {
+"score": 3.64,
+"own": 4.02,
+"theme": "comedy"
 },
 "IufrCpctpmI": {
 "score": 1.61,
@@ -2666,10 +3546,20 @@
 "own": 1.46,
 "theme": null
 },
+"IzetDx6AK6w": {
+"score": -1.17,
+"own": -1.78,
+"theme": null
+},
 "J-r_Wypnl0Q": {
 "score": 3.57,
 "own": 4.11,
 "theme": "behind-scenes"
+},
+"J1zkOAEFyZY": {
+"score": 2.99,
+"own": 3.39,
+"theme": "babies"
 },
 "J2PUB0njd34": {
 "score": 3.12,
@@ -2686,10 +3576,25 @@
 "own": 2.41,
 "theme": "animals"
 },
+"J4FuLifXa1Q": {
+"score": 4.12,
+"own": 4.63,
+"theme": "comedy"
+},
 "J5vIRCKqH4A": {
 "score": -5.0,
 "own": -1.13,
 "theme": "action-stars"
+},
+"J88a6vBaqSg": {
+"score": 4.48,
+"own": 4.62,
+"theme": "behind-scenes"
+},
+"JAvJy52Y4CA": {
+"score": 2.09,
+"own": 1.51,
+"theme": "games"
 },
 "JAyY9kMS6hM": {
 "score": 2.71,
@@ -2721,6 +3626,11 @@
 "own": -0.22,
 "theme": "anime"
 },
+"JQiEtMJ31zg": {
+"score": 3.35,
+"own": 3.44,
+"theme": "comedy"
+},
 "JQshFQt4w-I": {
 "score": -5.0,
 "own": -3.61,
@@ -2730,6 +3640,11 @@
 "score": -5.0,
 "own": -0.57,
 "theme": null
+},
+"JUJjj-ioodc": {
+"score": 2.87,
+"own": 3.0,
+"theme": "behind-scenes"
 },
 "JUty6UvRgqM": {
 "score": -5.0,
@@ -2776,6 +3691,11 @@
 "own": 0.96,
 "theme": "animals"
 },
+"JasEDOM5-0c": {
+"score": 4.38,
+"own": 3.93,
+"theme": "horror"
+},
 "Jbz0DPkHxFQ": {
 "score": 0.94,
 "own": 0.48,
@@ -2785,6 +3705,11 @@
 "score": -0.74,
 "own": -2.94,
 "theme": "horror"
+},
+"JeXO85t2ENw": {
+"score": 1.97,
+"own": 1.31,
+"theme": "comedy"
 },
 "JeX_eA0Fhic": {
 "score": -5.0,
@@ -2834,6 +3759,16 @@
 "JtKeojigs-Q": {
 "score": -5.0,
 "own": -0.83,
+"theme": "comedy"
+},
+"Jz4qLi2TX8s": {
+"score": 2.36,
+"own": 1.98,
+"theme": "sport"
+},
+"K-mLJchh53s": {
+"score": 3.19,
+"own": 3.91,
 "theme": "comedy"
 },
 "K2hp8m6cyPw": {
@@ -2901,10 +3836,20 @@
 "own": -3.34,
 "theme": "comedy"
 },
+"KRhp7Peym0I": {
+"score": 0.56,
+"own": -0.05,
+"theme": "sport"
+},
 "KSKSMDj-azg": {
 "score": 2.02,
 "own": 2.68,
 "theme": "babies"
+},
+"KSXk5EfLdC0": {
+"score": 0.91,
+"own": -0.03,
+"theme": "toons"
 },
 "Kasq1e8rmyc": {
 "score": -5.0,
@@ -2931,6 +3876,16 @@
 "own": 1.13,
 "theme": "comedy"
 },
+"KiXpr39d1J0": {
+"score": 2.29,
+"own": 1.98,
+"theme": "sport"
+},
+"Klc1eBrF8V4": {
+"score": -2.1,
+"own": -0.86,
+"theme": "comedy"
+},
 "KltEO_7e-cI": {
 "score": 1.63,
 "own": 1.81,
@@ -2946,15 +3901,30 @@
 "own": 2.62,
 "theme": "animals"
 },
+"KsHHxeRttgw": {
+"score": 2.57,
+"own": 1.88,
+"theme": "comedy"
+},
 "Kw3ESstVhoU": {
 "score": 5.0,
 "own": 2.21,
+"theme": "sport"
+},
+"KxHAyo97cwI": {
+"score": -1.12,
+"own": 0.39,
 "theme": "sport"
 },
 "Ky4Uls1aOuU": {
 "score": 3.46,
 "own": 3.45,
 "theme": "behind-scenes"
+},
+"KyIjD6eL1oc": {
+"score": 1.18,
+"own": 1.24,
+"theme": null
 },
 "Kz7338YlswM": {
 "score": 1.33,
@@ -3011,6 +3981,11 @@
 "own": 2.69,
 "theme": "animals"
 },
+"LDjOKW3UT6w": {
+"score": 3.2,
+"own": 3.17,
+"theme": "anime"
+},
 "LGG_OPozhDU": {
 "score": 5.0,
 "own": 2.01,
@@ -3020,6 +3995,11 @@
 "score": 1.47,
 "own": 2.21,
 "theme": "comedy"
+},
+"LMyxYr_9Be8": {
+"score": -0.73,
+"own": -0.36,
+"theme": null
 },
 "LOYJMSFq_UU": {
 "score": 5.0,
@@ -3096,6 +4076,11 @@
 "own": -2.07,
 "theme": null
 },
+"LmSrUnjy2ec": {
+"score": 3.53,
+"own": 3.45,
+"theme": "comedy"
+},
 "LnhFegoB4kc": {
 "score": 1.92,
 "own": 2.29,
@@ -3121,6 +4106,11 @@
 "own": -1.55,
 "theme": null
 },
+"LxAxMyrcsfg": {
+"score": -1.75,
+"own": -3.08,
+"theme": "animals"
+},
 "Ly1Gfvh5xZo": {
 "score": 1.94,
 "own": 2.47,
@@ -3130,6 +4120,16 @@
 "score": -5.0,
 "own": -4.87,
 "theme": "comedy"
+},
+"Lz1bzoEkSxk": {
+"score": 2.05,
+"own": 1.2,
+"theme": "comedy"
+},
+"M1qPdkvfQCc": {
+"score": 0.86,
+"own": -0.13,
+"theme": "toons"
 },
 "M2h7q5_xoyc": {
 "score": 1.81,
@@ -3141,6 +4141,11 @@
 "own": 0.52,
 "theme": "comedy"
 },
+"M56qfHAHPM8": {
+"score": 3.15,
+"own": 3.37,
+"theme": "comedy"
+},
 "M5aD89vxSHA": {
 "score": 3.36,
 "own": 3.73,
@@ -3150,6 +4155,11 @@
 "score": 2.17,
 "own": 2.8,
 "theme": "nostalgia"
+},
+"M81cRGSeYA4": {
+"score": 3.14,
+"own": 3.82,
+"theme": "comedy"
 },
 "MA7W1TmTDU4": {
 "score": -5.0,
@@ -3186,6 +4196,11 @@
 "own": 2.27,
 "theme": "comedy"
 },
+"MI2NoKelCUo": {
+"score": 0.48,
+"own": -0.16,
+"theme": "animals"
+},
 "MKEYrUlWcmQ": {
 "score": 1.41,
 "own": 2.08,
@@ -3204,6 +4219,11 @@
 "MRfNpSMx_p8": {
 "score": 1.98,
 "own": 1.47,
+"theme": "comedy"
+},
+"MSM3jJakEDY": {
+"score": 4.25,
+"own": 5.23,
 "theme": "comedy"
 },
 "MTnpRmj4rOQ": {
@@ -3226,6 +4246,11 @@
 "own": 0.98,
 "theme": "sci-fi"
 },
+"MWdFUmHQ0dw": {
+"score": 2.7,
+"own": 2.51,
+"theme": "sci-fi"
+},
 "MX509U4j8A4": {
 "score": -5.0,
 "own": -3.26,
@@ -3236,10 +4261,20 @@
 "own": 2.59,
 "theme": "nostalgia"
 },
+"MaTJaP7iO64": {
+"score": 3.12,
+"own": 2.98,
+"theme": "comedy"
+},
 "MbAXlPtgB3w": {
 "score": 3.47,
 "own": 3.16,
 "theme": "movies"
+},
+"McwW1xdMJFo": {
+"score": 3.65,
+"own": 4.54,
+"theme": "history"
 },
 "MdE4qsbq42Q": {
 "score": 5.69,
@@ -3265,6 +4300,11 @@
 "score": -0.26,
 "own": -0.25,
 "theme": "movies"
+},
+"MlczUQbEeKw": {
+"score": -5.04,
+"own": -5.64,
+"theme": "comedy"
 },
 "Mo3Qk1LDduM": {
 "score": -5.0,
@@ -3311,6 +4351,16 @@
 "own": 0.62,
 "theme": "nostalgia"
 },
+"N09dKE3mM2k": {
+"score": 2.44,
+"own": 2.14,
+"theme": "behind-scenes"
+},
+"N0H5r0sV5nU": {
+"score": 3.12,
+"own": 2.64,
+"theme": "comedy"
+},
 "N0jWaZ5BzZA": {
 "score": -5.0,
 "own": -1.22,
@@ -3325,6 +4375,11 @@
 "score": -5.0,
 "own": -3.1,
 "theme": "comedy"
+},
+"N2BzbNYWrHc": {
+"score": 4.64,
+"own": 5.03,
+"theme": null
 },
 "N3P3o8zhCg0": {
 "score": 4.24,
@@ -3341,6 +4396,11 @@
 "own": 0.09,
 "theme": "animals"
 },
+"N6nmG4mkdUA": {
+"score": 2.62,
+"own": 3.09,
+"theme": "sport"
+},
 "N8B2QvKgTrA": {
 "score": 2.2,
 "own": 2.3,
@@ -3356,6 +4416,11 @@
 "own": 2.67,
 "theme": "behind-scenes"
 },
+"NDKq5mICUr4": {
+"score": 4.02,
+"own": 3.98,
+"theme": "babies"
+},
 "NLDntEYMJ9E": {
 "score": 2.42,
 "own": 2.73,
@@ -3365,6 +4430,11 @@
 "score": -5.0,
 "own": -1.9,
 "theme": "toons"
+},
+"NPcau3edenU": {
+"score": 2.84,
+"own": 2.81,
+"theme": "comedy"
 },
 "NWQHCrukdG4": {
 "score": 2.9,
@@ -3376,6 +4446,11 @@
 "own": 2.49,
 "theme": "movies"
 },
+"NYmqV49QSsI": {
+"score": 2.72,
+"own": 2.64,
+"theme": "nostalgia"
+},
 "NZ1itrJ5HRA": {
 "score": 4.96,
 "own": 5.41,
@@ -3386,10 +4461,20 @@
 "own": 0.78,
 "theme": "comedy"
 },
+"Nbt-73BxD2A": {
+"score": 1.6,
+"own": 2.02,
+"theme": "sport"
+},
 "NcaDIpMXUS4": {
 "score": 5.0,
 "own": 1.86,
 "theme": null
+},
+"NhuBAPkEWgs": {
+"score": 5.79,
+"own": 6.74,
+"theme": "horror"
 },
 "Nmm9prpfeYY": {
 "score": 4.13,
@@ -3410,6 +4495,11 @@
 "score": -5.0,
 "own": -5.2,
 "theme": "animals"
+},
+"Npnl6gB7MDQ": {
+"score": 2.26,
+"own": 0.92,
+"theme": "comedy"
 },
 "Nq1EdhJ_41s": {
 "score": 2.75,
@@ -3435,6 +4525,16 @@
 "score": 2.29,
 "own": 2.46,
 "theme": "nostalgia"
+},
+"O1HVBR8jGkI": {
+"score": 3.02,
+"own": 3.18,
+"theme": "comedy"
+},
+"O2VT1ShWiaA": {
+"score": 1.06,
+"own": -1.14,
+"theme": "horror"
 },
 "O5jxvp7rT1w": {
 "score": -5.0,
@@ -3486,6 +4586,11 @@
 "own": 6.13,
 "theme": "comedy"
 },
+"ON0NepTCoxc": {
+"score": -0.7,
+"own": -0.97,
+"theme": "animals"
+},
 "ONqEuMndZTM": {
 "score": -5.0,
 "own": 1.66,
@@ -3506,10 +4611,45 @@
 "own": 1.74,
 "theme": "comedy"
 },
+"OXzRR4lF8tY": {
+"score": 4.39,
+"own": 4.87,
+"theme": "comedy"
+},
+"OaZKkPEO3iQ": {
+"score": 3.3,
+"own": 4.14,
+"theme": "comedy"
+},
 "Oc6tvj1D2OA": {
 "score": 2.64,
 "own": 3.09,
 "theme": "sci-fi"
+},
+"OcRsz7FPqXY": {
+"score": 2.64,
+"own": 1.67,
+"theme": "comedy"
+},
+"OgeQLloMjfo": {
+"score": -0.02,
+"own": -1.15,
+"theme": "comedy"
+},
+"OgrpDDP7LGw": {
+"score": 0.96,
+"own": 0.81,
+"theme": null
+},
+"Oh59MipQ-Cg": {
+"score": -2.36,
+"own": -1.37,
+"theme": "toons"
+},
+"Oh9mrBFnYPI": {
+"score": 0.64,
+"own": 1.7,
+"theme": "animals"
 },
 "OjtoiWAEKzM": {
 "score": 2.83,
@@ -3531,10 +4671,20 @@
 "own": 4.28,
 "theme": "sport"
 },
+"Oo6HEc_8PQw": {
+"score": 2.31,
+"own": 3.5,
+"theme": "monsters"
+},
 "Oo9FvBIlc0E": {
 "score": 5.0,
 "own": 2.53,
 "theme": "sport"
+},
+"OqLAiHAqgM4": {
+"score": 4.83,
+"own": 5.24,
+"theme": null
 },
 "OrfsL3VJrtY": {
 "score": 1.27,
@@ -3556,6 +4706,11 @@
 "own": 2.22,
 "theme": "comedy"
 },
+"OtxHZXWNQE8": {
+"score": 3.03,
+"own": 3.26,
+"theme": "nostalgia"
+},
 "OuvQGok6W4k": {
 "score": 2.55,
 "own": 2.6,
@@ -3566,6 +4721,11 @@
 "own": 1.27,
 "theme": "romcom"
 },
+"OwDD-xs_nkk": {
+"score": -0.87,
+"own": -1.31,
+"theme": "animals"
+},
 "OwFzDkR5gNw": {
 "score": 3.78,
 "own": 3.78,
@@ -3575,6 +4735,11 @@
 "score": -5.0,
 "own": -2.65,
 "theme": "romcom"
+},
+"Oyjb9NFc6S0": {
+"score": 1.89,
+"own": 1.93,
+"theme": "toons"
 },
 "OywqWXWvu8g": {
 "score": 0.51,
@@ -3626,6 +4791,11 @@
 "own": 1.47,
 "theme": "comedy"
 },
+"P9PIaa9fJiM": {
+"score": 2.83,
+"own": 2.71,
+"theme": "babies"
+},
 "P9YQALALqUs": {
 "score": 4.42,
 "own": 4.39,
@@ -3636,9 +4806,19 @@
 "own": 2.82,
 "theme": "sport"
 },
+"PCpI6cgX8HU": {
+"score": 1.62,
+"own": 2.06,
+"theme": "sport"
+},
 "PF3uIPahmaI": {
 "score": -5.0,
 "own": -1.74,
+"theme": "toons"
+},
+"PFEH45tyVVM": {
+"score": -1.21,
+"own": -3.6,
 "theme": "toons"
 },
 "PGV7xM7AExg": {
@@ -3661,6 +4841,16 @@
 "own": 2.44,
 "theme": "anime"
 },
+"PRpQCBNKwZ0": {
+"score": 0.93,
+"own": -0.04,
+"theme": null
+},
+"PS9ebhhOa8I": {
+"score": 2.6,
+"own": 2.29,
+"theme": "nostalgia"
+},
 "PWM1QI2xSlE": {
 "score": -5.0,
 "own": -0.94,
@@ -3670,6 +4860,11 @@
 "score": 2.24,
 "own": 2.86,
 "theme": "movies"
+},
+"PeFUIKqHkG4": {
+"score": 3.98,
+"own": 5.02,
+"theme": "babies"
 },
 "PfZ1dJnJ4aU": {
 "score": 2.23,
@@ -3681,6 +4876,11 @@
 "own": 1.68,
 "theme": null
 },
+"Pg9fJfAVLo4": {
+"score": 2.2,
+"own": 1.13,
+"theme": "comedy"
+},
 "PisQsUEFN5A": {
 "score": 0.69,
 "own": -0.31,
@@ -3690,6 +4890,16 @@
 "score": 2.41,
 "own": 2.39,
 "theme": "animals"
+},
+"Plfxndj_UIM": {
+"score": 2.12,
+"own": 1.22,
+"theme": "animals"
+},
+"PmxJdkVKMeM": {
+"score": 3.54,
+"own": 3.5,
+"theme": "action-stars"
 },
 "PoYoScdO3Ro": {
 "score": 2.14,
@@ -3701,15 +4911,30 @@
 "own": 4.97,
 "theme": null
 },
+"PqDEpLaWUqY": {
+"score": -0.57,
+"own": -0.71,
+"theme": "animals"
+},
 "PrMTYA1uAJg": {
 "score": 3.41,
 "own": 3.41,
 "theme": "movies"
 },
+"Psxqnc9ii34": {
+"score": -1.28,
+"own": -1.99,
+"theme": "history"
+},
 "PtmOxpcJbRU": {
 "score": -5.0,
 "own": -4.3,
 "theme": "comedy"
+},
+"Pvxb8gmDr-8": {
+"score": 2.25,
+"own": 1.75,
+"theme": "behind-scenes"
 },
 "Pw7Fxahz4cU": {
 "score": 5.0,
@@ -3725,6 +4950,11 @@
 "score": 5.0,
 "own": 0.64,
 "theme": null
+},
+"Q0XOyZJYbDQ": {
+"score": 3.01,
+"own": 3.27,
+"theme": "history"
 },
 "Q3AHk-Q1r8U": {
 "score": 4.67,
@@ -3761,6 +4991,11 @@
 "own": 3.3,
 "theme": "romcom"
 },
+"QIQyMdTq3lY": {
+"score": 3.3,
+"own": 3.34,
+"theme": "comedy"
+},
 "QJKig_tnZLY": {
 "score": 2.63,
 "own": 2.24,
@@ -3770,6 +5005,11 @@
 "score": 3.52,
 "own": 4.03,
 "theme": "sci-fi"
+},
+"QKggpy7raic": {
+"score": 3.09,
+"own": 2.91,
+"theme": "comedy"
 },
 "QL-z15dd4z8": {
 "score": 2.33,
@@ -3826,6 +5066,11 @@
 "own": 3.51,
 "theme": null
 },
+"QYaqybm7Pf4": {
+"score": 3.41,
+"own": 3.92,
+"theme": "sci-fi"
+},
 "Qa0fb0xMjSM": {
 "score": -5.0,
 "own": 4.29,
@@ -3835,6 +5080,11 @@
 "score": -5.0,
 "own": 3.27,
 "theme": "sport"
+},
+"QbuzaR3IqO4": {
+"score": 2.01,
+"own": 0.42,
+"theme": "comedy"
 },
 "Qd-DK9t2jVg": {
 "score": 1.97,
@@ -3871,6 +5121,11 @@
 "own": -1.92,
 "theme": "toons"
 },
+"QkgLh8scjxU": {
+"score": 2.08,
+"own": 0.7,
+"theme": "babies"
+},
 "QmVGeTfgfdc": {
 "score": 4.67,
 "own": 5.16,
@@ -3896,14 +5151,29 @@
 "own": 1.56,
 "theme": "nostalgia"
 },
+"QwaiwHEeIsg": {
+"score": -3.41,
+"own": -2.75,
+"theme": null
+},
 "QzJFXKi_39E": {
 "score": 2.21,
 "own": 1.92,
 "theme": "comedy"
 },
+"QzkDHR_sMIY": {
+"score": 1.12,
+"own": -0.23,
+"theme": "comedy"
+},
 "R-TpdSq5uB0": {
 "score": 1.14,
 "own": 0.13,
+"theme": "comedy"
+},
+"R-c8ZOEL_w0": {
+"score": 4.16,
+"own": 4.71,
 "theme": "comedy"
 },
 "R-oeynvymuA": {
@@ -3941,10 +5211,25 @@
 "own": 2.13,
 "theme": null
 },
+"RBOhtimdiOU": {
+"score": 0.82,
+"own": 0.47,
+"theme": "sport"
+},
 "RBURmy9YpRo": {
 "score": 3.24,
 "own": 3.47,
 "theme": "sci-fi"
+},
+"RCebJBaMQ3g": {
+"score": 3.16,
+"own": 3.41,
+"theme": "nostalgia"
+},
+"REtV-GvKElE": {
+"score": 2.16,
+"own": 1.56,
+"theme": "history"
 },
 "RFOGOZwAj7E": {
 "score": 1.39,
@@ -3991,6 +5276,11 @@
 "own": 1.98,
 "theme": "comedy"
 },
+"RRzOjMb6c_8": {
+"score": -2.92,
+"own": -2.78,
+"theme": "comedy"
+},
 "RS6AMhCGCOk": {
 "score": 2.97,
 "own": 3.54,
@@ -4014,6 +5304,11 @@
 "RV3IEGC217I": {
 "score": 3.27,
 "own": 3.63,
+"theme": "comedy"
+},
+"RVCWiabhnxs": {
+"score": 3.56,
+"own": 3.21,
 "theme": "comedy"
 },
 "RWC2ey-WtTY": {
@@ -4051,10 +5346,40 @@
 "own": -1.09,
 "theme": "toons"
 },
+"Rcc-rvYjD48": {
+"score": 2.98,
+"own": 2.7,
+"theme": "comedy"
+},
+"RdCVLhIutfE": {
+"score": 1.85,
+"own": 0.09,
+"theme": null
+},
+"RdmnaYPxsZo": {
+"score": 2.63,
+"own": 2.35,
+"theme": "nostalgia"
+},
 "RgRGI1Y6Ac8": {
 "score": -0.76,
 "own": -0.76,
 "theme": "animals"
+},
+"Rh9lWPVDrh0": {
+"score": -2.88,
+"own": -2.7,
+"theme": "comedy"
+},
+"RhZiadqwnM4": {
+"score": 0.07,
+"own": -0.97,
+"theme": null
+},
+"RjeMehmNSLU": {
+"score": 2.56,
+"own": 2.4,
+"theme": null
 },
 "RjqjYzDgVFE": {
 "score": -5.0,
@@ -4066,10 +5391,20 @@
 "own": -3.21,
 "theme": "toons"
 },
+"Rlvw2shYWO8": {
+"score": -0.59,
+"own": -0.76,
+"theme": "animals"
+},
 "RqwOZrIhERc": {
 "score": 3.57,
 "own": 4.11,
 "theme": null
+},
+"RsVt6SVLmis": {
+"score": 2.38,
+"own": 1.83,
+"theme": "comedy"
 },
 "RuqTzwmboVI": {
 "score": 4.47,
@@ -4081,6 +5416,11 @@
 "own": 3.16,
 "theme": "comedy"
 },
+"Rwcy3ER6pZI": {
+"score": -2.81,
+"own": -2.56,
+"theme": null
+},
 "RxW3GuWah3w": {
 "score": 5.0,
 "own": 2.77,
@@ -4090,6 +5430,11 @@
 "score": 3.06,
 "own": 3.61,
 "theme": "comedy"
+},
+"RzFBHOq8wkE": {
+"score": 3.69,
+"own": 4.66,
+"theme": null
 },
 "RzYve4wtOXU": {
 "score": 2.75,
@@ -4136,6 +5481,11 @@
 "own": -0.69,
 "theme": "animals"
 },
+"SB4KZYkYM0c": {
+"score": 3.99,
+"own": 4.57,
+"theme": "comedy"
+},
 "SBgi4f6Za0A": {
 "score": -1.05,
 "own": -1.05,
@@ -4146,6 +5496,11 @@
 "own": 6.14,
 "theme": "animals"
 },
+"SDEAst_pICg": {
+"score": 5.25,
+"own": 6.07,
+"theme": null
+},
 "SEjWOuG3CGM": {
 "score": 2.89,
 "own": 3.06,
@@ -4155,6 +5510,11 @@
 "score": 5.0,
 "own": 3.41,
 "theme": "comedy"
+},
+"SHxGI3yi-2k": {
+"score": 3.36,
+"own": 3.58,
+"theme": "babies"
 },
 "SKGkPTBS6Eg": {
 "score": 3.69,
@@ -4170,6 +5530,11 @@
 "score": 0.81,
 "own": 0.39,
 "theme": "anime"
+},
+"SNR9DKCztpY": {
+"score": 1.78,
+"own": 2.39,
+"theme": "sport"
 },
 "SPb7JIDOS2s": {
 "score": 5.0,
@@ -4196,10 +5561,20 @@
 "own": 1.04,
 "theme": "comedy"
 },
+"S_iZ3bz3X7I": {
+"score": 0.62,
+"own": 1.67,
+"theme": null
+},
 "SdKP_Z9M3p0": {
 "score": -5.0,
 "own": 2.95,
 "theme": "romcom"
+},
+"Sff2goT7uTA": {
+"score": 3.77,
+"own": 4.59,
+"theme": "babies"
 },
 "SkwItnU-Ex4": {
 "score": 4.1,
@@ -4236,6 +5611,11 @@
 "own": 3.64,
 "theme": "history"
 },
+"SuyIjY9Cbxg": {
+"score": 2.44,
+"own": 2.4,
+"theme": null
+},
 "SwlnTkxgRBI": {
 "score": -0.54,
 "own": -0.51,
@@ -4251,10 +5631,20 @@
 "own": 0.38,
 "theme": "fantasy"
 },
+"T6a7Anx63dg": {
+"score": 2.39,
+"own": 3.6,
+"theme": null
+},
 "TAD3dlV512I": {
 "score": 1.6,
 "own": 1.91,
 "theme": "horror"
+},
+"TC3iekowAdI": {
+"score": 2.2,
+"own": 1.68,
+"theme": "movies"
 },
 "THXynzpnDFI": {
 "score": 1.78,
@@ -4316,6 +5706,16 @@
 "own": -1.09,
 "theme": "babies"
 },
+"TZW_hfYSKaU": {
+"score": 5.25,
+"own": 6.16,
+"theme": "action-stars"
+},
+"TdHh9aTyKWc": {
+"score": -1.33,
+"own": -1.56,
+"theme": null
+},
 "TeeF_Hm9wK4": {
 "score": 2.57,
 "own": 2.13,
@@ -4336,10 +5736,20 @@
 "own": 1.44,
 "theme": "anime"
 },
+"Tlf1B2LtNLM": {
+"score": 0.23,
+"own": -0.72,
+"theme": "toons"
+},
 "Tm7bmx9UiYg": {
 "score": 0.16,
 "own": -0.4,
 "theme": "comedy"
+},
+"Tnbejq9hlOo": {
+"score": 0.0,
+"own": -1.17,
+"theme": null
 },
 "TudMxzg5K_Q": {
 "score": 3.0,
@@ -4381,10 +5791,20 @@
 "own": 3.33,
 "theme": "romcom"
 },
+"U3N9xMftWtc": {
+"score": 1.75,
+"own": 2.38,
+"theme": null
+},
 "U3RZ1AYYVh4": {
 "score": 2.22,
 "own": 2.67,
 "theme": "horror"
+},
+"U4Vd6I5KvSI": {
+"score": 3.51,
+"own": 4.55,
+"theme": "comedy"
 },
 "U4mc8rjUeIE": {
 "score": 2.89,
@@ -4415,6 +5835,11 @@
 "score": 3.12,
 "own": 3.07,
 "theme": "monsters"
+},
+"UASUnPWX6ko": {
+"score": 4.05,
+"own": 4.29,
+"theme": null
 },
 "UBK0wIfzqWg": {
 "score": 0.55,
@@ -4466,6 +5891,11 @@
 "own": -0.02,
 "theme": "comedy"
 },
+"UZuE77x3SIk": {
+"score": 5.34,
+"own": 6.33,
+"theme": "behind-scenes"
+},
 "U_gCemydOy4": {
 "score": 0.35,
 "own": 1.31,
@@ -4486,10 +5916,25 @@
 "own": 2.72,
 "theme": "comedy"
 },
+"Uc1k75-HPpQ": {
+"score": 1.62,
+"own": 1.08,
+"theme": "sport"
+},
+"UdS02lz0BRw": {
+"score": 2.17,
+"own": 3.16,
+"theme": "sport"
+},
 "Ueuc11zUqGY": {
 "score": 1.12,
 "own": 1.2,
 "theme": "comedy"
+},
+"UfAiXHB7mGE": {
+"score": 2.75,
+"own": 2.04,
+"theme": null
 },
 "UfVkK51VAgs": {
 "score": 2.83,
@@ -4530,6 +5975,11 @@
 "score": 3.83,
 "own": 4.65,
 "theme": "sci-fi"
+},
+"UqEkfUW2Lqs": {
+"score": 2.48,
+"own": 2.24,
+"theme": null
 },
 "UrvFw4WAnr8": {
 "score": 3.08,
@@ -4591,6 +6041,11 @@
 "own": -3.69,
 "theme": null
 },
+"VL6GE3xt91M": {
+"score": 2.64,
+"own": 2.42,
+"theme": "comedy"
+},
 "VL8YNt7g5Yw": {
 "score": -5.0,
 "own": -1.37,
@@ -4646,6 +6101,11 @@
 "own": 1.69,
 "theme": "horror"
 },
+"VVkq3MokwVQ": {
+"score": 3.01,
+"own": 3.54,
+"theme": null
+},
 "VXNnkJG2M9A": {
 "score": 2.04,
 "own": 2.28,
@@ -4661,9 +6121,19 @@
 "own": 0.93,
 "theme": "games"
 },
+"VdqrV91juvA": {
+"score": 3.16,
+"own": 2.72,
+"theme": "comedy"
+},
 "VdrBf1xdlB8": {
 "score": 3.71,
 "own": 2.91,
+"theme": "comedy"
+},
+"VeREJ0z0Ndk": {
+"score": 3.58,
+"own": 3.56,
 "theme": "comedy"
 },
 "Vi4ioQB6-UI": {
@@ -4685,6 +6155,11 @@
 "score": -5.0,
 "own": -2.39,
 "theme": null
+},
+"VpibVJwykt4": {
+"score": 1.17,
+"own": -0.52,
+"theme": "comedy"
 },
 "Vq_uJX5T2H0": {
 "score": 1.51,
@@ -4731,6 +6206,16 @@
 "own": 3.34,
 "theme": "animals"
 },
+"W-tnKvyFQxs": {
+"score": 3.66,
+"own": 3.72,
+"theme": "comedy"
+},
+"W1WdY5OwOF4": {
+"score": 2.53,
+"own": 3.88,
+"theme": "sport"
+},
 "W1Wyq23Qa_g": {
 "score": 1.99,
 "own": 1.39,
@@ -4756,6 +6241,11 @@
 "own": 0.03,
 "theme": "comedy"
 },
+"W8OxclQdFnU": {
+"score": 4.6,
+"own": 5.93,
+"theme": "comedy"
+},
 "W8mtVBKiz_o": {
 "score": 2.14,
 "own": 2.24,
@@ -4765,6 +6255,11 @@
 "score": 3.73,
 "own": 3.82,
 "theme": "comedy"
+},
+"WF3EvBA-cgs": {
+"score": -1.82,
+"own": -3.22,
+"theme": "animals"
 },
 "WFYfCl77wNw": {
 "score": 2.93,
@@ -4811,9 +6306,29 @@
 "own": 0.38,
 "theme": "nostalgia"
 },
+"WO4KZ9HIsuY": {
+"score": 2.33,
+"own": 1.4,
+"theme": "comedy"
+},
 "WP5CgjBNbMQ": {
 "score": -5.0,
 "own": -1.65,
+"theme": "comedy"
+},
+"WPIgSBM1rYk": {
+"score": -0.74,
+"own": -0.38,
+"theme": "toons"
+},
+"WR-clr79QnM": {
+"score": 3.71,
+"own": 4.47,
+"theme": "babies"
+},
+"WS1b_VArkew": {
+"score": 3.69,
+"own": 2.53,
 "theme": "comedy"
 },
 "WTp328ATV3U": {
@@ -4831,6 +6346,11 @@
 "own": 1.98,
 "theme": "animals"
 },
+"Wab5pMWUk08": {
+"score": 1.81,
+"own": 0.35,
+"theme": "comedy"
+},
 "WbhecRKNZ1c": {
 "score": 2.39,
 "own": 2.72,
@@ -4840,6 +6360,11 @@
 "score": -5.0,
 "own": 0.55,
 "theme": "comedy"
+},
+"WelLeA7q4xU": {
+"score": -0.26,
+"own": -1.64,
+"theme": "animals"
 },
 "WhPjEMem8UU": {
 "score": 2.48,
@@ -4855,6 +6380,11 @@
 "score": 5.48,
 "own": 5.78,
 "theme": "behind-scenes"
+},
+"WkWD4j7Q64w": {
+"score": -1.58,
+"own": -2.06,
+"theme": null
 },
 "Wl4dXDnaynQ": {
 "score": 5.0,
@@ -4886,10 +6416,25 @@
 "own": -0.38,
 "theme": "romcom"
 },
+"WxflWW3LU-Y": {
+"score": 3.24,
+"own": 3.74,
+"theme": "monsters"
+},
+"WzVmKhuhBVM": {
+"score": 2.95,
+"own": 2.3,
+"theme": "comedy"
+},
 "X1TeF_8IXjg": {
 "score": 2.13,
 "own": 2.1,
 "theme": "comedy"
+},
+"X227b2Y4qjk": {
+"score": 0.26,
+"own": 0.95,
+"theme": "animals"
 },
 "X3KUmv8HyLM": {
 "score": 0.59,
@@ -4910,6 +6455,11 @@
 "score": -5.0,
 "own": 1.08,
 "theme": "romcom"
+},
+"X9gRP4DnFME": {
+"score": 3.87,
+"own": 4.47,
+"theme": "comedy"
 },
 "XAGeCaf9iyw": {
 "score": 2.31,
@@ -4935,6 +6485,16 @@
 "score": 1.89,
 "own": 2.23,
 "theme": "nostalgia"
+},
+"XJ_x8_WHPQw": {
+"score": -2.95,
+"own": -2.92,
+"theme": null
+},
+"XKL7UR9r0fM": {
+"score": 3.07,
+"own": 3.68,
+"theme": "comedy"
 },
 "XLE3UtRpBEk": {
 "score": 5.01,
@@ -4966,10 +6526,20 @@
 "own": -1.84,
 "theme": null
 },
+"XaChIMrtuUU": {
+"score": -0.22,
+"own": -0.01,
+"theme": "animals"
+},
 "Xg0o3DjBt-E": {
 "score": 1.77,
 "own": 1.4,
 "theme": "animals"
+},
+"XoYx2Alk7Ho": {
+"score": 2.16,
+"own": 1.42,
+"theme": "sci-fi"
 },
 "XqmQ05H9tiQ": {
 "score": -5.0,
@@ -4990,6 +6560,11 @@
 "score": 2.71,
 "own": 2.49,
 "theme": "babies"
+},
+"XvpxIMjuapE": {
+"score": 2.89,
+"own": 2.17,
+"theme": "comedy"
 },
 "Xw8QKLzlNHE": {
 "score": -1.94,
@@ -5031,6 +6606,16 @@
 "own": 2.41,
 "theme": "history"
 },
+"YDGZA-m8VDA": {
+"score": 1.23,
+"own": 0.76,
+"theme": "animals"
+},
+"YFPj24n0OjQ": {
+"score": 2.7,
+"own": 2.25,
+"theme": null
+},
 "YIfoa8I-yIE": {
 "score": 2.17,
 "own": 1.59,
@@ -5040,6 +6625,11 @@
 "score": -5.0,
 "own": -1.6,
 "theme": null
+},
+"YIyeXPeIrkI": {
+"score": 3.05,
+"own": 3.19,
+"theme": "romcom"
 },
 "YJUujbDNmj8": {
 "score": 5.0,
@@ -5051,6 +6641,11 @@
 "own": 3.51,
 "theme": "nostalgia"
 },
+"YRzKsbZUc04": {
+"score": 3.3,
+"own": 3.34,
+"theme": "comedy"
+},
 "YTVLQBBzBaU": {
 "score": 2.52,
 "own": 2.04,
@@ -5061,10 +6656,25 @@
 "own": 6.4,
 "theme": "comedy"
 },
+"YUUaY-6I6XM": {
+"score": -1.03,
+"own": -0.41,
+"theme": "comedy"
+},
+"YVH9mGDW5iM": {
+"score": 0.22,
+"own": 0.86,
+"theme": "animals"
+},
 "YY0v4G5ZlGE": {
 "score": 2.5,
 "own": 2.65,
 "theme": "comedy"
+},
+"YZ9RMgWKzEY": {
+"score": 0.82,
+"own": 0.53,
+"theme": null
 },
 "Y_eZiAxNv0I": {
 "score": -5.0,
@@ -5075,6 +6685,16 @@
 "score": 5.0,
 "own": 1.76,
 "theme": "toons"
+},
+"YfEs91rU7Do": {
+"score": 3.44,
+"own": 3.97,
+"theme": "comedy"
+},
+"YhAn9dw2cXo": {
+"score": -0.18,
+"own": -1.53,
+"theme": null
 },
 "YiEya5jBS70": {
 "score": 1.96,
@@ -5101,10 +6721,20 @@
 "own": -1.43,
 "theme": "toons"
 },
+"YtqMJ64NN9c": {
+"score": 1.87,
+"own": 2.56,
+"theme": "sport"
+},
 "Yui2Ae9ikfE": {
 "score": 3.39,
 "own": 4.2,
 "theme": "sport"
+},
+"YyrMSX81wFg": {
+"score": 2.82,
+"own": 2.17,
+"theme": null
 },
 "YzZFrKZUlGA": {
 "score": 2.1,
@@ -5135,6 +6765,16 @@
 "score": 0.82,
 "own": 0.18,
 "theme": "animals"
+},
+"ZEgx3PmjIKI": {
+"score": 2.3,
+"own": 2.43,
+"theme": null
+},
+"ZGFGKOw7Dfc": {
+"score": 2.49,
+"own": 2.08,
+"theme": "sport"
 },
 "ZHeJ1A5g6T0": {
 "score": -5.0,
@@ -5171,6 +6811,16 @@
 "own": 1.66,
 "theme": "animals"
 },
+"ZTlRIn7JymI": {
+"score": 0.28,
+"own": -0.61,
+"theme": "sport"
+},
+"ZU_KNmQD3IQ": {
+"score": 4.61,
+"own": 5.62,
+"theme": "comedy"
+},
 "ZUnQOY44AJ4": {
 "score": 1.11,
 "own": 0.77,
@@ -5181,10 +6831,25 @@
 "own": 5.47,
 "theme": "comedy"
 },
+"ZafAavpziTg": {
+"score": 0.07,
+"own": -0.98,
+"theme": "comedy"
+},
+"ZatC9mlnCD0": {
+"score": 1.74,
+"own": 0.61,
+"theme": "comedy"
+},
 "ZbDl7RWvEuI": {
 "score": 4.45,
 "own": 5.33,
 "theme": null
+},
+"ZdsD0nsLQdw": {
+"score": 2.91,
+"own": 3.02,
+"theme": "toons"
 },
 "ZeHfT2dA7c0": {
 "score": 2.6,
@@ -5215,6 +6880,16 @@
 "score": 5.0,
 "own": 1.41,
 "theme": null
+},
+"ZqYy4tk5Jo8": {
+"score": 1.6,
+"own": 2.03,
+"theme": "sport"
+},
+"Zuo-EIKW5PM": {
+"score": -1.87,
+"own": -2.09,
+"theme": "toons"
 },
 "ZuypzlBBC1o": {
 "score": 0.93,
@@ -5256,6 +6931,16 @@
 "own": 2.59,
 "theme": "nostalgia"
 },
+"_3ecLmBJSzg": {
+"score": 1.62,
+"own": 1.06,
+"theme": "comedy"
+},
+"_4H6dlnerN4": {
+"score": 1.39,
+"own": -0.31,
+"theme": "sport"
+},
 "_4U7Vx2HkgY": {
 "score": 5.0,
 "own": 1.26,
@@ -5266,10 +6951,20 @@
 "own": -1.44,
 "theme": null
 },
+"_AH3Th5KJ6U": {
+"score": 2.94,
+"own": 2.62,
+"theme": "comedy"
+},
 "_AWk8H2emDA": {
 "score": 3.97,
 "own": 3.97,
 "theme": "horror"
+},
+"_Jh54cJQaME": {
+"score": 4.2,
+"own": 5.13,
+"theme": "comedy"
 },
 "_L6Ykp5QG0I": {
 "score": 2.02,
@@ -5290,6 +6985,16 @@
 "score": 2.11,
 "own": 2.44,
 "theme": "horror"
+},
+"_P_2KsL3jao": {
+"score": 1.68,
+"own": 2.24,
+"theme": "animals"
+},
+"_UNrxQG0sqw": {
+"score": 1.53,
+"own": 1.95,
+"theme": null
 },
 "_WlmLvc6TVU": {
 "score": 2.59,
@@ -5316,6 +7021,11 @@
 "own": 1.12,
 "theme": "horror"
 },
+"_cyiJu4YeVE": {
+"score": 4.02,
+"own": 4.77,
+"theme": "comedy"
+},
 "_i_Ho3rIn30": {
 "score": -5.0,
 "own": 1.96,
@@ -5335,6 +7045,16 @@
 "score": -5.0,
 "own": -6.0,
 "theme": null
+},
+"_o5CRd-CJuE": {
+"score": 4.4,
+"own": 3.97,
+"theme": "horror"
+},
+"_oODtVkmze8": {
+"score": 4.94,
+"own": 5.04,
+"theme": "horror"
 },
 "_p5Tr_TEDrQ": {
 "score": -5.0,
@@ -5376,6 +7096,11 @@
 "own": 1.87,
 "theme": "sport"
 },
+"_zVfx3DIxkI": {
+"score": 4.09,
+"own": 3.91,
+"theme": null
+},
 "a-ImULu3p8M": {
 "score": 1.01,
 "own": -0.02,
@@ -5400,6 +7125,11 @@
 "score": -1.44,
 "own": -1.05,
 "theme": "action-stars"
+},
+"a5xrvWIh2C0": {
+"score": 2.76,
+"own": 3.06,
+"theme": "comedy"
 },
 "a6HaM4eHY0s": {
 "score": 5.0,
@@ -5430,6 +7160,11 @@
 "score": -0.91,
 "own": -2.38,
 "theme": "fantasy"
+},
+"aDvoddqbX9s": {
+"score": 1.65,
+"own": 2.19,
+"theme": null
 },
 "aFYVTTDpl9U": {
 "score": 5.0,
@@ -5480,6 +7215,11 @@
 "score": 3.31,
 "own": 5.08,
 "theme": "nostalgia"
+},
+"aW51kc195Q4": {
+"score": -0.31,
+"own": -0.19,
+"theme": "animals"
 },
 "aXkQwxDYrWs": {
 "score": -5.0,
@@ -5541,6 +7281,11 @@
 "own": 4.6,
 "theme": "nostalgia"
 },
+"aurnSDtxHVc": {
+"score": -0.69,
+"own": -0.96,
+"theme": "animals"
+},
 "auz2R9CH6Sw": {
 "score": 3.84,
 "own": 4.68,
@@ -5550,6 +7295,11 @@
 "score": -5.0,
 "own": -2.76,
 "theme": "comedy"
+},
+"axC4zZVVzYs": {
+"score": 3.11,
+"own": 3.48,
+"theme": "behind-scenes"
 },
 "axhr2PVjV6g": {
 "score": -5.0,
@@ -5576,6 +7326,11 @@
 "own": 3.32,
 "theme": "horror"
 },
+"b9rSxb6YSDs": {
+"score": 4.78,
+"own": 4.71,
+"theme": "monsters"
+},
 "bBBoOYRL3WU": {
 "score": 2.72,
 "own": 3.02,
@@ -5600,6 +7355,11 @@
 "score": -5.0,
 "own": -1.98,
 "theme": "sport"
+},
+"bHb59WME3Zw": {
+"score": 2.83,
+"own": 3.19,
+"theme": "anime"
 },
 "bJUp2NQjj4A": {
 "score": 3.25,
@@ -5626,6 +7386,16 @@
 "own": 1.08,
 "theme": null
 },
+"bPegCAl8SQ4": {
+"score": 2.12,
+"own": 1.35,
+"theme": "sci-fi"
+},
+"bTX-IcAevm8": {
+"score": -0.17,
+"own": 0.08,
+"theme": "animals"
+},
 "bThCImJKS5Y": {
 "score": -5.0,
 "own": -1.1,
@@ -5645,6 +7415,11 @@
 "score": 2.36,
 "own": 2.14,
 "theme": "sport"
+},
+"bWysh7mlzJQ": {
+"score": 2.68,
+"own": 2.77,
+"theme": "babies"
 },
 "baN_PJTSH-8": {
 "score": 3.44,
@@ -5666,6 +7441,11 @@
 "own": 3.21,
 "theme": "sport"
 },
+"bemZl2q3nos": {
+"score": 2.42,
+"own": 2.08,
+"theme": "history"
+},
 "bgLDr-oaG5k": {
 "score": 2.43,
 "own": 1.86,
@@ -5679,6 +7459,11 @@
 "bkTPAsxeBcY": {
 "score": 1.18,
 "own": 1.63,
+"theme": "comedy"
+},
+"blB4mj5BC1s": {
+"score": 3.18,
+"own": 3.1,
 "theme": "comedy"
 },
 "bmvWGXVQDpg": {
@@ -5695,6 +7480,11 @@
 "score": -5.0,
 "own": -4.83,
 "theme": null
+},
+"btH8_8UFiG4": {
+"score": 3.99,
+"own": 4.38,
+"theme": "comedy"
 },
 "buTmcDDGup4": {
 "score": 3.36,
@@ -5730,6 +7520,11 @@
 "score": 5.0,
 "own": 2.48,
 "theme": "action-stars"
+},
+"c8yWEAwshCk": {
+"score": -0.16,
+"own": 0.11,
+"theme": "animals"
 },
 "cAZ0nMF_cg4": {
 "score": -5.0,
@@ -5781,6 +7576,21 @@
 "own": 2.4,
 "theme": "animals"
 },
+"cTuR5paeACg": {
+"score": 2.46,
+"own": 2.17,
+"theme": "behind-scenes"
+},
+"cVQYjZzye6o": {
+"score": 4.62,
+"own": 5.63,
+"theme": "comedy"
+},
+"cVbONgUOf1I": {
+"score": -0.41,
+"own": -0.4,
+"theme": "animals"
+},
 "cdECpcBGidk": {
 "score": 5.0,
 "own": -2.29,
@@ -5811,10 +7621,20 @@
 "own": -1.18,
 "theme": "comedy"
 },
+"ckZ4TMc3Ri8": {
+"score": 1.38,
+"own": 0.29,
+"theme": null
+},
 "clzKJyLeENg": {
 "score": 4.76,
 "own": 5.18,
 "theme": "animals"
+},
+"cmWs3Mcwf90": {
+"score": 0.97,
+"own": 0.82,
+"theme": null
 },
 "cpjd-hL3eHw": {
 "score": 3.9,
@@ -5826,10 +7646,20 @@
 "own": 1.88,
 "theme": "comedy"
 },
+"csz5Honnv-w": {
+"score": 3.73,
+"own": 4.57,
+"theme": "sci-fi"
+},
 "ctSF3PN6tik": {
 "score": 2.7,
 "own": 2.27,
 "theme": "sport"
+},
+"cuY8D9hoH6o": {
+"score": 4.21,
+"own": 4.52,
+"theme": "comedy"
 },
 "cw_1Pf_D5_Y": {
 "score": 0.68,
@@ -5866,6 +7696,11 @@
 "own": 5.95,
 "theme": "comedy"
 },
+"d6FImJ_J5iI": {
+"score": -3.5,
+"own": -3.65,
+"theme": "comedy"
+},
 "d6XnlqA-iH4": {
 "score": -5.0,
 "own": 0.69,
@@ -5890,6 +7725,11 @@
 "score": 4.12,
 "own": 3.51,
 "theme": "action-stars"
+},
+"d9B1zm_goao": {
+"score": 2.75,
+"own": 2.52,
+"theme": "animals"
 },
 "dBvzFR3-ZOo": {
 "score": -5.0,
@@ -5916,6 +7756,11 @@
 "own": -4.62,
 "theme": null
 },
+"dQCkYTJsmQk": {
+"score": 3.72,
+"own": 2.6,
+"theme": null
+},
 "dRSoChvxQ8g": {
 "score": 1.31,
 "own": 1.31,
@@ -5925,6 +7770,11 @@
 "score": -5.0,
 "own": -1.83,
 "theme": "nostalgia"
+},
+"dS9fcLBtM7E": {
+"score": 0.51,
+"own": -0.16,
+"theme": "sport"
 },
 "dT969_NNgco": {
 "score": -5.0,
@@ -5946,6 +7796,11 @@
 "own": -2.15,
 "theme": "comedy"
 },
+"dcSk2eAKa1w": {
+"score": 2.02,
+"own": 0.43,
+"theme": "comedy"
+},
 "ddUKdDFa6-8": {
 "score": 2.8,
 "own": 2.8,
@@ -5955,6 +7810,11 @@
 "score": 1.97,
 "own": 1.82,
 "theme": "comedy"
+},
+"deT4BxwR11k": {
+"score": 2.63,
+"own": 2.37,
+"theme": null
 },
 "dgMzQXcdaMM": {
 "score": 4.78,
@@ -5986,6 +7846,11 @@
 "own": 2.66,
 "theme": "sport"
 },
+"dtikjRpWtWM": {
+"score": 3.04,
+"own": 3.21,
+"theme": "comedy"
+},
 "e-IkojZh4Mw": {
 "score": 2.36,
 "own": 2.02,
@@ -6005,6 +7870,11 @@
 "score": 2.8,
 "own": 3.31,
 "theme": "comedy"
+},
+"e3GiTNNF8FQ": {
+"score": 1.24,
+"own": 1.36,
+"theme": null
 },
 "e54CRKD2Bo4": {
 "score": 1.25,
@@ -6045,6 +7915,11 @@
 "score": -5.0,
 "own": -2.37,
 "theme": "romcom"
+},
+"eEQUp9RWlZM": {
+"score": 2.81,
+"own": 2.64,
+"theme": "animals"
 },
 "eFHI04g9YD8": {
 "score": -1.77,
@@ -6091,15 +7966,40 @@
 "own": 0.83,
 "theme": "sport"
 },
+"eY4Ej68TcSU": {
+"score": 0.27,
+"own": 0.99,
+"theme": "comedy"
+},
 "ea8u90EC3mQ": {
 "score": 1.8,
 "own": 0.6,
 "theme": "sci-fi"
 },
+"ebRXceanCpg": {
+"score": 2.31,
+"own": 1.87,
+"theme": "behind-scenes"
+},
+"ecZ_WMfheaA": {
+"score": 2.53,
+"own": 2.17,
+"theme": "sci-fi"
+},
+"efOqZ-NICJw": {
+"score": 0.97,
+"own": 0.83,
+"theme": null
+},
 "ei0wLK02Lpc": {
 "score": 1.2,
 "own": 1.5,
 "theme": "comedy"
+},
+"ejSjdOyJaw8": {
+"score": -0.71,
+"own": -0.85,
+"theme": "history"
 },
 "ek4F97dgBa0": {
 "score": 2.44,
@@ -6115,6 +8015,11 @@
 "score": 5.0,
 "own": 2.67,
 "theme": "sport"
+},
+"el_wBe0d69w": {
+"score": -0.66,
+"own": -0.66,
+"theme": "babies"
 },
 "eovFpLtb87E": {
 "score": 3.51,
@@ -6156,6 +8061,11 @@
 "own": -1.68,
 "theme": null
 },
+"f0LVb0l_ltQ": {
+"score": 1.29,
+"own": 1.47,
+"theme": null
+},
 "f30SRrVligQ": {
 "score": -5.0,
 "own": -1.67,
@@ -6176,10 +8086,25 @@
 "own": 2.12,
 "theme": "romcom"
 },
+"fDqdn4h4E-M": {
+"score": -5.08,
+"own": -6.09,
+"theme": null
+},
+"fFVtM5SapbQ": {
+"score": 4.09,
+"own": 4.57,
+"theme": "comedy"
+},
 "fG_gX7pL32I": {
 "score": 1.46,
 "own": 1.49,
 "theme": "comedy"
+},
+"fIJyPE1_BH0": {
+"score": 2.28,
+"own": 1.82,
+"theme": "behind-scenes"
 },
 "fKANflgEGng": {
 "score": -5.0,
@@ -6195,6 +8120,21 @@
 "score": 3.41,
 "own": 3.79,
 "theme": "behind-scenes"
+},
+"fS9suc_SJNA": {
+"score": 3.03,
+"own": 3.17,
+"theme": "sci-fi"
+},
+"fXXMASiHmwQ": {
+"score": -0.06,
+"own": 0.3,
+"theme": "animals"
+},
+"fXmW2JTekGk": {
+"score": 4.48,
+"own": 5.82,
+"theme": null
 },
 "fZ5s992JdJA": {
 "score": 1.41,
@@ -6215,6 +8155,11 @@
 "score": 3.28,
 "own": 3.35,
 "theme": "comedy"
+},
+"fibHWJ2W4UU": {
+"score": 1.64,
+"own": -0.24,
+"theme": null
 },
 "fjIUBeW3KRM": {
 "score": 4.65,
@@ -6271,6 +8216,11 @@
 "own": -4.36,
 "theme": "comedy"
 },
+"g3ZwLGH19a4": {
+"score": 1.55,
+"own": 1.99,
+"theme": null
+},
 "g5VST81oZEA": {
 "score": 1.86,
 "own": 1.73,
@@ -6306,6 +8256,11 @@
 "own": -2.34,
 "theme": null
 },
+"gHhGdb0kgqA": {
+"score": 3.39,
+"own": 3.51,
+"theme": "comedy"
+},
 "gHpMNLY3QVk": {
 "score": 1.64,
 "own": 1.16,
@@ -6326,6 +8281,11 @@
 "own": 5.16,
 "theme": "horror"
 },
+"gOi1BVaKVR8": {
+"score": 2.63,
+"own": 2.31,
+"theme": "babies"
+},
 "gQ-cg5_QW3s": {
 "score": 1.24,
 "own": 0.93,
@@ -6340,6 +8300,11 @@
 "score": -1.55,
 "own": -2.48,
 "theme": "toons"
+},
+"gUgvD1xxc-Y": {
+"score": 4.1,
+"own": 3.77,
+"theme": null
 },
 "gWgm2DqHkKY": {
 "score": 1.12,
@@ -6366,6 +8331,11 @@
 "own": 2.24,
 "theme": "toons"
 },
+"ggM8sy_Ir2w": {
+"score": -0.27,
+"own": -1.65,
+"theme": "animals"
+},
 "glYB0I0esu8": {
 "score": -5.0,
 "own": -4.14,
@@ -6390,6 +8360,11 @@
 "score": 3.43,
 "own": 3.72,
 "theme": "sport"
+},
+"gzNwyxT68jo": {
+"score": 4.09,
+"own": 3.84,
+"theme": "behind-scenes"
 },
 "h-1DPg06vgM": {
 "score": 2.43,
@@ -6420,6 +8395,16 @@
 "score": -5.0,
 "own": -2.74,
 "theme": "comedy"
+},
+"h7T5OSJiHsU": {
+"score": 1.41,
+"own": 1.64,
+"theme": "sport"
+},
+"hDGSQevFymk": {
+"score": -0.69,
+"own": -0.96,
+"theme": "animals"
 },
 "hFGZeLU64rE": {
 "score": 2.64,
@@ -6481,6 +8466,11 @@
 "own": 4.88,
 "theme": "comedy"
 },
+"heJL0q1eBNw": {
+"score": 3.77,
+"own": 3.94,
+"theme": "comedy"
+},
 "hg48R7ml1_k": {
 "score": 0.68,
 "own": 0.62,
@@ -6496,6 +8486,21 @@
 "own": 0.93,
 "theme": "fantasy"
 },
+"hpVsp5z9d1E": {
+"score": 4.97,
+"own": 5.52,
+"theme": "comedy"
+},
+"hqWN5rK2Rb8": {
+"score": 0.6,
+"own": 0.03,
+"theme": null
+},
+"hsSRZm2rlCg": {
+"score": 4.94,
+"own": 6.28,
+"theme": "comedy"
+},
 "ht0iqKtjSAo": {
 "score": 1.88,
 "own": 0.85,
@@ -6510,6 +8515,11 @@
 "score": 2.8,
 "own": 3.01,
 "theme": "sport"
+},
+"hyBOhtnuJXk": {
+"score": 1.38,
+"own": 1.65,
+"theme": null
 },
 "hzALZbFlym4": {
 "score": 2.98,
@@ -6541,6 +8551,11 @@
 "own": -2.23,
 "theme": null
 },
+"i9uK9A3Omyg": {
+"score": 2.22,
+"own": 3.26,
+"theme": "sport"
+},
 "iAfE73J6Y-s": {
 "score": -5.0,
 "own": -2.22,
@@ -6566,6 +8581,11 @@
 "own": 0.55,
 "theme": "romcom"
 },
+"iGg0X7F0XNI": {
+"score": 2.43,
+"own": 2.39,
+"theme": "anime"
+},
 "iImiJyGNSJg": {
 "score": -5.0,
 "own": -2.15,
@@ -6574,6 +8594,11 @@
 "iIxlCs8cyKQ": {
 "score": 5.0,
 "own": 2.41,
+"theme": "animals"
+},
+"iLJFJMQYsgo": {
+"score": 3.05,
+"own": 3.11,
 "theme": "animals"
 },
 "iN9bTnXHqis": {
@@ -6586,15 +8611,30 @@
 "own": 3.01,
 "theme": "asmr"
 },
+"iNvtzzfL5Fg": {
+"score": 1.53,
+"own": -0.39,
+"theme": "comedy"
+},
 "iUuhKVlSaMs": {
 "score": 2.72,
 "own": 1.88,
 "theme": "action-stars"
 },
+"iVG5w5OFsCY": {
+"score": 1.99,
+"own": 1.52,
+"theme": "comedy"
+},
 "iVs6K94_6R8": {
 "score": 3.23,
 "own": 3.67,
 "theme": "comedy"
+},
+"iW8AaoFOKkA": {
+"score": 0.17,
+"own": -0.84,
+"theme": "sport"
 },
 "iX2TI2sFrPA": {
 "score": 2.09,
@@ -6624,6 +8664,11 @@
 "ibyw_dxtL7A": {
 "score": -5.0,
 "own": -1.85,
+"theme": "comedy"
+},
+"icT9P_pmLvo": {
+"score": 4.23,
+"own": 4.85,
 "theme": "comedy"
 },
 "icde8x5u4po": {
@@ -6741,6 +8786,11 @@
 "own": 0.86,
 "theme": "comedy"
 },
+"jNHoiBQFkNY": {
+"score": -0.14,
+"own": -1.4,
+"theme": null
+},
 "jPJudjrbiIA": {
 "score": 2.98,
 "own": 3.96,
@@ -6761,10 +8811,20 @@
 "own": 4.0,
 "theme": "movies"
 },
+"jTXnXqCpcg0": {
+"score": 1.75,
+"own": 0.9,
+"theme": "babies"
+},
 "jVjCplk1Nh0": {
 "score": 4.59,
 "own": 4.67,
 "theme": "comedy"
+},
+"jWEas3n_cBI": {
+"score": 1.71,
+"own": 1.29,
+"theme": "history"
 },
 "jY3Yq866qjo": {
 "score": 1.52,
@@ -6796,6 +8856,11 @@
 "own": 4.65,
 "theme": "comedy"
 },
+"jbKBsP4Rv2E": {
+"score": 1.23,
+"own": 1.35,
+"theme": null
+},
 "jbjKOIUGXuI": {
 "score": -5.0,
 "own": 0.86,
@@ -6810,6 +8875,11 @@
 "score": 1.77,
 "own": 1.77,
 "theme": "horror"
+},
+"jkzi3PlyFLo": {
+"score": -0.78,
+"own": -1.14,
+"theme": "animals"
 },
 "jmNEfX8LHwU": {
 "score": 3.35,
@@ -6845,6 +8915,16 @@
 "score": -5.0,
 "own": -0.61,
 "theme": "romcom"
+},
+"jwksE6qK23U": {
+"score": -3.74,
+"own": -4.85,
+"theme": null
+},
+"jyqQ4BAxXfA": {
+"score": 1.36,
+"own": 1.54,
+"theme": "sport"
 },
 "k0IMceUfbyM": {
 "score": 5.49,
@@ -6896,6 +8976,11 @@
 "own": 4.38,
 "theme": null
 },
+"kDuOtykZRdI": {
+"score": 3.23,
+"own": 3.71,
+"theme": "sport"
+},
 "kEp08aqBhZg": {
 "score": 1.08,
 "own": 0.41,
@@ -6911,10 +8996,25 @@
 "own": 3.08,
 "theme": "comedy"
 },
+"kMfZ1oNKDkw": {
+"score": 3.08,
+"own": 2.56,
+"theme": "comedy"
+},
 "kOFpbhtgILQ": {
 "score": 2.45,
 "own": 2.11,
 "theme": "animals"
+},
+"kOrHKv3MNxY": {
+"score": 4.38,
+"own": 5.78,
+"theme": "animals"
+},
+"kPj5NWP1Wmg": {
+"score": 3.07,
+"own": 2.69,
+"theme": "comedy"
 },
 "kPl2z1P9C54": {
 "score": 2.94,
@@ -6925,6 +9025,11 @@
 "score": 2.31,
 "own": 2.57,
 "theme": "babies"
+},
+"kRtLb7zniRU": {
+"score": -2.1,
+"own": -3.11,
+"theme": null
 },
 "kSrHe7Wbygw": {
 "score": 2.68,
@@ -6971,6 +9076,11 @@
 "own": -0.93,
 "theme": "comedy"
 },
+"km5sFgVOdU0": {
+"score": 3.34,
+"own": 3.78,
+"theme": "sci-fi"
+},
 "knVX1Y1JW9Y": {
 "score": 1.55,
 "own": 1.56,
@@ -6981,9 +9091,29 @@
 "own": 4.3,
 "theme": "games"
 },
+"kpP-svUNyI0": {
+"score": 0.48,
+"own": -0.21,
+"theme": "sport"
+},
+"kqd-9Td2fBE": {
+"score": 2.05,
+"own": 2.93,
+"theme": "sport"
+},
+"kvzQUYmegMA": {
+"score": -0.29,
+"own": -0.16,
+"theme": "animals"
+},
 "l-m9kYoX8so": {
 "score": 1.64,
 "own": 0.77,
+"theme": "comedy"
+},
+"l21ylNFiEE0": {
+"score": 3.77,
+"own": 4.12,
 "theme": "comedy"
 },
 "l6y8ZtfhB50": {
@@ -7056,6 +9186,11 @@
 "own": -1.41,
 "theme": "comedy"
 },
+"lZJkZPGN6DE": {
+"score": 3.67,
+"own": 3.93,
+"theme": "comedy"
+},
 "la72af-c1PM": {
 "score": 0.67,
 "own": 0.67,
@@ -7071,6 +9206,11 @@
 "own": 1.48,
 "theme": null
 },
+"lfYEPyPOxeA": {
+"score": 2.45,
+"own": 2.42,
+"theme": "anime"
+},
 "lfrvIeUDW7M": {
 "score": -5.0,
 "own": -0.89,
@@ -7085,6 +9225,11 @@
 "score": 2.1,
 "own": 2.35,
 "theme": "movies"
+},
+"lnfGfOJz3cw": {
+"score": 3.66,
+"own": 3.71,
+"theme": "comedy"
 },
 "lr9CmFoHJqM": {
 "score": -5.0,
@@ -7121,6 +9266,26 @@
 "own": 1.69,
 "theme": "sport"
 },
+"mAJJHhfh9ek": {
+"score": 3.26,
+"own": 3.25,
+"theme": "comedy"
+},
+"mIoXOq0lEIY": {
+"score": 5.14,
+"own": 5.93,
+"theme": "action-stars"
+},
+"mK92KuE8n9E": {
+"score": -2.87,
+"own": -3.1,
+"theme": null
+},
+"mKAXSz1euoA": {
+"score": 3.21,
+"own": 5.29,
+"theme": "monsters"
+},
 "mM8_X28PUNE": {
 "score": 4.13,
 "own": 4.13,
@@ -7130,6 +9295,11 @@
 "score": -5.0,
 "own": 0.05,
 "theme": "romcom"
+},
+"mNv4WDs5gIY": {
+"score": 4.56,
+"own": 5.31,
+"theme": null
 },
 "mSQGag4OnDE": {
 "score": -5.0,
@@ -7181,6 +9351,11 @@
 "own": 2.32,
 "theme": "comedy"
 },
+"mbAwTUT-0TM": {
+"score": 3.84,
+"own": 4.07,
+"theme": "comedy"
+},
 "mbZ0HbWAtw8": {
 "score": -5.0,
 "own": -1.21,
@@ -7221,6 +9396,11 @@
 "own": 3.51,
 "theme": "behind-scenes"
 },
+"mtEtliIrUfM": {
+"score": -0.88,
+"own": -2.93,
+"theme": "comedy"
+},
 "mvI4FVz_8q4": {
 "score": 3.19,
 "own": 3.46,
@@ -7256,10 +9436,20 @@
 "own": 3.64,
 "theme": "movies"
 },
+"n9bKPVJxpKU": {
+"score": 2.71,
+"own": 2.34,
+"theme": null
+},
 "n9t8kqVSfyg": {
 "score": 3.14,
 "own": 3.14,
 "theme": "movies"
+},
+"n9xBGjMFQqY": {
+"score": 2.03,
+"own": 1.3,
+"theme": "history"
 },
 "nGtuqD1xn0Y": {
 "score": -5.0,
@@ -7281,6 +9471,11 @@
 "own": -1.74,
 "theme": null
 },
+"nI6GtAhBjJM": {
+"score": 4.13,
+"own": 4.65,
+"theme": "comedy"
+},
 "nJXgW8TM85w": {
 "score": 3.29,
 "own": 3.56,
@@ -7290,6 +9485,11 @@
 "score": 2.56,
 "own": 2.31,
 "theme": "comedy"
+},
+"nNkNw_JCUCg": {
+"score": 2.5,
+"own": 2.06,
+"theme": "babies"
 },
 "nQkYnGjYVxI": {
 "score": 5.0,
@@ -7376,10 +9576,25 @@
 "own": 5.12,
 "theme": "games"
 },
+"nvASF460mMw": {
+"score": 1.49,
+"own": 1.8,
+"theme": "sport"
+},
+"nvE3Q_A98rQ": {
+"score": 1.93,
+"own": 0.96,
+"theme": "sci-fi"
+},
 "nvIvX7XsbBI": {
 "score": 4.13,
 "own": 4.48,
 "theme": "nostalgia"
+},
+"nvZzbVl6wMo": {
+"score": 2.21,
+"own": 3.25,
+"theme": "sport"
 },
 "o0NtIfqog4M": {
 "score": 5.04,
@@ -7401,6 +9616,11 @@
 "own": 2.2,
 "theme": "toons"
 },
+"o9Onzx2laVo": {
+"score": 1.69,
+"own": 2.25,
+"theme": null
+},
 "o9R9IJrWrJs": {
 "score": 0.59,
 "own": 0.59,
@@ -7410,6 +9630,11 @@
 "score": 4.77,
 "own": 5.22,
 "theme": "comedy"
+},
+"oCkxt91XpAc": {
+"score": 2.14,
+"own": 3.1,
+"theme": "sport"
 },
 "oDpGEVLBN2I": {
 "score": 2.11,
@@ -7421,14 +9646,39 @@
 "own": -0.36,
 "theme": null
 },
+"oK-UBIOS0OE": {
+"score": 3.23,
+"own": 3.57,
+"theme": "sci-fi"
+},
+"oKLGvoUrwAQ": {
+"score": -5.08,
+"own": -5.72,
+"theme": "toons"
+},
+"oLAjzhca19M": {
+"score": -4.59,
+"own": -4.73,
+"theme": "toons"
+},
 "oLs6JM0Gsyg": {
 "score": -5.0,
 "own": -2.33,
 "theme": null
 },
+"oMkNeXkwTHA": {
+"score": 1.93,
+"own": 1.7,
+"theme": "sport"
+},
 "oPVIBqGpvMA": {
 "score": 4.39,
 "own": 4.97,
+"theme": "comedy"
+},
+"oQLpkUFLJe0": {
+"score": 4.22,
+"own": 4.02,
 "theme": "comedy"
 },
 "oS1yXxudEow": {
@@ -7455,6 +9705,16 @@
 "score": 3.56,
 "own": 4.37,
 "theme": "animals"
+},
+"odTl_GqVzGg": {
+"score": 2.14,
+"own": 1.33,
+"theme": "babies"
+},
+"ofmDNUAlI54": {
+"score": 4.6,
+"own": 4.94,
+"theme": "toons"
 },
 "ogqWbOI-l8c": {
 "score": 1.93,
@@ -7561,6 +9821,11 @@
 "own": 1.81,
 "theme": "animals"
 },
+"pHTIfsUTDWA": {
+"score": 5.41,
+"own": 6.39,
+"theme": "comedy"
+},
 "pIbynGwzz40": {
 "score": 3.95,
 "own": 4.34,
@@ -7581,6 +9846,11 @@
 "own": 3.51,
 "theme": "history"
 },
+"pQ0bYSKMWjo": {
+"score": -0.14,
+"own": 0.14,
+"theme": "animals"
+},
 "pScjLxdWv3o": {
 "score": 1.72,
 "own": 1.89,
@@ -7596,6 +9866,11 @@
 "own": 3.36,
 "theme": "animals"
 },
+"pYBC2BSJ8So": {
+"score": 2.78,
+"own": 2.15,
+"theme": "comedy"
+},
 "pb4JC-H97C8": {
 "score": 1.19,
 "own": 1.02,
@@ -7605,6 +9880,11 @@
 "score": -5.0,
 "own": -1.08,
 "theme": null
+},
+"pgCZifpglLU": {
+"score": 2.94,
+"own": 3.14,
+"theme": "behind-scenes"
 },
 "pgbxNeIVgGg": {
 "score": 2.25,
@@ -7636,6 +9916,11 @@
 "own": 2.97,
 "theme": "nostalgia"
 },
+"pl69xmjNTW0": {
+"score": 3.08,
+"own": 3.44,
+"theme": "movies"
+},
 "plW5UJ5BR6U": {
 "score": 1.49,
 "own": 0.98,
@@ -7644,6 +9929,11 @@
 "plvH_rZhf9o": {
 "score": 1.87,
 "own": 2.07,
+"theme": "animals"
+},
+"ppSbfZ8klYs": {
+"score": -0.27,
+"own": -0.12,
 "theme": "animals"
 },
 "ppdMwQ7AbFM": {
@@ -7671,15 +9961,30 @@
 "own": -3.44,
 "theme": null
 },
+"pwP2mK424mw": {
+"score": 1.66,
+"own": 0.37,
+"theme": "babies"
+},
 "q2U7eP_K0R4": {
 "score": -0.05,
 "own": -0.84,
+"theme": "comedy"
+},
+"q3wvAMtvsnM": {
+"score": 3.12,
+"own": 3.38,
 "theme": "comedy"
 },
 "q4qxkaXq8wo": {
 "score": 2.25,
 "own": 1.99,
 "theme": "comedy"
+},
+"q6IQ_dpTb1E": {
+"score": 0.02,
+"own": 0.47,
+"theme": "animals"
 },
 "q6UWqfXHI6c": {
 "score": -5.0,
@@ -7696,10 +10001,20 @@
 "own": -3.25,
 "theme": "comedy"
 },
+"qAc2NIg2M_s": {
+"score": 3.74,
+"own": 4.58,
+"theme": null
+},
 "qBc27S8Xw_M": {
 "score": 2.37,
 "own": 1.73,
 "theme": "sci-fi"
+},
+"qBqdSrgGKbc": {
+"score": 3.04,
+"own": 3.61,
+"theme": null
 },
 "qCi2hH-szDc": {
 "score": 5.0,
@@ -7741,10 +10056,20 @@
 "own": 1.99,
 "theme": "anime"
 },
+"qSa0rGmUyoY": {
+"score": 5.07,
+"own": 7.05,
+"theme": "sport"
+},
 "qT4MQLhUt2k": {
 "score": 0.21,
 "own": 0.21,
 "theme": "romcom"
+},
+"qZsMRXWmMXo": {
+"score": 1.48,
+"own": 1.84,
+"theme": null
 },
 "qbJ4tKk9-aA": {
 "score": 2.62,
@@ -7771,10 +10096,20 @@
 "own": 2.11,
 "theme": null
 },
+"qnkSZVPOC-U": {
+"score": 1.21,
+"own": 1.24,
+"theme": "sport"
+},
 "qsQ_pbaKMQU": {
 "score": 1.88,
 "own": 1.77,
 "theme": "nostalgia"
+},
+"qsqoKC7jYEw": {
+"score": 1.06,
+"own": 1.01,
+"theme": "comedy"
 },
 "qtV4efIo2K4": {
 "score": 2.7,
@@ -7831,6 +10166,11 @@
 "own": 1.48,
 "theme": "comedy"
 },
+"rInxKGe-fj4": {
+"score": 2.13,
+"own": 1.8,
+"theme": "comedy"
+},
 "rJwf10zYh34": {
 "score": 1.77,
 "own": 1.26,
@@ -7856,10 +10196,20 @@
 "own": 1.91,
 "theme": "animals"
 },
+"rTeonS1MfsA": {
+"score": 3.92,
+"own": 4.58,
+"theme": "comedy"
+},
 "rTpQ2rL8bFg": {
 "score": -5.0,
 "own": -1.65,
 "theme": null
+},
+"rY91M9nWzh0": {
+"score": 3.98,
+"own": 4.7,
+"theme": "comedy"
 },
 "rYD5MUt6vxE": {
 "score": -5.0,
@@ -7886,20 +10236,40 @@
 "own": 4.08,
 "theme": "comedy"
 },
+"rjpD0W3wH10": {
+"score": 2.63,
+"own": 2.52,
+"theme": "behind-scenes"
+},
 "rouUNIPDwqg": {
 "score": -5.0,
 "own": -3.5,
 "theme": "comedy"
+},
+"rsTl4E2heJQ": {
+"score": -0.35,
+"own": 0.04,
+"theme": "animals"
 },
 "rsUz5XJBpo4": {
 "score": 1.67,
 "own": 1.56,
 "theme": "horror"
 },
+"rtJxx64bz7c": {
+"score": 2.08,
+"own": 1.57,
+"theme": "babies"
+},
 "ruS-qQZQcpo": {
 "score": -5.0,
 "own": -0.08,
 "theme": "babies"
+},
+"ruk5y31Woco": {
+"score": 5.48,
+"own": 6.12,
+"theme": "monsters"
 },
 "rvmuOCZV9Gg": {
 "score": -0.37,
@@ -7991,6 +10361,16 @@
 "own": 2.76,
 "theme": "babies"
 },
+"saEjXB9PZ0k": {
+"score": 4.43,
+"own": 5.26,
+"theme": "comedy"
+},
+"saJrLJu4uX4": {
+"score": 4.47,
+"own": 5.68,
+"theme": "comedy"
+},
 "sc4J3rO9JMI": {
 "score": 2.81,
 "own": 2.81,
@@ -8001,10 +10381,20 @@
 "own": -0.6,
 "theme": "nostalgia"
 },
+"sgkTbmZ0Ky0": {
+"score": 1.65,
+"own": 1.44,
+"theme": "toons"
+},
 "shWMlfSpMXs": {
 "score": -5.0,
 "own": -0.39,
 "theme": null
+},
+"siJKsqZziYY": {
+"score": 2.11,
+"own": 2.04,
+"theme": "comedy"
 },
 "siWygMOtqeo": {
 "score": -5.0,
@@ -8031,6 +10421,11 @@
 "own": -0.08,
 "theme": "babies"
 },
+"sqEWS0XveOQ": {
+"score": 2.43,
+"own": 2.15,
+"theme": null
+},
 "stQ0_wTsdik": {
 "score": 1.86,
 "own": 1.63,
@@ -8046,6 +10441,16 @@
 "own": 4.45,
 "theme": "horror"
 },
+"sv_BSMYooKo": {
+"score": 3.65,
+"own": 2.88,
+"theme": "comedy"
+},
+"syyyXGjnknk": {
+"score": 1.91,
+"own": 1.11,
+"theme": null
+},
 "t-8fJepeVf0": {
 "score": 2.73,
 "own": 2.46,
@@ -8060,6 +10465,11 @@
 "score": 3.65,
 "own": 3.24,
 "theme": "comedy"
+},
+"t0K4ez8q3Vk": {
+"score": -1.44,
+"own": -2.45,
+"theme": "animals"
 },
 "t0i68Do_ruw": {
 "score": 2.37,
@@ -8084,6 +10494,11 @@
 "t6HPmbzeaw4": {
 "score": -5.0,
 "own": -3.48,
+"theme": null
+},
+"t9fkJ6lQ944": {
+"score": 1.46,
+"own": 1.79,
 "theme": null
 },
 "tBn9MOQrxao": {
@@ -8206,6 +10621,11 @@
 "own": 4.74,
 "theme": "history"
 },
+"u2CKVp4Qbaw": {
+"score": 1.39,
+"own": 1.6,
+"theme": "sport"
+},
 "u2vbUwLPJoA": {
 "score": -1.04,
 "own": -1.47,
@@ -8241,6 +10661,16 @@
 "own": -1.95,
 "theme": "fantasy"
 },
+"uE5ZzSlYgdo": {
+"score": -1.09,
+"own": -1.76,
+"theme": "animals"
+},
+"uFZ44IDqeo0": {
+"score": 1.37,
+"own": 1.37,
+"theme": "animals"
+},
 "uFelL_ltr28": {
 "score": 2.29,
 "own": 2.81,
@@ -8254,6 +10684,11 @@
 "uL7yWka19uM": {
 "score": 2.22,
 "own": 1.73,
+"theme": "toons"
+},
+"uMDqhTj-v74": {
+"score": 0.96,
+"own": 0.07,
 "theme": "toons"
 },
 "uMX5_k9XyNo": {
@@ -8295,6 +10730,11 @@
 "score": -5.0,
 "own": -3.15,
 "theme": "comedy"
+},
+"u_kRIGfQKMI": {
+"score": 2.3,
+"own": 1.18,
+"theme": null
 },
 "ucnTVNV9ilo": {
 "score": 1.75,
@@ -8356,6 +10796,11 @@
 "own": 3.52,
 "theme": "comedy"
 },
+"uzmb8dwkfi0": {
+"score": 2.2,
+"own": 3.22,
+"theme": "sport"
+},
 "uzyXbMkmpBc": {
 "score": 1.63,
 "own": 1.73,
@@ -8375,6 +10820,11 @@
 "score": 0.69,
 "own": 0.03,
 "theme": "babies"
+},
+"vCrluU2BDMk": {
+"score": 3.74,
+"own": 4.34,
+"theme": "comedy"
 },
 "vDUyHEdUjQs": {
 "score": 1.32,
@@ -8396,15 +10846,30 @@
 "own": 1.69,
 "theme": "babies"
 },
+"vKfAAPYV4N0": {
+"score": 2.71,
+"own": 2.15,
+"theme": "comedy"
+},
 "vW2k3-53nec": {
 "score": -5.0,
 "own": 2.4,
+"theme": null
+},
+"vYKcFCsYTSg": {
+"score": 2.54,
+"own": 2.29,
 "theme": null
 },
 "vY_qRDvWOds": {
 "score": 4.6,
 "own": 5.39,
 "theme": "comedy"
+},
+"v_k_01ktgoI": {
+"score": 1.74,
+"own": 0.53,
+"theme": "babies"
 },
 "vaSnQ59Oq_Y": {
 "score": 3.07,
@@ -8415,6 +10880,11 @@
 "score": 0.6,
 "own": 0.3,
 "theme": "comedy"
+},
+"vdHodaQdCjk": {
+"score": 2.46,
+"own": 2.42,
+"theme": null
 },
 "vd_uhT9XQfU": {
 "score": 1.38,
@@ -8435,6 +10905,11 @@
 "score": -5.0,
 "own": -2.37,
 "theme": null
+},
+"w-7rUAzCQzc": {
+"score": 1.24,
+"own": 1.3,
+"theme": "sport"
 },
 "w-Zlg26N7B8": {
 "score": -5.0,
@@ -8466,6 +10941,16 @@
 "own": 4.02,
 "theme": "sport"
 },
+"w49ozg5Rcv8": {
+"score": 1.37,
+"own": 0.27,
+"theme": "comedy"
+},
+"w4hCJquvnEg": {
+"score": 3.42,
+"own": 3.58,
+"theme": "comedy"
+},
 "w5HNQzxt9C4": {
 "score": 5.17,
 "own": 5.17,
@@ -8486,6 +10971,26 @@
 "own": 2.87,
 "theme": "sport"
 },
+"w8xoO2jX0yc": {
+"score": 1.34,
+"own": 1.5,
+"theme": "sport"
+},
+"wBkQXa6bJ6U": {
+"score": 3.55,
+"own": 4.03,
+"theme": "action-stars"
+},
+"wBvwZJOuH1w": {
+"score": -0.15,
+"own": 0.13,
+"theme": "animals"
+},
+"wFzlcSQBy6U": {
+"score": -2.78,
+"own": -1.5,
+"theme": "horror"
+},
 "wGm7-m4Rqms": {
 "score": -5.0,
 "own": 1.38,
@@ -8495,6 +11000,11 @@
 "score": -5.0,
 "own": -3.48,
 "theme": null
+},
+"wIS_FL_xPuA": {
+"score": 0.65,
+"own": 0.13,
+"theme": "sport"
 },
 "wIjT8dmRa64": {
 "score": 2.32,
@@ -8511,6 +11021,11 @@
 "own": -0.54,
 "theme": "horror"
 },
+"wKh970b2DAI": {
+"score": 2.09,
+"own": 0.92,
+"theme": "comedy"
+},
 "wLMIGk5ezzs": {
 "score": -5.0,
 "own": 3.43,
@@ -8526,10 +11041,35 @@
 "own": 4.75,
 "theme": "comedy"
 },
+"wNcKQgtpmXA": {
+"score": 1.79,
+"own": 2.45,
+"theme": "animals"
+},
+"wUbPHb7ySzg": {
+"score": 2.82,
+"own": 2.04,
+"theme": "comedy"
+},
+"wUozlvcRI9I": {
+"score": -0.86,
+"own": -1.3,
+"theme": "animals"
+},
 "wdt5A8K-kfE": {
 "score": 4.46,
 "own": 5.89,
 "theme": "behind-scenes"
+},
+"wdtD3pFZQTc": {
+"score": -0.15,
+"own": -1.48,
+"theme": "sport"
+},
+"wg8PIKpVE-Y": {
+"score": 2.48,
+"own": 2.25,
+"theme": "sci-fi"
 },
 "wk08LHmalgw": {
 "score": 5.0,
@@ -8541,6 +11081,11 @@
 "own": 1.61,
 "theme": "comedy"
 },
+"wqhoYIRm1t8": {
+"score": 3.01,
+"own": 3.17,
+"theme": "romcom"
+},
 "wrkMIsDCxWc": {
 "score": 3.4,
 "own": 4.8,
@@ -8551,10 +11096,20 @@
 "own": 2.33,
 "theme": "animals"
 },
+"wuU3mA2ysns": {
+"score": 2.74,
+"own": 3.02,
+"theme": "comedy"
+},
 "wuXWypJmJbs": {
 "score": 1.99,
 "own": 1.99,
 "theme": "horror"
+},
+"wufMWvFbEMI": {
+"score": 1.71,
+"own": 1.25,
+"theme": "comedy"
 },
 "wvYPOJHdgHg": {
 "score": 1.63,
@@ -8580,6 +11135,11 @@
 "score": 5.0,
 "own": 3.37,
 "theme": "sport"
+},
+"wz2YlNRK_CU": {
+"score": 3.37,
+"own": 3.33,
+"theme": "comedy"
 },
 "x11ZNzyVZ90": {
 "score": 0.32,
@@ -8611,6 +11171,11 @@
 "own": 3.77,
 "theme": "comedy"
 },
+"xEQnLns6BgI": {
+"score": 3.99,
+"own": 5.51,
+"theme": null
+},
 "xEuZxintqkM": {
 "score": -5.0,
 "own": -1.27,
@@ -8631,10 +11196,25 @@
 "own": -1.45,
 "theme": "toons"
 },
+"xOnLIM9wrv0": {
+"score": 5.31,
+"own": 6.81,
+"theme": null
+},
+"xPVcX5mHwWI": {
+"score": 4.38,
+"own": 5.23,
+"theme": "monsters"
+},
 "xQIwxp6reTo": {
 "score": 2.91,
 "own": 2.91,
 "theme": "history"
+},
+"xU_cPM72hw0": {
+"score": 2.7,
+"own": 2.32,
+"theme": "comedy"
 },
 "xUiN-iANCNg": {
 "score": 0.33,
@@ -8650,6 +11230,11 @@
 "score": -5.0,
 "own": -0.98,
 "theme": "comedy"
+},
+"xb0MoH55v58": {
+"score": -3.01,
+"own": -2.68,
+"theme": "toons"
 },
 "xcAxkEMG7-E": {
 "score": 2.55,
@@ -8695,6 +11280,16 @@
 "score": -5.0,
 "own": -2.04,
 "theme": null
+},
+"xrqi-CJPzbo": {
+"score": -4.67,
+"own": -6.0,
+"theme": null
+},
+"xs9UDSg0YOs": {
+"score": 4.68,
+"own": 6.41,
+"theme": "babies"
 },
 "xtPigc7sD90": {
 "score": 1.85,
@@ -8746,6 +11341,11 @@
 "own": -0.19,
 "theme": "toons"
 },
+"y5oHficxUvk": {
+"score": 3.59,
+"own": 4.03,
+"theme": "movies"
+},
 "yAJ_jY4xBDQ": {
 "score": 3.78,
 "own": 3.49,
@@ -8755,6 +11355,11 @@
 "score": 5.0,
 "own": 3.85,
 "theme": "sport"
+},
+"yBbpa5OxQog": {
+"score": 0.43,
+"own": -0.31,
+"theme": null
 },
 "yCvx1QjpS58": {
 "score": -0.61,
@@ -8771,10 +11376,30 @@
 "own": 3.18,
 "theme": "movies"
 },
+"yKULpfXgEB8": {
+"score": 2.03,
+"own": 1.89,
+"theme": "comedy"
+},
+"yLDwvuPanJ8": {
+"score": 2.93,
+"own": 2.92,
+"theme": "babies"
+},
+"yLV9AiieiPE": {
+"score": -1.56,
+"own": -2.69,
+"theme": "animals"
+},
 "yLf16K-WI4g": {
 "score": -0.49,
 "own": -0.36,
 "theme": "toons"
+},
+"yMTcKVWGYps": {
+"score": -3.53,
+"own": -2.62,
+"theme": null
 },
 "yMTdKtw3peA": {
 "score": -5.0,
@@ -8816,6 +11441,11 @@
 "own": 0.89,
 "theme": "comedy"
 },
+"ycncpjahDvU": {
+"score": -0.08,
+"own": 0.27,
+"theme": "animals"
+},
 "ydYxvi0Sa78": {
 "score": 3.88,
 "own": 4.96,
@@ -8836,6 +11466,11 @@
 "own": 3.96,
 "theme": "romcom"
 },
+"ykOBvp6SMqQ": {
+"score": 3.64,
+"own": 3.77,
+"theme": "animals"
+},
 "ykUXIccYiQY": {
 "score": -5.0,
 "own": 0.47,
@@ -8846,15 +11481,30 @@
 "own": 1.97,
 "theme": "nostalgia"
 },
+"ylqJcE4AYt0": {
+"score": 2.77,
+"own": 2.39,
+"theme": "comedy"
+},
 "yn1nvjwLnwY": {
 "score": 2.2,
 "own": 2.2,
 "theme": "movies"
 },
+"yqa-wJac-7k": {
+"score": 2.1,
+"own": 1.31,
+"theme": "sci-fi"
+},
 "ys66X0JKbJM": {
 "score": 1.79,
 "own": 1.45,
 "theme": "action-stars"
+},
+"ysxtaOg13q8": {
+"score": 3.41,
+"own": 3.93,
+"theme": "sci-fi"
 },
 "z0cGZQb8QQQ": {
 "score": 1.91,
@@ -8870,6 +11520,11 @@
 "score": 2.54,
 "own": 3.08,
 "theme": "nostalgia"
+},
+"z3q6ytZS4b8": {
+"score": 1.83,
+"own": 0.78,
+"theme": null
 },
 "z4j2cr5KybM": {
 "score": -5.0,
@@ -8889,6 +11544,11 @@
 "zAHJGGNkSiY": {
 "score": -5.0,
 "own": -3.6,
+"theme": "comedy"
+},
+"zAd2e0W5DwY": {
+"score": 3.41,
+"own": 3.56,
 "theme": "comedy"
 },
 "zBajxNE5qT4": {
@@ -8921,10 +11581,20 @@
 "own": 0.18,
 "theme": "nostalgia"
 },
+"zKb9Kdrs4Rg": {
+"score": 1.24,
+"own": 0.02,
+"theme": "comedy"
+},
 "zNBLx-ytWyw": {
 "score": -5.0,
 "own": -3.56,
 "theme": "comedy"
+},
+"zULvQvttZx8": {
+"score": 3.04,
+"own": 3.34,
+"theme": "behind-scenes"
 },
 "zUd0B9jkmZI": {
 "score": 1.64,
@@ -8934,6 +11604,11 @@
 "zWaOyYDJNe0": {
 "score": 2.73,
 "own": 2.73,
+"theme": "comedy"
+},
+"zXiekpfeR4Y": {
+"score": 0.04,
+"own": -1.52,
 "theme": "comedy"
 },
 "zXp85SOwLhs": {
@@ -8961,6 +11636,11 @@
 "own": 0.99,
 "theme": "animals"
 },
+"zbC3JY5o5sk": {
+"score": 3.01,
+"own": 3.16,
+"theme": "comedy"
+},
 "zbqIfyK-Iws": {
 "score": 0.83,
 "own": -0.34,
@@ -8981,6 +11661,16 @@
 "own": 2.4,
 "theme": "movies"
 },
+"zh79LQ1wH5s": {
+"score": -1.28,
+"own": -2.14,
+"theme": "animals"
+},
+"zhYAagFu7c4": {
+"score": 5.01,
+"own": 5.18,
+"theme": "horror"
+},
 "zhkdd-9Cmrc": {
 "score": 2.27,
 "own": 2.42,
@@ -8990,6 +11680,16 @@
 "score": 3.12,
 "own": 2.58,
 "theme": "history"
+},
+"zkR0PsqgUcg": {
+"score": 0.77,
+"own": 0.37,
+"theme": "toons"
+},
+"zlSzeBw0-qw": {
+"score": -3.36,
+"own": -3.67,
+"theme": "comedy"
 },
 "zm70u0iWmOM": {
 "score": 1.13,
