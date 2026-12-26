@@ -137,8 +137,7 @@ APPS = [
         "text": {"ru": "Кино, которое снял интеллект: фильмы, клипы и эксперименты, созданные нейросетями.",
                  "en": "Films made by AI: movies, clips and experiments created by neural networks."},
         "version": vz["version"], "size": int(vz["size"]), "sha256": vz["sha256"],
-        "url": "https://vizora.trustspeedy.org/vizora.apk", "page": "https://vizora.trustspeedy.org/android",
-        "page_label": {"ru": "Сайт", "en": "Website"},
+        "url": "https://vizora.trustspeedy.org/vizora.apk",
     },
 ]
 if trial_apk:
