@@ -1,6 +1,7 @@
 # Сборщик ленты Nebyl. Код сборщика лежит в приватном nebyl и скачивается по токену на чтение,
 # здесь публикуется только результат: feed.json (английский и русский, для старых версий),
-# feed-world.json (все языки) и state.json. 8 запусков в сутки по 1 200 единиц: почти вся бесплатная квота YouTube.
+# feed-world.json (все языки), state.json и eye.json (что «глаз» думает о кадрах).
+# 8 запусков в сутки по 1 200 единиц: почти вся бесплатная квота YouTube.
 #
 # Секреты этого репозитория:
 #   NEBYL_READ_TOKEN   fine-grained токен только на nebyl, Contents: Read-only
@@ -10,12 +11,14 @@ name: collect
 
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    # GitHub пропускает большую часть запусков по расписанию, поэтому пробуем трижды в час,
+    # а job due пускает сборщик, только если с прошлой ленты прошло почти 3 часа.
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
     inputs:
       max_searches:
         description: "Сколько поисков (каждый 100 единиц квоты)"
-        default: "7"
+        default: "6"
       max_comments:
         description: "Скольким роликам разобрать комментарии (каждый 1 единица квоты)"
         default: "150"
@@ -28,9 +31,32 @@ permissions:
   contents: write
 
 jobs:
-  collect:
+  due:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      go: ${{ steps.due.outputs.go }}
+    steps:
+      - id: due
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          minutes_since() { echo $(( ($(date +%s) - $(date -d "${1:-1970-01-01}" +%s)) / 60 )); }
+          feed=$(minutes_since "$(gh api "repos/$GITHUB_REPOSITORY/commits?path=state.json&per_page=1" --jq '.[0].commit.committer.date // ""')")
+          # Упавший запуск повторяем через час, а не сразу: иначе он съел бы всю квоту.
+          failed=$(minutes_since "$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/collect.yml/runs?status=failure&per_page=1" --jq '.workflow_runs[0].updated_at // ""')")
+          echo "С прошлой ленты $feed мин, с прошлой ошибки $failed мин"
+          if [ "$MANUAL" = true ] || { [ "$feed" -ge 165 ] && [ "$failed" -ge 60 ]; }; then echo "go=true"; else echo "go=false"; fi >> "$GITHUB_OUTPUT"
+
+  collect:
+    needs: due
+    if: needs.due.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
     env:
       HAS_TOKEN: ${{ secrets.NEBYL_READ_TOKEN != '' }}
     steps:
@@ -74,6 +100,40 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
         if: env.HAS_TOKEN == 'true'
 
+      # «Глаз» смотрит кадры новых роликов. Не вышло: сборщик отберёт по прошлым оценкам, лента не остановится.
+      - uses: actions/setup-python@v7
+        if: env.HAS_TOKEN == 'true'
+        continue-on-error: true
+        with:
+          python-version: "3.13"
+
+      - name: Модель, которая видит кадры
+        id: clip
+        if: env.HAS_TOKEN == 'true'
+        continue-on-error: true
+        uses: actions/cache@v6
+        with:
+          path: clip
+          key: clip-${{ hashFiles('src/collector/eye/export_clip.py') }}
+
+      - name: Подготовить модель (один раз, дальше из кэша)
+        if: env.HAS_TOKEN == 'true' && steps.clip.outputs.cache-hit != 'true'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          python -m venv "$RUNNER_TEMP/export"
+          "$RUNNER_TEMP/export/bin/pip" install -q torch==2.16.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+          "$RUNNER_TEMP/export/bin/pip" install -q open_clip_torch==4.3.0 onnx==1.24.0 onnxscript==0.7.2
+          "$RUNNER_TEMP/export/bin/python" src/collector/eye/export_clip.py clip/clip.onnx
+
+      - name: Посмотреть кадры
+        if: env.HAS_TOKEN == 'true'
+        continue-on-error: true
+        timeout-minutes: 20
+        run: |
+          pip install -q numpy==2.5.5 pillow==13.0.0 onnxruntime==1.32.0
+          python src/collector/eye/eye.py feed-out clip/clip.onnx | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Собрать ленту
         if: env.HAS_TOKEN == 'true'
         working-directory: src
@@ -82,7 +142,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: >
           ./gradlew -q :collector:run --console=plain
-          --args="--out $GITHUB_WORKSPACE/feed-out --max-searches ${{ inputs.max_searches || '7' }} --max-comments ${{ inputs.max_comments || '150' }} --report $GITHUB_STEP_SUMMARY"
+          --args="--out $GITHUB_WORKSPACE/feed-out --max-searches ${{ inputs.max_searches || '6' }} --max-comments ${{ inputs.max_comments || '150' }} --report $GITHUB_STEP_SUMMARY"
 
       - name: Опубликовать
         if: env.HAS_TOKEN == 'true'
@@ -91,6 +151,7 @@ jobs:
           git config user.name "nebyl-collector"
           git config user.email "nebyl-collector@users.noreply.github.com"
           git add feed.json feed-world.json state.json
+          if [ -f eye.json ]; then git add eye.json; fi
           if git diff --cached --quiet; then echo "Лента не изменилась"; exit 0; fi
           git commit -q -m "feed: $(date -u +%Y-%m-%dT%H:%MZ)"
           # Пока шла сборка, в main мог попасть чужой коммит (сайт, каталог приложений).
