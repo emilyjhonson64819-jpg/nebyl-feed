@@ -1,7 +1,12 @@
 # Сборщик ленты Nebyl. Код сборщика лежит в приватном nebyl и скачивается по токену на чтение,
 # здесь публикуется только результат: feed.json (английский и русский, для старых версий),
 # feed-world.json (все языки), state.json и eye.json (что «глаз» думает о кадрах).
-# 8 запусков в сутки: по 11 поисков (YouTube даёт 100) и до 1 200 единиц остальной квоты (даёт 10 000).
+# state.json и eye.json живут в ветке state (всегда один коммит), ленты в main.
+#
+# Запуск каждый час. Расписанию GitHub верить нельзя (срабатывает 1–4 раза в сутки), поэтому каждый запуск сам
+# назначает следующий: job next ждёт 60 минут на таймере окружения hourly (Settings → Environments → hourly →
+# Wait timer 60) и запускает workflow снова. Пока таймер идёт, раннер не занят. Расписание поднимет цепочку, если она оборвётся.
+# Остановить: Actions → collect → «…» → Disable workflow.
 #
 # Секреты этого репозитория:
 #   NEBYL_READ_TOKEN   fine-grained токен только на nebyl, Contents: Read-only
@@ -11,21 +16,16 @@ name: collect
 
 on:
   schedule:
-    # GitHub пропускает большую часть запусков по расписанию, поэтому пробуем трижды в час,
-    # а job due пускает сборщик, только если с прошлой ленты прошло почти 3 часа.
+    # Запасной путь: job due пускает сборщик, только если ленты не было больше 75 минут.
     - cron: "7,27,47 * * * *"
   workflow_dispatch:
     inputs:
       max_searches:
         description: "Сколько поисков (YouTube даёт 100 в сутки)"
-        default: "11"
+        default: "4"
       max_comments:
         description: "Скольким роликам разобрать комментарии (каждый 1 единица квоты)"
         default: "400"
-
-concurrency:
-  group: collect
-  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -46,15 +46,45 @@ jobs:
           MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
         run: |
           minutes_since() { echo $(( ($(date +%s) - $(date -d "${1:-1970-01-01}" +%s)) / 60 )); }
-          feed=$(minutes_since "$(gh api "repos/$GITHUB_REPOSITORY/commits?path=state.json&per_page=1" --jq '.[0].commit.committer.date // ""')")
+          feed=$(minutes_since "$(gh api "repos/$GITHUB_REPOSITORY/commits?path=feed.json&per_page=1" --jq '.[0].commit.committer.date // ""')")
           # Упавший запуск повторяем через час, а не сразу: иначе он съел бы всю квоту.
           failed=$(minutes_since "$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/collect.yml/runs?status=failure&per_page=1" --jq '.workflow_runs[0].updated_at // ""')")
           echo "С прошлой ленты $feed мин, с прошлой ошибки $failed мин"
-          if [ "$MANUAL" = true ] || { [ "$feed" -ge 165 ] && [ "$failed" -ge 60 ]; }; then echo "go=true"; else echo "go=false"; fi >> "$GITHUB_OUTPUT"
+          if [ "$MANUAL" = true ] || { [ "$feed" -ge 75 ] && [ "$failed" -ge 60 ]; }; then echo "go=true"; else echo "go=false"; fi >> "$GITHUB_OUTPUT"
+
+  next:
+    needs: due
+    if: needs.due.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Цепочка одна: ручной запуск начинает отсчёт заново.
+    concurrency:
+      group: collect-next
+      cancel-in-progress: true
+    environment:
+      name: hourly
+      deployment: false
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          started=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)
+          waited=$(( ($(date +%s) - $(date -d "$started" +%s)) / 60 ))
+          # Без таймера запуски пошли бы один за другим без остановки.
+          if [ "$waited" -lt 45 ]; then
+            echo "::warning::У окружения hourly нет таймера на 60 минут, следующий запуск не назначен"
+            exit 0
+          fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/collect.yml/dispatches" -f ref=main
 
   collect:
     needs: due
     if: needs.due.outputs.go == 'true'
+    concurrency:
+      group: collect
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -81,6 +111,17 @@ jobs:
         uses: actions/checkout@v7
         with:
           path: feed-out
+
+      - name: Состояние из ветки state
+        if: env.HAS_TOKEN == 'true'
+        working-directory: feed-out
+        run: |
+          if git ls-remote --exit-code origin refs/heads/state > /dev/null; then
+            git fetch -q --depth 1 origin state
+            for f in state.json eye.json; do git show "FETCH_HEAD:$f" > "$f"; done
+          fi
+          # Без прошлого состояния сборщик начал бы с нуля и опубликовал пустую ленту.
+          test -s state.json
 
       - name: Код сборщика из nebyl
         if: env.HAS_TOKEN == 'true'
@@ -142,7 +183,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: >
           ./gradlew -q :collector:run --console=plain
-          --args="--out $GITHUB_WORKSPACE/feed-out --max-searches ${{ inputs.max_searches || '11' }} --max-comments ${{ inputs.max_comments || '400' }} --report $GITHUB_STEP_SUMMARY"
+          --args="--out $GITHUB_WORKSPACE/feed-out --max-searches ${{ inputs.max_searches || '4' }} --max-comments ${{ inputs.max_comments || '400' }} --report $GITHUB_STEP_SUMMARY"
 
       - name: Опубликовать
         if: env.HAS_TOKEN == 'true'
@@ -150,8 +191,14 @@ jobs:
         run: |
           git config user.name "nebyl-collector"
           git config user.email "nebyl-collector@users.noreply.github.com"
-          git add feed.json feed-world.json state.json
-          if [ -f eye.json ]; then git add eye.json; fi
+          # Состояние: коммит без истории поверх ветки state.
+          export GIT_INDEX_FILE="$RUNNER_TEMP/state-index"
+          git add -f state.json eye.json
+          git push -q --force origin "$(git commit-tree "$(git write-tree)" -m "state: $(date -u +%Y-%m-%dT%H:%MZ)"):refs/heads/state"
+          unset GIT_INDEX_FILE
+          git rm -q --cached --ignore-unmatch state.json eye.json
+          mv state.json eye.json "$RUNNER_TEMP/"
+          git add feed.json feed-world.json
           if git diff --cached --quiet; then echo "Лента не изменилась"; exit 0; fi
           git commit -q -m "feed: $(date -u +%Y-%m-%dT%H:%MZ)"
           # Пока шла сборка, в main мог попасть чужой коммит (сайт, каталог приложений).
