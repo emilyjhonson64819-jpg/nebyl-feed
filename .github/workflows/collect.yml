@@ -1,7 +1,7 @@
 # Сборщик ленты Nebyl. Код сборщика лежит в приватном nebyl и скачивается по токену на чтение,
 # здесь публикуется только результат: feed.json (английский и русский, для старых версий),
 # feed-world.json (все языки), state.json и eye.json (что «глаз» думает о кадрах).
-# 8 запусков в сутки по 1 200 единиц: почти вся бесплатная квота YouTube.
+# 8 запусков в сутки: по 11 поисков (YouTube даёт 100) и до 1 200 единиц остальной квоты (даёт 10 000).
 #
 # Секреты этого репозитория:
 #   NEBYL_READ_TOKEN   fine-grained токен только на nebyl, Contents: Read-only
@@ -17,11 +17,11 @@ on:
   workflow_dispatch:
     inputs:
       max_searches:
-        description: "Сколько поисков (каждый 100 единиц квоты)"
-        default: "6"
+        description: "Сколько поисков (YouTube даёт 100 в сутки)"
+        default: "11"
       max_comments:
         description: "Скольким роликам разобрать комментарии (каждый 1 единица квоты)"
-        default: "150"
+        default: "400"
 
 concurrency:
   group: collect
@@ -142,7 +142,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: >
           ./gradlew -q :collector:run --console=plain
-          --args="--out $GITHUB_WORKSPACE/feed-out --max-searches ${{ inputs.max_searches || '6' }} --max-comments ${{ inputs.max_comments || '150' }} --report $GITHUB_STEP_SUMMARY"
+          --args="--out $GITHUB_WORKSPACE/feed-out --max-searches ${{ inputs.max_searches || '11' }} --max-comments ${{ inputs.max_comments || '400' }} --report $GITHUB_STEP_SUMMARY"
 
       - name: Опубликовать
         if: env.HAS_TOKEN == 'true'
