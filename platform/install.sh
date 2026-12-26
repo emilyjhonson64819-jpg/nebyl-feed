@@ -8,6 +8,7 @@
 #   /atlas   the Облачный атлас download page that used to be at /
 #   /helptalk-trial-*.apk  the new HelpTalk app, shown when such a file is in the site folder
 # It is the only HelpTalk card and is called just «HelpTalk» (owner, December 2026): no web wrapper, no check app.
+#   /igra1-*.apk           the game «Игра 1», shown the same way; its card text lives in this script
 #   /privacy, /privacy-en, /oblachny-atlas-*.apk, /hiromantia-*.apk and /api/* stay exactly as they were.
 # It backs up the site first (~/backups), checks nginx and the live pages after the switch and puts the old
 # page and nginx settings back if anything fails. Other sites in the same nginx container are not touched.
@@ -42,6 +43,8 @@ local_apk() { # newest $1-X.Y.Z.apk in the site folder, or nothing
   printf '%s' "$f"
 }
 trial_apk=$(local_apk helptalk-trial)
+# The game comes from another project: a file with an unexpected name is skipped there, it must not stop the others.
+game_apk=$(cd "$pub" && ls igra1-*.apk 2>/dev/null | grep -E '^igra1-[0-9]+\.[0-9]+\.[0-9]+\.apk$' | sort -V | tail -1 || true)
 for f in "$pub" "$SITE_DIR/config"; do
   touch "$f/.platform-write-test" 2>/dev/null && rm -f "$f/.platform-write-test" || fail "нет прав на запись в $f (владелец: $(stat -c %U "$f")). Ничего не изменено."
 done
@@ -64,6 +67,7 @@ eeb815963918a58113241c32944797254d444146f33097adeb9f3d8f0d023ab5 atlas.png
 65b08af6010d837b8f81497a74d64f50f12a2c3ec300ecec221e6ce8e1da68d6 helptalk.png
 55f0329d7d004c22b17f111c2f99b4dfbde07265b5efeaa67f006e2cd4215775 figment.png
 1a926d2eccafd21062d618be1a8976631846754909ea624ed68b45b0285d018d vizora.png
+acd8604bb04dd9432e558b0e5c556a250d232312e4f3b13289666fd100dd0b1f igra1.png
 SUMS
 curl -fsS --max-time 20 https://vizora.trustspeedy.org/vizora-apk.json -o "$tmp/vizora.json" 2>/dev/null || echo "{}" >"$tmp/vizora.json"
 
@@ -86,9 +90,9 @@ else
   grep -q 'oblachny-atlas-' "$pub/index.html" || fail "на / не страница Облачного атласа и не каталог. Ничего не изменено."
   cp "$pub/index.html" "$tmp/atlas.html"
 fi
-python3 - "$tmp" "$pub/$atlas_apk" "${trial_apk:+$pub/$trial_apk}" <<'PY'
+python3 - "$tmp" "$pub/$atlas_apk" "${trial_apk:+$pub/$trial_apk}" "${game_apk:+$pub/$game_apk}" <<'PY'
 import base64, hashlib, json, os, re, sys, html
-tmp, atlas_apk, trial_apk = sys.argv[1:]
+tmp, atlas_apk, trial_apk, game_apk = sys.argv[1:]
 
 def mb(n, lang):
     if n < 1_000_000:
@@ -148,6 +152,16 @@ if trial_apk:
                  "en": "An assistant for your messages: it gathers them in one place and drafts replies. An example works without signing in."},
         "version": re.search(r"helptalk-trial-([0-9.]+)\.apk$", trial_apk).group(1), "size": len(trial_bytes),
         "sha256": hashlib.sha256(trial_bytes).hexdigest(), "url": "/" + os.path.basename(trial_apk),
+    })
+if game_apk:
+    game_bytes = open(game_apk, "rb").read()
+    APPS.append({
+        "name": {"ru": "Игра 1", "en": "Igra 1"}, "color": "#D9772B", "on": "#0B0C0E", "icon": "igra1.png",
+        "text": {"ru": "Онлайн-игра про пустошь после конца света: вылазки за добычей вдвоём по Wi-Fi, бой в реальном времени, убежище и задания. Пробная версия, 18+.",
+                 "en": "Post-apocalyptic co-op raids over Wi-Fi: real-time combat, shelter, quests. Early test version, 18+."},
+        "version": re.search(r"igra1-([0-9.]+)\.apk$", game_apk).group(1), "size": len(game_bytes),
+        "sha256": hashlib.sha256(game_bytes).hexdigest(), "url": "/" + os.path.basename(game_apk),
+        "need": {"ru": "Android 9.0 или новее", "en": "Android 9.0 or newer"},
     })
 
 T = {
@@ -216,9 +230,9 @@ for a in APPS:
 PY
 
 # Two exact pages for nginx, next to "/": the Atlas page and the English catalog. Same headers as "/".
-python3 - "$conf" "$tmp/https.conf" "$trial_apk" <<'PY'
+python3 - "$conf" "$tmp/https.conf" "$trial_apk" "$game_apk" <<'PY'
 import re, sys
-src, out, trial_apk = sys.argv[1:]
+src, out, trial_apk, game_apk = sys.argv[1:]
 conf = open(src, encoding="utf-8").read()
 if "location = /atlas" not in conf:
     root = re.search(r"\n    location = / \{\n(.*?)\n    \}\n", conf, re.S)
@@ -230,16 +244,17 @@ if "location = /atlas" not in conf:
         for path, page in (("/atlas", "atlas.html"), ("/en", "en.html")))
     conf = conf.replace("    location / { return 404; }", blocks + "    location / { return 404; }", 1)
 # An Atlas release puts its own https.conf back and then runs this script, which adds the blocks again.
-if trial_apk and "helptalk-trial" not in conf:
-    lines = [r"    location ~ ^/(helptalk-trial-[0-9]+\.[0-9]+\.[0-9]+\.apk)$ {",
-             "        types { application/vnd.android.package-archive apk; }",
-             "        add_header Content-Disposition 'attachment; filename=\"$1\"';",
-             '        add_header Cache-Control "no-cache" always;',
-             "        add_header X-Content-Type-Options nosniff always;",
-             "        add_header Referrer-Policy no-referrer always;",
-             '        add_header Strict-Transport-Security "max-age=31536000" always;',
-             "    }", ""]
-    conf = conf.replace("    location / { return 404; }", "\n".join(lines) + "    location / { return 404; }", 1)
+for name, apk in (("helptalk-trial", trial_apk), ("igra1", game_apk)):
+    if apk and f"({name}-[0-9]" not in conf:
+        lines = [r"    location ~ ^/(%s-[0-9]+\.[0-9]+\.[0-9]+\.apk)$ {" % name,
+                 "        types { application/vnd.android.package-archive apk; }",
+                 "        add_header Content-Disposition 'attachment; filename=\"$1\"';",
+                 '        add_header Cache-Control "no-cache" always;',
+                 "        add_header X-Content-Type-Options nosniff always;",
+                 "        add_header Referrer-Policy no-referrer always;",
+                 '        add_header Strict-Transport-Security "max-age=31536000" always;',
+                 "    }", ""]
+        conf = conf.replace("    location / { return 404; }", "\n".join(lines) + "    location / { return 404; }", 1)
 open(out, "w", encoding="utf-8").write(conf)
 PY
 
@@ -259,6 +274,7 @@ rollback() {
 trap 'status=$?; [[ $status == 0 ]] || rollback; rm -rf "$tmp"' EXIT
 switched=1
 [[ -z $trial_apk ]] || chmod a+r "$pub/$trial_apk"
+[[ -z $game_apk ]] || chmod a+r "$pub/$game_apk" || true
 chmod a+r "$tmp"/{atlas,index,en}.html "$tmp/https.conf"
 for page in atlas en index; do cp "$tmp/$page.html" "$pub/$page.next" && mv "$pub/$page.next" "$pub/$page.html"; done
 cp "$tmp/https.conf" "$conf.next" && mv "$conf.next" "$conf"
@@ -275,6 +291,7 @@ curl -fsS --max-time 20 "$BASE/atlas" -o "$tmp/live.html" || fail "https://$DOMA
 cmp -s "$tmp/live.html" "$pub/atlas.html" || fail "https://$DOMAIN/atlas отдаёт не страницу атласа"
 [[ $(curl -s -o /dev/null -w '%{http_code}' -r 0-0 --max-time 20 "$BASE/$atlas_apk") =~ ^20[06]$ ]] || fail "не скачивается $atlas_apk"
 [[ -z $trial_apk ]] || { curl -fsS --max-time 30 "$BASE/$trial_apk" -o "$tmp/live.apk" && cmp -s "$tmp/live.apk" "$pub/$trial_apk"; } || fail "не скачивается $trial_apk"
+[[ -z $game_apk || $(curl -s -o /dev/null -w '%{http_code}' -r 0-0 --max-time 20 "$BASE/$game_apk") =~ ^20[06]$ ]] || fail "не скачивается $game_apk"
 [[ $(code /privacy) == "$privacy_before" ]] || fail "изменился ответ /privacy (было $privacy_before)"
 health_after=$(code /api/health)
 [[ $health_before == 404 || $health_after != 404 ]] || fail "перестал отвечать /api/health (было $health_before, стало $health_after)"
