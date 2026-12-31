@@ -8,7 +8,7 @@
 #   /atlas   the Облачный атлас download page that used to be at /
 #   /helptalk-trial-*.apk  the new HelpTalk app, shown when such a file is in the site folder
 # It is the only HelpTalk card and is called just «HelpTalk» (owner, December 2026): no web wrapper, no check app.
-#   /igra1-*.apk           the game «Игра 1», shown the same way; its card text lives in this script
+#   /igra1-*.apk           the game «Point Zero», shown the same way; its card text lives in this script
 #   /privacy, /privacy-en, /oblachny-atlas-*.apk, /hiromantia-*.apk and /api/* stay exactly as they were.
 # It backs up the site first (~/backups), checks nginx and the live pages after the switch and puts the old
 # page and nginx settings back if anything fails. Other sites in the same nginx container are not touched.
@@ -156,9 +156,9 @@ if trial_apk:
 if game_apk:
     game_bytes = open(game_apk, "rb").read()
     APPS.append({
-        "name": {"ru": "Игра 1", "en": "Igra 1"}, "color": "#D9772B", "on": "#0B0C0E", "icon": "igra1.png",
-        "text": {"ru": "Онлайн-игра про пустошь после конца света: вылазки за добычей вдвоём по Wi-Fi, бой в реальном времени, убежище и задания. Пробная версия, 18+.",
-                 "en": "Post-apocalyptic co-op raids over Wi-Fi: real-time combat, shelter, quests. Early test version, 18+."},
+        "name": {"ru": "Point Zero", "en": "Point Zero"}, "color": "#D9772B", "on": "#0B0C0E", "icon": "igra1.png",
+        "text": {"ru": "Онлайн-игра про пустошь после конца света: вылазки за добычей вдвоём по Wi-Fi, бой в реальном времени, убежище и задания. Пробная версия, 18+. Вечер у костра: раз в день истории жителей и воспоминания об Ойме. Имя дня: ночной голос называет спящего, найдите его и позовите по имени. Разбуженные зажигают окна в деревне.",
+                 "en": "Post-apocalyptic co-op raids over Wi-Fi: real-time combat, shelter, quests. Early test version, 18+. Evening by the fire: once a day, villagers' stories and memories of Oym. Name of the day: a night voice names a sleeper; find them and call them by name. Everyone you wake lights a window in the village."},
         "version": re.search(r"igra1-([0-9.]+)\.apk$", game_apk).group(1), "size": len(game_bytes),
         "sha256": hashlib.sha256(game_bytes).hexdigest(), "url": "/" + os.path.basename(game_apk),
         "need": {"ru": "Android 9.0 или новее", "en": "Android 9.0 or newer"},
